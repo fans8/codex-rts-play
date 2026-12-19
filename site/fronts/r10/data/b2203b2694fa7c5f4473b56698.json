@@ -1,0 +1,164 @@
+{
+  "privateOnly": true,
+  "defaultEnabled": false,
+  "sourceScale": 1,
+  "selector": "materials/select.mjs",
+  "catalog": "materials/library.json",
+  "heights": [
+    32,
+    64
+  ],
+  "sourceEncoding": "straight RGBA8",
+  "atlas": {
+    "32": {
+      "color": "materials/32-color.png",
+      "part": "materials/32-part.png",
+      "size": [
+        1024,
+        985
+      ]
+    },
+    "64": {
+      "color": "materials/64-color.png",
+      "part": "materials/64-part.png",
+      "size": [
+        1024,
+        1290
+      ]
+    }
+  },
+  "logicalInput": {
+    "cells": "integers [A,B] centre; same-height four-neighbour component with z0 surroundings",
+    "seed": "uint32 stable map seed",
+    "topology": "15 interior; masks 5 and 10 invalid; mask 0 empty",
+    "owner": "existing editor ground height, movement and collision"
+  },
+  "registry": {
+    "projection": [
+      "32+32*(A-B)",
+      "16+16*(A+B)-Z"
+    ],
+    "vertexAB": [
+      "i-0.5",
+      "j-0.5"
+    ],
+    "qBitOrder": [
+      "i-1,j-1",
+      "i,j-1",
+      "i,j",
+      "i-1,j"
+    ],
+    "pixelOffset": "signed dx/dy from projected anchor to rect top-left",
+    "portAB2": "actual world AB midpoint multiplied by two",
+    "portZ": "[H,0]",
+    "fullLevelSupportPerCellPx": 1024,
+    "bank": "optical silhouette can extend beyond high cell",
+    "rect": "integer XYWH half-open",
+    "variant": "BLAKE2s digest length 4 over Python ASCII tuple repr, big endian. Period 24 AB, midpoint period 48 half-units. Exact implementation in selector.",
+    "cache": "select before chunk clipping, invalidate union of old/new full job world bounds after regrouping"
+  },
+  "receiver": {
+    "R": "2 * visual Z in px",
+    "G": {
+      "1": "rear snowline",
+      "2": "snow top",
+      "3": "optical lip",
+      "4": "sloping wall",
+      "5": "talus and foot"
+    },
+    "B": "255 only on actual supported high diamond",
+    "A": "straight byte alpha identical in both atlases",
+    "D": "worldProjectedY + 0.5 + R",
+    "samePixelSort": "ascending 8*R + (B==255 ? 0 : (G<=2 ? 2 : 1))",
+    "tieSort": [
+      "anchorA+anchorB ascending",
+      "anchorA ascending",
+      "key ASCII ascending"
+    ],
+    "composite": "straight RGB in encoded sRGB byte space, top-over-bottom with linear alpha in float, unpremultiply and round-to-nearest-even once at final RGBA",
+    "outputChunkPx": [
+      640,
+      480
+    ],
+    "chunkOwnership": "all overlapping half-open world rectangles",
+    "live": "compare native terrain, unit and scenery depth; optical ranks define original art ordering only, no physics writes"
+  },
+  "snow": {
+    "dependencyIndex": {
+      "path": "asset__________________________________________________________________________________________________________________/delivery-index-v1.json",
+      "bytes": 9630,
+      "sha256": "fdc7de0b0005d86bcb6992a82afde55fdd8e95507951c7c5245a6934d2964b6b"
+    },
+    "externalTexturePins": [
+      {
+        "path": "asset____________________________________________________________________________________________________________________________/exterior.png",
+        "bytes": 261492,
+        "sha256": "a6200e36c7b70f74af834002f5d2a9a217f65299394a15a1c29182c43a7f9b2d"
+      },
+      {
+        "path": "asset____________________________________________________________________________________________________________________________/phase-32.png",
+        "bytes": 1136493,
+        "sha256": "ab4b354ed39cc049bdb7b143080a154499e3c1004604a895e87468de11086f58"
+      },
+      {
+        "path": "asset____________________________________________________________________________________________________________________________/phase-64.png",
+        "bytes": 1142273,
+        "sha256": "cd77354fe482a1fdb70397f0267b8abc1c6a8d26b16ea557684d96dbe67a9f36"
+      }
+    ],
+    "usage": "Z0 world-screen; preserve existing scene registration under edits and camera moves",
+    "approvedFixture": {
+      "heights": [
+        32,
+        64
+      ],
+      "useSource": "phase-{H}.png",
+      "sheetWorldTopLeft": [
+        156,
+        524
+      ],
+      "cameraWorldXYWH": [
+        220,
+        610,
+        824,
+        460
+      ],
+      "sourceXYWH": [
+        64,
+        86,
+        824,
+        460
+      ],
+      "selection": "one selected phase per signed fixture"
+    },
+    "exterior": {
+      "worldOrigin": [
+        0,
+        0
+      ],
+      "period": [
+        512,
+        320
+      ],
+      "windowFeatherPx": 24,
+      "rule": "positive modulo; beyond the exact sheet, carry nearest exact edge texel with weight 1-smoothstep(clamp(distance/24,0,1)); see pinned sampling spec"
+    },
+    "inheritedSampling": {
+      "path": "asset__________________________________________________________________________________________________________________/sampling.json",
+      "bytes": 3208,
+      "sha256": "37e0884af6affa25700363b17cf74d805494be9ff878d1b6696273e1bf29f047"
+    },
+    "liveSelection": "use existing world-space snow region or exterior, independent of the brush height or click order"
+  },
+  "unsupported": [
+    "point-only contact (masks 5,10)",
+    "adjacent mixed plateau heights",
+    "new cliff-to-ramp families",
+    "lake and abyss"
+  ],
+  "W3RegressionReference": {
+    "path": "asset__________________________________________________________________________________________________________________/delivery-index-v1.json",
+    "bytes": 8619,
+    "sha256": "07747c3968483ffa4e10a64eeb05419f7a4f0d5ff4b3931e17daaa0a29fb706b"
+  }
+}

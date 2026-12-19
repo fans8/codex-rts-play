@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "handoffId": "art-11-59i-icefield-three-ground-blends-native-private-v1",
+  "skin": "icefield-free-brush-private-v1",
+  "sourceScale": 1,
+  "runtimeScale": 1,
+  "privateOnly": true,
+  "defaultEnabled": false,
+  "sourceId": "d4634e66210f64a588c280e6a71dd8543809d2723035f19e44fedafff4c624cb",
+  "nativeInterfaceSHA256": "ff607d7ad80d543750c06c6afe947cc9807f601f7effe0d15925434223e84d99",
+  "atlas": {
+    "path": "plates.png",
+    "bytes": 1913956,
+    "sha256": "9f47b6401b5da1df2b279fb6f9cc167f7d3078728a76436a1e38d89cd83bf4f5",
+    "width": 1024,
+    "height": 1024,
+    "encoding": "RGBA8 straight, all A=255, native byte-space, no filtering or colour transform",
+    "rgbaSha256": "422f27be2906eb5aa6fe3ea9a2b14fe517b09459050335e36c7d79357bbe2beb",
+    "cellPx": [
+      256,
+      128
+    ],
+    "columns": 4,
+    "rows": 8
+  },
+  "selector": {
+    "path": "blend.mjs",
+    "bytes": 6011,
+    "sha256": "6dd729c5d1cbba358a1271cd2d5d1edb83b5a37751990c51a04f59114a1f9a1b",
+    "entry": "paintGround",
+    "ABI": "paintGround({data,width,height,origin:[ox,oy],seed,atlas,cellAt,protectedAt}) synchronous, RGBA8 straight, in-place writes RGB only",
+    "atlasArgument": "{width:1024,height:1024,data:RGBA8}",
+    "dataArgument": "fresh paintSnow RGBA8 for requested integer origin rectangle, Uint8Array or Uint8ClampedArray",
+    "returns": "count of pixels with at least one changed RGB channel",
+    "externalImports": [],
+    "projection": {
+      "grid": "P=[32+32(a-b),16+16(a+b)] at integer AB",
+      "inverse": "X=wx+.5, Y=wy+.5, a=(X-32)/64+(Y-16)/32, b=(Y-16)/32-(X-32)/64",
+      "row": "a+b",
+      "col": "a-ceil((a+b)/2)",
+      "chunk": [
+        640,
+        480
+      ],
+      "seed": "terrainTheme.seed as uint32"
+    },
+    "worldOrigin": "Top-left integer world screen XY before camera, no Z on receiving plane. Unproject at centres, then floor(a+.5), floor(b+.5).",
+    "texel": "For material 1/2 use U=mod(wx+dx+384*floor((wy+dy)/512),1024), V=mod(wy+dy,512)+rowBase. mod is Euclidean, phase never restarts per block.",
+    "seed": "terrainTheme.seed unsigned 32-bit. Stable grain and edges, fixed signed plate phase."
+  },
+  "materials": [
+    {
+      "id": 0,
+      "label": "风积雪",
+      "source": "58148 paintSnow original phase-32/phase-64 and exterior in data. Bypass when no active 1/2 is present in bounds plus halo."
+    },
+    {
+      "id": 1,
+      "label": "压实雪",
+      "phaseOffset": [
+        97,
+        213
+      ],
+      "rowBase": 0,
+      "rect": [
+        0,
+        0,
+        1024,
+        512
+      ]
+    },
+    {
+      "id": 2,
+      "label": "薄雪冻岩",
+      "phaseOffset": [
+        347,
+        193
+      ],
+      "rowBase": 512,
+      "rect": [
+        0,
+        512,
+        1024,
+        512
+      ],
+      "logicalRock": false
+    }
+  ],
+  "cells": [
+    {
+      "id": 1,
+      "rect": [
+        0,
+        0,
+        256,
+        128
+      ],
+      "sourceSHA256": "a623423df6730f57be5ceec42c30a5c62ecbe3fd9af10fc0a1c4ad0fd6d21f06"
+    },
+    {
+      "id": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        128
+      ],
+      "sourceSHA256": "7b5b83d5eee76be240dbd3c0f2e317c5cc4a64589ccafad1061a346f8fbd803a"
+    },
+    {
+      "id": 1,
+      "rect": [
+        512,
+        0,
+        256,
+        128
+      ],
+      "sourceSHA256": "7b1738863e22d3eed039b32e2f31f9057af853d8be21e9724fcb97fae4ef55df"
+    },
+    {
+      "id": 1,
+      "rect": [
+        768,
+        0,
+        256,
+        128
+      ],
+      "sourceSHA256": "f357529c141b449b3daea8a0c0fb75d0d301284bf5a24388e7b9a8de2526785d"
+    },
+    {
+      "id": 1,
+      "rect": [
+        0,
+        128,
+        256,
+        128
+      ],
+      "sourceSHA256": "84e1f6d4f59b075d50b4f4c52eed8dcc6ec322846336e983bf94c868b88ca97f"
+    },
+    {
+      "id": 1,
+      "rect": [
+        256,
+        128,
+        256,
+        128
+      ],
+      "sourceSHA256": "a69a763a5d98248f43d9663531194448cb5141f5c303d567fed39a7801c7535a"
+    },
+    {
+      "id": 1,
+      "rect": [
+        512,
+        128,
+        256,
+        128
+      ],
+      "sourceSHA256": "61af0f1b3cf6512b5d14c29c955caa3777cd75089a875a04127ec8fa9b61acba"
+    },
+    {
+      "id": 1,
+      "rect": [
+        768,
+        128,
+        256,
+        128
+      ],
+      "sourceSHA256": "0d1125565128dd067fa5a73909598754928cf16de63b782ce1261384031b5efe"
+    },
+    {
+      "id": 1,
+      "rect": [
+        0,
+        256,
+        256,
+        128
+      ],
+      "sourceSHA256": "b529007b9ac4e9d136f5d430398dd3e43c869a365e2c852e7b37ef7b990c97be"
+    },
+    {
+      "id": 1,
+      "rect": [
+        256,
+        256,
+        256,
+        128
+      ],
+      "sourceSHA256": "c3550da79110f745f668e6a0209ce92f5139ea647a58877063c8eedc3dc7c7cd"
+    },
+    {
+      "id": 1,
+      "rect": [
+        512,
+        256,
+        256,
+        128
+      ],
+      "sourceSHA256": "cb8922a55f946768ca4f7b9eb8472f00cec2ea13a1e935125dbda2bd0c6389bf"
+    },
+    {
+      "id": 1,
+      "rect": [
+        768,
+        256,
+        256,
+        128
+      ],
+      "sourceSHA256": "e440b79f162ea40fec63c3ce8208311e773ace8e672bffcf434e46a2fb8487f9"
+    },
+    {
+      "id": 1,
+      "rect": [
+        0,
+        384,
+        256,
+        128
+      ],
+      "sourceSHA256": "9054dcbbf52177e93e054220a82812db40f65be3a4383a10efb8f479a60af1f6"
+    },
+    {
+      "id": 1,
+      "rect": [
+        256,
+        384,
+        256,
+        128
+      ],
+      "sourceSHA256": "1ea7cc3d87482a458c33af6def61f79cc5be0f71f8d3fe5c63a8c1aa979c34e6"
+    },
+    {
+      "id": 1,
+      "rect": [
+        512,
+        384,
+        256,
+        128
+      ],
+      "sourceSHA256": "c313e15e32e309cf22a575e704b81fd6146c8d079946289bc6040331e7e8d2dc"
+    },
+    {
+      "id": 1,
+      "rect": [
+        768,
+        384,
+        256,
+        128
+      ],
+      "sourceSHA256": "e349c36d7b5c9cc574a71707261efc720151cb3888b2572b05768d959ff40f99"
+    },
+    {
+      "id": 2,
+      "rect": [
+        0,
+        512,
+        256,
+        128
+      ],
+      "sourceSHA256": "b6c232508298c2349786650975a4a5b73a87ec22d9a7ea20f6b144d8fa978959"
+    },
+    {
+      "id": 2,
+      "rect": [
+        256,
+        512,
+        256,
+        128
+      ],
+      "sourceSHA256": "bb599e3d9df002925755d42dc1a120be9dbc73090920595ba3bef3f94eab69ec"
+    },
+    {
+      "id": 2,
+      "rect": [
+        512,
+        512,
+        256,
+        128
+      ],
+      "sourceSHA256": "d4823a344d812185c8822d62eb994bbbfb7454df47c63c6d4f839e0c5b6c5e98"
+    },
+    {
+      "id": 2,
+      "rect": [
+        768,
+        512,
+        256,
+        128
+      ],
+      "sourceSHA256": "b440139614e440fa27b9f5b7d3f488a618bb3a4229e16113a951aa7ed09a68b1"
+    },
+    {
+      "id": 2,
+      "rect": [
+        0,
+        640,
+        256,
+        128
+      ],
+      "sourceSHA256": "38fd48bfedcb2a974780ff2fe0e694684a2d2b3754d49193297aa28e3c39eb39"
+    },
+    {
+      "id": 2,
+      "rect": [
+        256,
+        640,
+        256,
+        128
+      ],
+      "sourceSHA256": "59d0c13aa2a4c2a91fa8f15ba057dc7f78e13572ebc2d68625eaca21d4229f88"
+    },
+    {
+      "id": 2,
+      "rect": [
+        512,
+        640,
+        256,
+        128
+      ],
+      "sourceSHA256": "b2be0b33e8c24a55187b7957a0ff4290cc4dc9d99d8ce043269f481edeb5a842"
+    },
+    {
+      "id": 2,
+      "rect": [
+        768,
+        640,
+        256,
+        128
+      ],
+      "sourceSHA256": "02516afa2fb8e545ce4766b0a2326c9b0509ecd24fa392a69b7ec619061b7546"
+    },
+    {
+      "id": 2,
+      "rect": [
+        0,
+        768,
+        256,
+        128
+      ],
+      "sourceSHA256": "0ad65f515affe5be4e5805fbe5fb1f14bf86c823f11b389754696c0a0f5a3ce7"
+    },
+    {
+      "id": 2,
+      "rect": [
+        256,
+        768,
+        256,
+        128
+      ],
+      "sourceSHA256": "8bc57499ac2f283ddfd6308c8d3d55e3510470c4f7cebec75d612f748aaabd22"
+    },
+    {
+      "id": 2,
+      "rect": [
+        512,
+        768,
+        256,
+        128
+      ],
+      "sourceSHA256": "3214b362151a4003e16693fb1ec636dc0b83ea929a3d81e2cf5cb089ac1a4db6"
+    },
+    {
+      "id": 2,
+      "rect": [
+        768,
+        768,
+        256,
+        128
+      ],
+      "sourceSHA256": "a675bb26bdf1e1dc28678383db4e2e12f6d4755bab468dc84e0b2d707f272030"
+    },
+    {
+      "id": 2,
+      "rect": [
+        0,
+        896,
+        256,
+        128
+      ],
+      "sourceSHA256": "a8bb9c569eacca362200d0a7cf607dd8662e395efff45ce4b1529d1d3c32a2be"
+    },
+    {
+      "id": 2,
+      "rect": [
+        256,
+        896,
+        256,
+        128
+      ],
+      "sourceSHA256": "7dffa13559e743e680069d8f58d495d364bb4218eaf410d7c42e478d5f584ad4"
+    },
+    {
+      "id": 2,
+      "rect": [
+        512,
+        896,
+        256,
+        128
+      ],
+      "sourceSHA256": "d2367de2632443e6699a89b0d6655032c8a8c9d879b0dacdb8dc52a54e41a485"
+    },
+    {
+      "id": 2,
+      "rect": [
+        768,
+        896,
+        256,
+        128
+      ],
+      "sourceSHA256": "2d6cde69634fec807c79853289ba5eb4ad055db43df54230c312c92eda173562"
+    }
+  ],
+  "cellAt": "cellAt(a,b): -2 off-map, -1 non-flat/grade/ramp/high/cliff/wet/abyss/excluded, 0 default wind, 1 compact, 2 rock with thin snow. Normal occupancy does not forbid ground color. No rock terrain substitution.",
+  "protectedAt": "Block-local integer world pixel, reject unless parts=1, depth=wy+.5, alpha nonzero and original owner is an eligible flat dirt tile at Z0. No change to map tile, depth, owner or native part.",
+  "order": "58148 draw: paintSnow -> paintGround -> paintShore -> paintCells -> draw cliffs -> drawRamps -> ordinary layers. All foreground alpha/roles retained. Ground only shows through partial alpha.",
+  "serialization": "terrain.theme.iceGround = one row-major digit 0..2 for every logical tile. Omit if all wind. Each full stroke, erase, fill uses ordinary theme history. Only icefield skin. Nonflat cells cannot receive active color.",
+  "radiusAB": [
+    2,
+    2
+  ],
+  "invalidation": "Full classification in AB ±2 inclusive even across block boundaries. Refresh every overlapping 640×480 world chunk on paint, removal or terrain edits. Invalidate for seed and snow phase too.",
+  "limits": "No color on off-map or excluded centres. Omit both from neighbourhood sums and renormalize valid weights. Never treat missing halo as off-map. Erase selects wind at that cell, adjacent colours may naturally feather across. Full erase restores the original.",
+  "shading": "Continuous advected quadratic support. Edge bias uses V1 native plate ridges, drift and three scales of seeded wind. Compressed grain and intermittent scuffs across two travel axes. Schist frost retains local wind highlights. Homogeneous support skips edge mixing. No extra alpha, mask or depth.",
+  "tests": {
+    "inputRGBA": [
+      182,
+      202,
+      223,
+      255
+    ],
+    "cellAt": "((a+2*b)%7+7)%7%3",
+    "protectedAt": "(x-y)%13===0",
+    "runs": [
+      {
+        "origin": [
+          -57,
+          -29
+        ],
+        "seed": 0,
+        "width": 149,
+        "height": 87,
+        "changed": 10633,
+        "sha256RGBA": "13070cd7519d906f0b899f8313ee75f17c68a257b9ec83b3689bd38e041390ed"
+      },
+      {
+        "origin": [
+          598,
+          436
+        ],
+        "seed": 48271,
+        "width": 149,
+        "height": 87,
+        "changed": 10511,
+        "sha256RGBA": "ee7c050dcf1164f6ba19916b820f5cb8f546c3d97a821d87f79f8e5cb9898980"
+      },
+      {
+        "origin": [
+          1287,
+          961
+        ],
+        "seed": 4294967295,
+        "width": 149,
+        "height": 87,
+        "changed": 9848,
+        "sha256RGBA": "a187dccf440d0b303eb7796a41396e3dbf41c6a02f36c9c04b4319debb332889"
+      }
+    ]
+  }
+}

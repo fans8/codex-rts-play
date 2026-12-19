@@ -1,0 +1,3844 @@
+{
+  "packSHA256": "7d4bbe128a3e0a5b83bbe849f9c7452438c12dea5081bf4ad3b92464f96cc8b4",
+  "packBytes": 2196457,
+  "parts": {
+    "32NW-3-bed": {
+      "id": "32NW-3-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -95,
+        0
+      ],
+      "size": [
+        159,
+        112
+      ],
+      "pixels": 9216,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-3-bed.png",
+        "bytes": 20843,
+        "sha256": "e4716cb5e1332bb0944adb4648d352c79f4038f11732bc29ac640b5af87b834b"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-3-bed-z.png",
+        "bytes": 971,
+        "sha256": "e4a6fcd192fc90b59f0e34736b2ecd093d01153a06e9c7f804907c4210d2627b"
+      },
+      "version": "V1"
+    },
+    "32NW-j0": {
+      "id": "32NW-j0",
+      "role": "shoulder",
+      "level": 6,
+      "anchor": "crest",
+      "offset": [
+        0,
+        -3
+      ],
+      "size": [
+        64,
+        67
+      ],
+      "pixels": 256,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-j0.png",
+        "bytes": 1114,
+        "sha256": "9996234d6c17adddd63ca9bf5c705adc0d613ff213412b1ef6ca899b86899bdb"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-j0-z.png",
+        "bytes": 540,
+        "sha256": "96b010d480edf431f82a2443b1466164d2cfb785be3402824a7af79e8f9e85a3"
+      },
+      "version": "V1"
+    },
+    "32NW-jW": {
+      "id": "32NW-jW",
+      "role": "shoulder",
+      "level": 8,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "pixels": 1056,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-jW.png",
+        "bytes": 3262,
+        "sha256": "31c876aecc640acfe872d9e8211a76d5693ab0b969ed17b00278e3fe3c77bdb1"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-jW-z.png",
+        "bytes": 510,
+        "sha256": "60f71c1f26d1349d630ca2f6f9731c244d3fb6be6e072c1a55eca0b9524df825"
+      },
+      "version": "V1"
+    },
+    "32NW-bank": {
+      "id": "32NW-bank",
+      "role": "shoulder sand",
+      "level": 8.2,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        23
+      ],
+      "size": [
+        64,
+        57
+      ],
+      "pixels": 1444,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-bank.png",
+        "bytes": 5350,
+        "sha256": "987a915a0dfc9beb97335bb6260a89a69a726b7e108c6566dc3f9a0762ab802f"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-bank-z.png",
+        "bytes": 1154,
+        "sha256": "c4cb77d676a59bd9b073421f1feb899147e629e360f513496f843e271876aa94"
+      },
+      "version": "V1"
+    },
+    "32NW-cast": {
+      "id": "32NW-cast",
+      "role": "shadow",
+      "level": 2,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        32
+      ],
+      "size": [
+        63,
+        53
+      ],
+      "pixels": 1542,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-cast.png",
+        "bytes": 1098,
+        "sha256": "36f692ac939b799a4fc14e16de3be46a9bf21db98675831e181829ec1d3d9fac"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-cast-z.png",
+        "bytes": 1083,
+        "sha256": "f91cbccaafa61687ed5930f2b0b21290b36ee28d43aa393744cc54572b1e0fcc"
+      },
+      "version": "V1"
+    },
+    "32NW-3-toe": {
+      "id": "32NW-3-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -107,
+        -6
+      ],
+      "size": [
+        146,
+        85
+      ],
+      "pixels": 5388,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-3-toe.png",
+        "bytes": 17534,
+        "sha256": "4665d45124fcfee22bd2b5bb6a36a9f68749ccc8784ca236ac8ebd48e6f41c83"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-3-toe-z.png",
+        "bytes": 6027,
+        "sha256": "304ff965f8520451dead6b2e2d163372f0fc11136066833b912b4b27ee8d0e7e"
+      },
+      "version": "V1"
+    },
+    "32NW-6-bed": {
+      "id": "32NW-6-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -191,
+        0
+      ],
+      "size": [
+        255,
+        160
+      ],
+      "pixels": 18432,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-6-bed.png",
+        "bytes": 41270,
+        "sha256": "35b65c52231cfb676cc8a067570bd93776bae39cc3ffb15e47c74aaf52cce550"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-6-bed-z.png",
+        "bytes": 1529,
+        "sha256": "3ba2a5ca675da4026716832dcdb16adc171ae2417675ca85ff3f8460f8571dd4"
+      },
+      "version": "V1"
+    },
+    "32NW-6-toe": {
+      "id": "32NW-6-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -203,
+        -6
+      ],
+      "size": [
+        249,
+        137
+      ],
+      "pixels": 10046,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-6-toe.png",
+        "bytes": 33006,
+        "sha256": "dc6eea3f33ac4d661afbb3ad15b63795f1cbe9dca5c00fb1c74ce03a09268265"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-6-toe-z.png",
+        "bytes": 10840,
+        "sha256": "379061f77fad68bce0e6ddd852c5cf75a8a06d7fb0a3e2ec0b5d7a497bd288d1"
+      },
+      "version": "V1"
+    },
+    "32SW-3-bed": {
+      "id": "32SW-3-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        158,
+        48
+      ],
+      "pixels": 3072,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-3-bed.png",
+        "bytes": 8120,
+        "sha256": "0343b2f792cfa09ca7eacab03c147c57aab181429ef6cc58aa9dc9ecb5305ff3"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-3-bed-z.png",
+        "bytes": 382,
+        "sha256": "533f296f128a60681feb328df1ac0ea75a8e085f8629ef6ff28d5b53a9426e56"
+      },
+      "version": "V1"
+    },
+    "32SW-j0": {
+      "id": "32SW-j0",
+      "role": "shoulder",
+      "level": 6,
+      "anchor": "crest",
+      "offset": [
+        0,
+        -4
+      ],
+      "size": [
+        64,
+        4
+      ],
+      "pixels": 255,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-j0.png",
+        "bytes": 1009,
+        "sha256": "69cceabdcbb9f4cd87e2c844e3b7aeb454bba4119db17513e243109b4e69d927"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-j0-z.png",
+        "bytes": 511,
+        "sha256": "a0df824e4aeaadc059eeb3ca96026c34b407cae799749ff2366606da6820b85e"
+      },
+      "version": "V1"
+    },
+    "32SW-jW": {
+      "id": "32SW-jW",
+      "role": "shoulder",
+      "level": 8,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        63,
+        32
+      ],
+      "pixels": 1024,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-jW.png",
+        "bytes": 3039,
+        "sha256": "91044447364d13747f7a2bf7a4534da49e812f6e1d64f93b8d8238fe73d847a5"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-jW-z.png",
+        "bytes": 298,
+        "sha256": "6b2303e6f54a6b3db6cdc9606113b9306045638e108ce0ae8b18f17293215468"
+      },
+      "version": "V1"
+    },
+    "32SW-bank": {
+      "id": "32SW-bank",
+      "role": "shoulder sand",
+      "level": 8.2,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        5
+      ],
+      "size": [
+        63,
+        42
+      ],
+      "pixels": 945,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/32SW-bank.png",
+        "bytes": 3759,
+        "sha256": "070b6a3d5589e47fa1c59e2256a13ac112a690fddc2f1a6966a90a402142c8c3"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/32SW-bank-z.png",
+        "bytes": 1611,
+        "sha256": "4767834e2438ef83e6e3e78c4f641d82abfc28101734c72692c790a2d7dff396"
+      },
+      "version": "V2"
+    },
+    "32SW-cast": {
+      "id": "32SW-cast",
+      "role": "shadow",
+      "level": 2,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        1
+      ],
+      "size": [
+        63,
+        54
+      ],
+      "pixels": 1540,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-cast.png",
+        "bytes": 1035,
+        "sha256": "1a6181045baa05a64868d09ffe2c20f1ad8d451702f87befbb46805343638a7d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-cast-z.png",
+        "bytes": 1026,
+        "sha256": "df755ed9ab84f82c1eea6a844645fb06c83597c53fb945533acc17c9d4b1c39b"
+      },
+      "version": "V1"
+    },
+    "32SW-3-toe": {
+      "id": "32SW-3-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        159,
+        60
+      ],
+      "pixels": 2725,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-3-toe.png",
+        "bytes": 9236,
+        "sha256": "27c869d8cba59117020b1b40b524716d3025d27a3bbe28a56c75005661f80ba7"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-3-toe-z.png",
+        "bytes": 2958,
+        "sha256": "537244fe7b92266e886f2053fadc7f248224fb6fbdf4a3d2d26983a86814f884"
+      },
+      "version": "V1"
+    },
+    "32SW-6-bed": {
+      "id": "32SW-6-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        254,
+        96
+      ],
+      "pixels": 6144,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-6-bed.png",
+        "bytes": 16417,
+        "sha256": "192f27bc739065b2118cda7b9c30fd73d41e78b969dc4ec59d7678add76d52ca"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-6-bed-z.png",
+        "bytes": 669,
+        "sha256": "d1ee80b0a7484fcd001405d1cef4b6b126a3263472e6ac2ff68fa7873304f5e3"
+      },
+      "version": "V1"
+    },
+    "32SW-6-toe": {
+      "id": "32SW-6-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        258,
+        108
+      ],
+      "pixels": 4869,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-6-toe.png",
+        "bytes": 16726,
+        "sha256": "99b114a3fdbeb8929f4890793383ace945ecfbc0b1304bb3c2bb1ad2a050e8e3"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-6-toe-z.png",
+        "bytes": 4803,
+        "sha256": "bd6a029018b574db62dfa3b6b560556e6a8666912071cc316b8e1518faa7d41f"
+      },
+      "version": "V1"
+    },
+    "32SW-8-bed": {
+      "id": "32SW-8-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        318,
+        128
+      ],
+      "pixels": 8192,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-8-bed.png",
+        "bytes": 22110,
+        "sha256": "67c83b9abef12a243399a9600b9ef045d848bd2ac935776e2fec4dba92822286"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-8-bed-z.png",
+        "bytes": 809,
+        "sha256": "7c6a8a96a4204cfbe4de4e8cbecf1096710adc1e42c1bda9ec5196d356a5d224"
+      },
+      "version": "V1"
+    },
+    "32SW-8-toe": {
+      "id": "32SW-8-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        319,
+        140
+      ],
+      "pixels": 6247,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-8-toe.png",
+        "bytes": 21574,
+        "sha256": "d6119404c096a1542d2b8c1cd8fb3d2f6a61598792956a1405cfc0ac1d44d9d0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-8-toe-z.png",
+        "bytes": 6380,
+        "sha256": "7a0429ba91c9942f954cdaaa5c62f994a7ce2fe5710208720080bf0d2c1169cc"
+      },
+      "version": "V1"
+    },
+    "32SW-10-bed": {
+      "id": "32SW-10-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        382,
+        160
+      ],
+      "pixels": 10240,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-10-bed.png",
+        "bytes": 27939,
+        "sha256": "7147d905aaa2ea069df8892a87e117ae9d313129f568b59f7994d6779c6663ef"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-10-bed-z.png",
+        "bytes": 953,
+        "sha256": "127565dbfcb367d8879b96456edb4807b9a5709cd9dd2270d72b588145f4877a"
+      },
+      "version": "V1"
+    },
+    "32SW-10-toe": {
+      "id": "32SW-10-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        376,
+        172
+      ],
+      "pixels": 7754,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-10-toe.png",
+        "bytes": 26815,
+        "sha256": "264118ca6d28e6840f9b7e8e80b6b05b124d6bce2f0f7b709f484fd8bdd67d55"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SW-10-toe-z.png",
+        "bytes": 7869,
+        "sha256": "291ed0e9ed9eeb0b53c89540a47b7fdf2b3604ba3059ae37870fa97be49f1b23"
+      },
+      "version": "V1"
+    },
+    "32SE-3-bed": {
+      "id": "32SE-3-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -159,
+        0
+      ],
+      "size": [
+        158,
+        48
+      ],
+      "pixels": 3072,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-3-bed.png",
+        "bytes": 8171,
+        "sha256": "f99af4d524349e244237fca7e2dfd964b79d7100678f64806855080e9ae442b0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-3-bed-z.png",
+        "bytes": 385,
+        "sha256": "0b94d6a453f0945d3327941dceba683ee5d0e1424790297ad13f5fb40ae4026b"
+      },
+      "version": "V1"
+    },
+    "32SE-j0": {
+      "id": "32SE-j0",
+      "role": "shoulder",
+      "level": 6,
+      "anchor": "crest",
+      "offset": [
+        -64,
+        -4
+      ],
+      "size": [
+        64,
+        4
+      ],
+      "pixels": 255,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-j0.png",
+        "bytes": 1019,
+        "sha256": "1d596daf3c85f3319bb812d1bfd7f3538c6171bd4ec5c6265cdce10defb102b9"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-j0-z.png",
+        "bytes": 510,
+        "sha256": "e5690e6cb791e4da7229b2d167f04f27512085ae11e50fe6e03e6459d471b65d"
+      },
+      "version": "V1"
+    },
+    "32SE-jW": {
+      "id": "32SE-jW",
+      "role": "shoulder",
+      "level": 8,
+      "anchor": "outerCrest",
+      "offset": [
+        -63,
+        0
+      ],
+      "size": [
+        63,
+        32
+      ],
+      "pixels": 1024,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-jW.png",
+        "bytes": 3071,
+        "sha256": "133931958552f2316c806a912a87ba2f77eee9bdb66bf0ad23114f23839d52c8"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-jW-z.png",
+        "bytes": 358,
+        "sha256": "32059c9fee832cf143ffe4fd0dceab80ad3dad7f54f89dad35a5216a01093404"
+      },
+      "version": "V1"
+    },
+    "32SE-bank": {
+      "id": "32SE-bank",
+      "role": "shoulder sand",
+      "level": 8.2,
+      "anchor": "outerCrest",
+      "offset": [
+        -63,
+        5
+      ],
+      "size": [
+        63,
+        40
+      ],
+      "pixels": 934,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/32SE-bank.png",
+        "bytes": 3676,
+        "sha256": "a4f593cbcf53d039a8a2c1c34277f134a2d94f13e75b45853ddd458f8bda0140"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/32SE-bank-z.png",
+        "bytes": 1585,
+        "sha256": "a732dd81f9a764602cc5391151038a145e54daf6ec707fe19a31d4f9961addc0"
+      },
+      "version": "V2"
+    },
+    "32SE-cast": {
+      "id": "32SE-cast",
+      "role": "shadow",
+      "level": 2,
+      "anchor": "outerCrest",
+      "offset": [
+        -63,
+        1
+      ],
+      "size": [
+        63,
+        54
+      ],
+      "pixels": 1535,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-cast.png",
+        "bytes": 975,
+        "sha256": "007d039c3f15b837de6dd2764c4d572b3882d9c463e5d22cdc92950c6694d42d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-cast-z.png",
+        "bytes": 955,
+        "sha256": "3bec45810e566ca245a897b1c670dc9f767e0face8bd7c4197ed2e201ed4f4d4"
+      },
+      "version": "V1"
+    },
+    "32SE-3-toe": {
+      "id": "32SE-3-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -145,
+        -6
+      ],
+      "size": [
+        156,
+        60
+      ],
+      "pixels": 2601,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-3-toe.png",
+        "bytes": 8933,
+        "sha256": "a5ce308a7cb5e4779a18cca67bb9126eead702af20918cada466462a5736699f"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-3-toe-z.png",
+        "bytes": 2751,
+        "sha256": "96747d031fddc712b8f3dd4f69ac23d46a6a2435b43a7b3a407568082d5da966"
+      },
+      "version": "V1"
+    },
+    "32SE-6-bed": {
+      "id": "32SE-6-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -255,
+        0
+      ],
+      "size": [
+        254,
+        96
+      ],
+      "pixels": 6144,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-6-bed.png",
+        "bytes": 16118,
+        "sha256": "7805b192083827eef1b8e7abf36c66bf6c6176f261f46bfda36db819a6c57201"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-6-bed-z.png",
+        "bytes": 556,
+        "sha256": "779c0e3138df924175de7f705f4acd4bcb84e8ecd5232572e89e45364fcdc77a"
+      },
+      "version": "V1"
+    },
+    "32SE-6-toe": {
+      "id": "32SE-6-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -243,
+        -6
+      ],
+      "size": [
+        254,
+        108
+      ],
+      "pixels": 4781,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-6-toe.png",
+        "bytes": 16412,
+        "sha256": "7051131191473e4be994843ef51f821a2e92d96c42956afb535f38a2f3d3640d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-6-toe-z.png",
+        "bytes": 4693,
+        "sha256": "ef4ffa370d228512ce68f4d86d6d36b1e6332136423bff8a473e27a0e225117c"
+      },
+      "version": "V1"
+    },
+    "64NE-3-bed": {
+      "id": "64NE-3-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        0
+      ],
+      "size": [
+        223,
+        176
+      ],
+      "pixels": 18432,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-3-bed.png",
+        "bytes": 38012,
+        "sha256": "71eb08979730e2d8548e22794f0695582a7a9a5b6c6e2c80938ea1e1aae3aa4d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-3-bed-z.png",
+        "bytes": 2006,
+        "sha256": "6a5ca28deaeb8c82a4f6cc8fc1b6c667985c3bd0cdfd857ac0b74444652a1c60"
+      },
+      "version": "V1"
+    },
+    "64NE-j0": {
+      "id": "64NE-j0",
+      "role": "shoulder",
+      "level": 6,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        -3
+      ],
+      "size": [
+        128,
+        131
+      ],
+      "pixels": 512,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-j0.png",
+        "bytes": 2266,
+        "sha256": "6fb942c429aa9b105e8901a501b7723dd158c0602809ecb1d6c2c30220f7215d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-j0-z.png",
+        "bytes": 1376,
+        "sha256": "a6a3363aebfa6be77d6bd99f95f6a0d5fec0fb9c40ffc5628b76ea89b96fd990"
+      },
+      "version": "V1"
+    },
+    "64NE-jW": {
+      "id": "64NE-jW",
+      "role": "shoulder",
+      "level": 8,
+      "anchor": "outerCrest",
+      "offset": [
+        -128,
+        0
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "pixels": 4160,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-jW.png",
+        "bytes": 11563,
+        "sha256": "55e8b40dc95b6475337e88e5846a7f129bd08254e4546c48f9c399cf0170bc5d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-jW-z.png",
+        "bytes": 949,
+        "sha256": "cd38abf55b36d95a7b7297df19c7e696d861000e8c273971c70c0517466a507d"
+      },
+      "version": "V1"
+    },
+    "64NE-bank": {
+      "id": "64NE-bank",
+      "role": "shoulder sand",
+      "level": 8.2,
+      "anchor": "outerCrest",
+      "offset": [
+        -127,
+        52
+      ],
+      "size": [
+        127,
+        87
+      ],
+      "pixels": 3327,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/64NE-bank.png",
+        "bytes": 11306,
+        "sha256": "86c45914b500f635a9488824de04deb55c6209730c3d952616b1ea06ebb89921"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/64NE-bank-z.png",
+        "bytes": 3387,
+        "sha256": "daff14af3b5092201a8862bcb5652c69f05890a41ee06d1fc983a78650b7224e"
+      },
+      "version": "V2"
+    },
+    "64NE-cast": {
+      "id": "64NE-cast",
+      "role": "shadow",
+      "level": 2,
+      "anchor": "outerCrest",
+      "offset": [
+        -127,
+        64
+      ],
+      "size": [
+        127,
+        85
+      ],
+      "pixels": 3135,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-cast.png",
+        "bytes": 1214,
+        "sha256": "c784b3cb2a16f0d11d8ec5586a7dafb611bd070d738b009ddb9d5940d98e129a"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-cast-z.png",
+        "bytes": 1215,
+        "sha256": "302b65c20013bdf2c7f4c8d1974d1a8b2e99693f7e9ee0e86ee323f6b3dd64a8"
+      },
+      "version": "V1"
+    },
+    "64NE-3-toe": {
+      "id": "64NE-3-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -35,
+        -6
+      ],
+      "size": [
+        142,
+        90
+      ],
+      "pixels": 5539,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-3-toe.png",
+        "bytes": 18112,
+        "sha256": "1665a14e8f369ea20041bb7aaf1b4aeb435775d88eca1672252cd514c4a93d25"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-3-toe-z.png",
+        "bytes": 6210,
+        "sha256": "18d34de28773ac301de593bcf9ef4b248520f704ca855a71a8e72d99dc6649ed"
+      },
+      "version": "V1"
+    },
+    "64NE-6-bed": {
+      "id": "64NE-6-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        0
+      ],
+      "size": [
+        319,
+        224
+      ],
+      "pixels": 36864,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-6-bed.png",
+        "bytes": 73479,
+        "sha256": "77a94a15231c19d3f29996409a1ea01c76ee2e02c4828311675d66431ea5848f"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-6-bed-z.png",
+        "bytes": 2861,
+        "sha256": "f12b3d06ac124496a135840503c4ff63247d7debd309ea171f0f0aba3dba9b2b"
+      },
+      "version": "V1"
+    },
+    "64NE-6-toe": {
+      "id": "64NE-6-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -32,
+        -6
+      ],
+      "size": [
+        235,
+        137
+      ],
+      "pixels": 9894,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-6-toe.png",
+        "bytes": 32221,
+        "sha256": "54db45af0a032e8b15851f4391d7b41e717b5bc5f7bfbf9dc5a464a1240e7d1b"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-6-toe-z.png",
+        "bytes": 10682,
+        "sha256": "6a2e467f462943ac9fdc3b135f28cbb2a1e41bb378e686589df818969d98885b"
+      },
+      "version": "V1"
+    },
+    "64SW-3-bed": {
+      "id": "64SW-3-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        222,
+        48
+      ],
+      "pixels": 6144,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-3-bed.png",
+        "bytes": 14391,
+        "sha256": "7a5d3b13f210de14142469091937838ccd3a044a6e499099521ccd1e4b64359a"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-3-bed-z.png",
+        "bytes": 628,
+        "sha256": "02011184e10f1e222950bfe7d09edb16916bed5d13bede803a6fe8c081e91002"
+      },
+      "version": "V1"
+    },
+    "64SW-j0": {
+      "id": "64SW-j0",
+      "role": "shoulder",
+      "level": 6,
+      "anchor": "crest",
+      "offset": [
+        0,
+        -4
+      ],
+      "size": [
+        128,
+        4
+      ],
+      "pixels": 511,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-j0.png",
+        "bytes": 1773,
+        "sha256": "48fa381b018edc847c719c04676d8b8889d60b7ffaad523f7fca9c5b97a3f088"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-j0-z.png",
+        "bytes": 924,
+        "sha256": "a86139a89d5fd7fa6220fc23e7f39e31586e26be202d682ab982744bf59e025e"
+      },
+      "version": "V1"
+    },
+    "64SW-jW": {
+      "id": "64SW-jW",
+      "role": "shoulder",
+      "level": 8,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        127,
+        64
+      ],
+      "pixels": 4096,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-jW.png",
+        "bytes": 10465,
+        "sha256": "08e4c8e1684137e726371aa2b854281aa733e8d5d8d186b6895491307cc10578"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-jW-z.png",
+        "bytes": 656,
+        "sha256": "b6e64211aa7e8f9c7061bd509e6e3b8663e452b084fd5bd25cdec95d1b4db729"
+      },
+      "version": "V1"
+    },
+    "64SW-bank": {
+      "id": "64SW-bank",
+      "role": "shoulder sand",
+      "level": 8.2,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        5
+      ],
+      "size": [
+        128,
+        83
+      ],
+      "pixels": 2949,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/64SW-bank.png",
+        "bytes": 10536,
+        "sha256": "4a0d355a022647c54a909d11db484a3bb421e69ff218b95436b0bdf2c53b3ea0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/64SW-bank-z.png",
+        "bytes": 3293,
+        "sha256": "707f1d9671f2b4bbd0e7eda51edd220beeeff21a480e650f67c6a8afb9516e5f"
+      },
+      "version": "V2"
+    },
+    "64SW-cast": {
+      "id": "64SW-cast",
+      "role": "shadow",
+      "level": 2,
+      "anchor": "outerCrest",
+      "offset": [
+        0,
+        1
+      ],
+      "size": [
+        127,
+        86
+      ],
+      "pixels": 3140,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-cast.png",
+        "bytes": 1224,
+        "sha256": "e8eae62db8c8bf8c9d589a09ca260f7df94680e20be014f674eaa94948945b66"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-cast-z.png",
+        "bytes": 1232,
+        "sha256": "eb3090ff9f7f2df7980ce77f7d39e428e544db1f0ab6e8170c9c1d772a8c2100"
+      },
+      "version": "V1"
+    },
+    "64SW-3-toe": {
+      "id": "64SW-3-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        160,
+        60
+      ],
+      "pixels": 2720,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-3-toe.png",
+        "bytes": 9060,
+        "sha256": "0e20e09e7ee2bebfde25347f7581868e69c404cee06fe4a0d47afa8312e00d3d"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-3-toe-z.png",
+        "bytes": 2960,
+        "sha256": "e4d26d02f403168f8f7fed9bcd0b1e5481d9a5afd6a91175a394c207f9efebb7"
+      },
+      "version": "V1"
+    },
+    "64SW-6-bed": {
+      "id": "64SW-6-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        318,
+        96
+      ],
+      "pixels": 12288,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-6-bed.png",
+        "bytes": 28884,
+        "sha256": "35344cb0438d5f59d1163ef077722b112e9cc0ede655f5dc0b20e262479bdf17"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-6-bed-z.png",
+        "bytes": 952,
+        "sha256": "caa38368ab8e3bd1f9a6809319559581dff112738b42bdb923131eb0e9240ddd"
+      },
+      "version": "V1"
+    },
+    "64SW-6-toe": {
+      "id": "64SW-6-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        257,
+        108
+      ],
+      "pixels": 4839,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-6-toe.png",
+        "bytes": 16516,
+        "sha256": "1ae7a115ee9167c515fb5d08e4c33c9bf90656e966fd74e61cc4646128f5ebca"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-6-toe-z.png",
+        "bytes": 4850,
+        "sha256": "b0be1a2ffd60012203b87e0c47392b7e4ca98d3ace16a6f413bdcde97fb7e6a2"
+      },
+      "version": "V1"
+    },
+    "64SE-3-bed": {
+      "id": "64SE-3-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -223,
+        0
+      ],
+      "size": [
+        222,
+        48
+      ],
+      "pixels": 6144,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-3-bed.png",
+        "bytes": 14148,
+        "sha256": "c7d1d6781a1329faae58b42684090d4629f15028de299e45e06ba5235d4d5675"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-3-bed-z.png",
+        "bytes": 598,
+        "sha256": "2cee3e837e099ef2bfb04b58f222bdf8e959e1d6755889874c88a924f04d7f64"
+      },
+      "version": "V1"
+    },
+    "64SE-j0": {
+      "id": "64SE-j0",
+      "role": "shoulder",
+      "level": 6,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        -4
+      ],
+      "size": [
+        128,
+        4
+      ],
+      "pixels": 511,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-j0.png",
+        "bytes": 1759,
+        "sha256": "f0ca45bde6fb7774ff26767fbd511c821062f382cd5382d3e041e6a0a6f7469e"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-j0-z.png",
+        "bytes": 923,
+        "sha256": "83c7539e14b37c74ac83bc3a0e08851d36b45d8a6182b1cfbbf5119fbbde43ef"
+      },
+      "version": "V1"
+    },
+    "64SE-jW": {
+      "id": "64SE-jW",
+      "role": "shoulder",
+      "level": 8,
+      "anchor": "outerCrest",
+      "offset": [
+        -127,
+        0
+      ],
+      "size": [
+        127,
+        64
+      ],
+      "pixels": 4096,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-jW.png",
+        "bytes": 10366,
+        "sha256": "4fdf0ec45aab98cd9f33e91a868de32b22ae400a5e4f94cd6ec6c47c1eafb93e"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-jW-z.png",
+        "bytes": 790,
+        "sha256": "2a2fe47bf74b452c2528d766c283d2f65c2cbc39389e60cf5ffb7f6424060ca6"
+      },
+      "version": "V1"
+    },
+    "64SE-bank": {
+      "id": "64SE-bank",
+      "role": "shoulder sand",
+      "level": 8.2,
+      "anchor": "outerCrest",
+      "offset": [
+        -128,
+        5
+      ],
+      "size": [
+        128,
+        81
+      ],
+      "pixels": 2928,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/64SE-bank.png",
+        "bytes": 10453,
+        "sha256": "6d58738c2cc94555125e1f380b77bca2c9f14ca5fea125a21039eb7d30efef82"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/revision-v2/kit/64SE-bank-z.png",
+        "bytes": 3297,
+        "sha256": "b5146572e389f475a9bfe602af787a6f5c72e0eafe7cfb74415a242b259c25df"
+      },
+      "version": "V2"
+    },
+    "64SE-cast": {
+      "id": "64SE-cast",
+      "role": "shadow",
+      "level": 2,
+      "anchor": "outerCrest",
+      "offset": [
+        -127,
+        1
+      ],
+      "size": [
+        127,
+        86
+      ],
+      "pixels": 3135,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-cast.png",
+        "bytes": 1130,
+        "sha256": "6acd18f0bf394e3b320b4aa9bcc40b40023ce682c9b84b049e43f103f3762bcb"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-cast-z.png",
+        "bytes": 1091,
+        "sha256": "0b1334880e96d23d7f52daaf42b02e872990430407e202efe277453e423dc6f7"
+      },
+      "version": "V1"
+    },
+    "64SE-3-toe": {
+      "id": "64SE-3-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -144,
+        -6
+      ],
+      "size": [
+        155,
+        60
+      ],
+      "pixels": 2610,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-3-toe.png",
+        "bytes": 8864,
+        "sha256": "6b7c33925d3fd11b57d069ed7e117c31b6153119c8b25b45d354424406dff228"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-3-toe-z.png",
+        "bytes": 2679,
+        "sha256": "269fe39419c56e268f9edbb3ba9190d43258b4ffa721b9dcfe27371203e96ae4"
+      },
+      "version": "V1"
+    },
+    "64SE-6-bed": {
+      "id": "64SE-6-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -319,
+        0
+      ],
+      "size": [
+        318,
+        96
+      ],
+      "pixels": 12288,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-6-bed.png",
+        "bytes": 28490,
+        "sha256": "dc249ba9bbd52928f6e6172d46f2ad6d777986dfccf104e8219926742da8d2a9"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-6-bed-z.png",
+        "bytes": 871,
+        "sha256": "a8fb4c1b6f07507a3ed4f351f38c0d848b94e8f33beb0881867ffdf81beef0d7"
+      },
+      "version": "V1"
+    },
+    "64SE-6-toe": {
+      "id": "64SE-6-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -244,
+        -6
+      ],
+      "size": [
+        255,
+        108
+      ],
+      "pixels": 4821,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-6-toe.png",
+        "bytes": 16627,
+        "sha256": "52843b6506a08f6e724c4389e7f0d90f4337fe2842f64bb739d5bc16c09be6b3"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-6-toe-z.png",
+        "bytes": 4952,
+        "sha256": "77557c20358f3d2f542ad38fa5050c8919f41fbf2bed55ab8b52b737030bb7dd"
+      },
+      "version": "V1"
+    },
+    "64SE-8-bed": {
+      "id": "64SE-8-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -383,
+        0
+      ],
+      "size": [
+        382,
+        128
+      ],
+      "pixels": 16384,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-8-bed.png",
+        "bytes": 38884,
+        "sha256": "4f7d54c7b4d0bc8b69b90cf9580113c8ea15540f28647396b086b0423a71dfba"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-8-bed-z.png",
+        "bytes": 1055,
+        "sha256": "d711de316dc38855522338bc97e92644da5242183faa2c7a8f08e1a4d724c1e0"
+      },
+      "version": "V1"
+    },
+    "64SE-8-toe": {
+      "id": "64SE-8-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -303,
+        -6
+      ],
+      "size": [
+        314,
+        140
+      ],
+      "pixels": 6265,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-8-toe.png",
+        "bytes": 21751,
+        "sha256": "ba110ee895f30536a47f65dba8132f31e772cc3628634d9a479c8073c60ccf0f"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-8-toe-z.png",
+        "bytes": 6111,
+        "sha256": "106cb0100b6d205f2a66a80f9440706851661943d5e512126d71845d90fdb12d"
+      },
+      "version": "V1"
+    },
+    "64SE-10-bed": {
+      "id": "64SE-10-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -447,
+        0
+      ],
+      "size": [
+        446,
+        160
+      ],
+      "pixels": 20480,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-10-bed.png",
+        "bytes": 48787,
+        "sha256": "23ac7ab7a7ff537119ccd501332c2ccf53fd45b53e67bfd04f252d4563d29e85"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-10-bed-z.png",
+        "bytes": 1252,
+        "sha256": "382f67dd2de44a46e2b0c0ea39fc51e94e87fbcd2e57e342d576a1fda3616abc"
+      },
+      "version": "V1"
+    },
+    "64SE-10-toe": {
+      "id": "64SE-10-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -372,
+        -6
+      ],
+      "size": [
+        383,
+        172
+      ],
+      "pixels": 7589,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-10-toe.png",
+        "bytes": 26359,
+        "sha256": "94988cc6c12ab80e7aa74244d5472d5ba5c8c5a04599928d813ae0c0233be485"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SE-10-toe-z.png",
+        "bytes": 7870,
+        "sha256": "af3953d8f64dfe17b633d67e7137da18cfd5b171f4f9e95b7993ed5027bbc511"
+      },
+      "version": "V1"
+    },
+    "32NW-8-bed": {
+      "id": "32NW-8-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -255,
+        0
+      ],
+      "size": [
+        319,
+        192
+      ],
+      "pixels": 24576,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-8-bed.png",
+        "bytes": 55076,
+        "sha256": "7751aba2081960cee75ac5921121204af15654363f1365b64860d06ecc1389c0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-8-bed-z.png",
+        "bytes": 1813,
+        "sha256": "a04b83eceba5b1c12adfd13c669c8af7e020d2f9c30b9e7f86b76f4729c80fa1"
+      },
+      "version": "V1"
+    },
+    "32NW-8-toe": {
+      "id": "32NW-8-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -267,
+        -6
+      ],
+      "size": [
+        305,
+        164
+      ],
+      "pixels": 13067,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-8-toe.png",
+        "bytes": 43391,
+        "sha256": "86d94475d447654433eb7f97eb98e104a41953bd43ef0fcffc04990a9512b167"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-8-toe-z.png",
+        "bytes": 14126,
+        "sha256": "83aeafc153b01359eb590667a29310f615146c072be13ab9e7e6e4290d55a9d3"
+      },
+      "version": "V1"
+    },
+    "32NW-10-bed": {
+      "id": "32NW-10-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -319,
+        0
+      ],
+      "size": [
+        383,
+        224
+      ],
+      "pixels": 30720,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-10-bed.png",
+        "bytes": 70230,
+        "sha256": "ef311604f290430093ee57e536da0bba296e8418fb90c2eaf4a38f8af896239a"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-10-bed-z.png",
+        "bytes": 2072,
+        "sha256": "f232e5aa240c0f6facb7cf129ffb11a0e354badac3d44997cf55de57f0d1fc14"
+      },
+      "version": "V1"
+    },
+    "32NW-10-toe": {
+      "id": "32NW-10-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -331,
+        -6
+      ],
+      "size": [
+        370,
+        201
+      ],
+      "pixels": 15701,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-10-toe.png",
+        "bytes": 52495,
+        "sha256": "e8fcd95548b78fddbfb407ad29e9cfdfc629355c6cd0a72daa3f7d8c668eeede"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32NW-10-toe-z.png",
+        "bytes": 17418,
+        "sha256": "68d7c755dfa606f091a0350110279b3655e2c82dddbe8f80bb887378c02c238a"
+      },
+      "version": "V1"
+    },
+    "32SE-8-bed": {
+      "id": "32SE-8-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -319,
+        0
+      ],
+      "size": [
+        318,
+        128
+      ],
+      "pixels": 8192,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-8-bed.png",
+        "bytes": 21932,
+        "sha256": "455262f02aeb1132880761a9e4529b5421518f7b2fa975ffce823891a01a465e"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-8-bed-z.png",
+        "bytes": 699,
+        "sha256": "59cdc9a312493c5cf2441389bd340babf06262e4a762a17fe501cb0bdb31a108"
+      },
+      "version": "V1"
+    },
+    "32SE-8-toe": {
+      "id": "32SE-8-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -307,
+        -6
+      ],
+      "size": [
+        318,
+        140
+      ],
+      "pixels": 6268,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-8-toe.png",
+        "bytes": 21706,
+        "sha256": "e5bb59c146b4eb8c0db769d37c6d8a00b71641e9d89126abdfd1a7cb5bf954c4"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-8-toe-z.png",
+        "bytes": 6138,
+        "sha256": "3888475ef892435431cf966aa00236761772fac183a64159ba425072142ba74b"
+      },
+      "version": "V1"
+    },
+    "32SE-10-bed": {
+      "id": "32SE-10-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -383,
+        0
+      ],
+      "size": [
+        382,
+        160
+      ],
+      "pixels": 10240,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-10-bed.png",
+        "bytes": 27750,
+        "sha256": "ba472f75b241bc134b6daf07013165fd78eec58d67cd6778888098d68bec07f0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-10-bed-z.png",
+        "bytes": 845,
+        "sha256": "7a3b84544df46cde570a526cb492ed2ce3d30a305d8f5ae49987a20d2ad3ef6d"
+      },
+      "version": "V1"
+    },
+    "32SE-10-toe": {
+      "id": "32SE-10-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -377,
+        -6
+      ],
+      "size": [
+        388,
+        172
+      ],
+      "pixels": 7613,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-10-toe.png",
+        "bytes": 26620,
+        "sha256": "edcbdc013955a8640eeb53459245c7b130a0dade0c10630c49e7a97b2e86a7ce"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/32SE-10-toe-z.png",
+        "bytes": 8028,
+        "sha256": "8b0329852fa8f6bf0a5d858fc23db5f6ba21bd596763febdef0535fc9d421f26"
+      },
+      "version": "V1"
+    },
+    "64NE-8-bed": {
+      "id": "64NE-8-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        0
+      ],
+      "size": [
+        383,
+        256
+      ],
+      "pixels": 49152,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-8-bed.png",
+        "bytes": 99736,
+        "sha256": "afcdc1a27b5850c9cf374ed3fc01fde980356c2dcadb9440e519f32d6b3bcd5f"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-8-bed-z.png",
+        "bytes": 4562,
+        "sha256": "6b8d6023ce2a02f1e1c89b5b43872cb01798c110df279f23ab9d106250c7d44c"
+      },
+      "version": "V1"
+    },
+    "64NE-8-toe": {
+      "id": "64NE-8-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -48,
+        -6
+      ],
+      "size": [
+        315,
+        176
+      ],
+      "pixels": 12996,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-8-toe.png",
+        "bytes": 43097,
+        "sha256": "c91b374a89be61bfb8718a8ffce286834dc38a9ca1d2135b13cc9d02bc3006e0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-8-toe-z.png",
+        "bytes": 14472,
+        "sha256": "8e2791ad9ec82ab964eb02bbc7bb892d4d858e490dd3394b6d3a06f6f10b6475"
+      },
+      "version": "V1"
+    },
+    "64NE-10-bed": {
+      "id": "64NE-10-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        0
+      ],
+      "size": [
+        447,
+        288
+      ],
+      "pixels": 61440,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-10-bed.png",
+        "bytes": 124257,
+        "sha256": "6e0be70781d407beb1ed98af3b0307e56f4f59f41593f04adbc928462f2ebf93"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-10-bed-z.png",
+        "bytes": 5115,
+        "sha256": "12397bd86b8cd1ed5841f82fc7afc93003e498a8f9d031a668722edf9360f6f9"
+      },
+      "version": "V1"
+    },
+    "64NE-10-toe": {
+      "id": "64NE-10-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -34,
+        -6
+      ],
+      "size": [
+        365,
+        208
+      ],
+      "pixels": 16246,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-10-toe.png",
+        "bytes": 53939,
+        "sha256": "baab7c1328f7eb05ac623d25ddfcbc4b7f38ff1e6f0698f2cb0f1fef1e17503c"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64NE-10-toe-z.png",
+        "bytes": 17893,
+        "sha256": "ee00c0868d3904294fccb019269e0b786330b213ddb13357e58734f1a51c892a"
+      },
+      "version": "V1"
+    },
+    "64SW-8-bed": {
+      "id": "64SW-8-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        382,
+        128
+      ],
+      "pixels": 16384,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-8-bed.png",
+        "bytes": 39128,
+        "sha256": "b6e5c428e7b99f49b788ed129df399656c6ceb844c5690a26b945f4189731ed9"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-8-bed-z.png",
+        "bytes": 1145,
+        "sha256": "8efab59c61c1a225541ae5f376e4641bd0149e02a5900602eb1dc45b3f7c77b8"
+      },
+      "version": "V1"
+    },
+    "64SW-8-toe": {
+      "id": "64SW-8-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        322,
+        140
+      ],
+      "pixels": 6247,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-8-toe.png",
+        "bytes": 21575,
+        "sha256": "2fa6165e3f6e34b1630f84b2de4cf9640f9db493757e00ba3bc6a0d055a53a62"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-8-toe-z.png",
+        "bytes": 6192,
+        "sha256": "1466f8a905b0c96ca9c0864507d40b584cebdd2a2d7578dd452b7630ff5cc17d"
+      },
+      "version": "V1"
+    },
+    "64SW-10-bed": {
+      "id": "64SW-10-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        446,
+        160
+      ],
+      "pixels": 20480,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-10-bed.png",
+        "bytes": 49093,
+        "sha256": "e0c0470553ac14bca1804a3a0dc6674a94ca4ef27a19190138bd46053a601083"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-10-bed-z.png",
+        "bytes": 1352,
+        "sha256": "a2752ad4306d6c7eba7c4dbbcc666ad2d168459a7a5a841daa3df50c4d02ddd3"
+      },
+      "version": "V1"
+    },
+    "64SW-10-toe": {
+      "id": "64SW-10-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        381,
+        172
+      ],
+      "pixels": 7786,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-10-toe.png",
+        "bytes": 26904,
+        "sha256": "caebc0f3e509bc00a4c9e53ec6f35f70d792303967e3a8412c26753e6945e81e"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-four-direction-ramp-profiles/kit/64SW-10-toe-z.png",
+        "bytes": 7826,
+        "sha256": "21c84f6fbd8d96477cb98d5735240778d153ee8687f5c4c876dea5acbcd32b64"
+      },
+      "version": "V1"
+    },
+    "32NW-5-bed": {
+      "id": "32NW-5-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -159,
+        0
+      ],
+      "size": [
+        223,
+        144
+      ],
+      "pixels": 15360,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32NW-5-bed.png",
+        "bytes": 33997,
+        "sha256": "a518e5931a5183312c0f7fbc40dd3b1ac2c596ccd461dcca3ad9941a17a7b1aa"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32NW-5-bed-z.png",
+        "bytes": 1382,
+        "sha256": "40f6a23e11152f60fe2e51cf8cbbaac688bd1807db2ce330fdaed4e149e4c15e"
+      }
+    },
+    "32NW-5-toe": {
+      "id": "32NW-5-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -171,
+        -6
+      ],
+      "size": [
+        216,
+        118
+      ],
+      "pixels": 8530,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32NW-5-toe.png",
+        "bytes": 28268,
+        "sha256": "e497438bfb786430ccafb3c2653bee3700bcdcb3305a991a991c1546609b7671"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32NW-5-toe-z.png",
+        "bytes": 9101,
+        "sha256": "da780a625a1a3911ef0e10263511101a14853a83b5396353f968ca3f3be23a06"
+      }
+    },
+    "32SW-5-bed": {
+      "id": "32SW-5-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        222,
+        80
+      ],
+      "pixels": 5120,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SW-5-bed.png",
+        "bytes": 13497,
+        "sha256": "392345a24329ff7eaf8921a5410c8080ce1a93865763d7ab8fb4106931a9f9c1"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SW-5-bed-z.png",
+        "bytes": 613,
+        "sha256": "865ab339969e29bff0202e88884d8b607d8abbcb1c837a90f3540d61a9ba7bfa"
+      }
+    },
+    "32SW-5-toe": {
+      "id": "32SW-5-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        218,
+        92
+      ],
+      "pixels": 4110,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SW-5-toe.png",
+        "bytes": 13975,
+        "sha256": "a949a4b903c52195a2cd7ef82f1e21b02e47df3605dbee0c76759736f15cfce2"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SW-5-toe-z.png",
+        "bytes": 4051,
+        "sha256": "fe71d56b0a30f3a48e6741bb7218ce5819a18272100f67698b6031eb2bbb532e"
+      }
+    },
+    "32SE-5-bed": {
+      "id": "32SE-5-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -223,
+        0
+      ],
+      "size": [
+        222,
+        80
+      ],
+      "pixels": 5120,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SE-5-bed.png",
+        "bytes": 13560,
+        "sha256": "82b32bd2af275b6d099a88daea6e3735dcf52c932138cc9423d6a140e1a56297"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SE-5-bed-z.png",
+        "bytes": 503,
+        "sha256": "093f9e03e3396e2297c3279bb00ff2e729d39367fa121e072296f839a65f9677"
+      }
+    },
+    "32SE-5-toe": {
+      "id": "32SE-5-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -214,
+        -6
+      ],
+      "size": [
+        225,
+        92
+      ],
+      "pixels": 4088,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SE-5-toe.png",
+        "bytes": 14004,
+        "sha256": "3211e30831751820dbf86c04e0b5fa25fef2df5a21e733afcf4f12667677e8ed"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/32SE-5-toe-z.png",
+        "bytes": 4114,
+        "sha256": "c7fda773c73f86bd32f94b4fce88bf3eeb436a9e5741b7b24e8046a1953567be"
+      }
+    },
+    "64NE-5-bed": {
+      "id": "64NE-5-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -128,
+        0
+      ],
+      "size": [
+        287,
+        208
+      ],
+      "pixels": 30720,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64NE-5-bed.png",
+        "bytes": 61484,
+        "sha256": "768805d26195000510ead6b8e508609907078914b6e1129a0fa6d950a37da303"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64NE-5-bed-z.png",
+        "bytes": 2523,
+        "sha256": "aaf95a89fa31de59359882ba836b3df4305aeef9570986e7f89050912c62c96e"
+      }
+    },
+    "64NE-5-toe": {
+      "id": "64NE-5-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -43,
+        -6
+      ],
+      "size": [
+        214,
+        129
+      ],
+      "pixels": 8476,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64NE-5-toe.png",
+        "bytes": 27649,
+        "sha256": "c5d5d77661313e2020d1069e6a4446fb01d11f08d86cab6aab01a2bc01f00fa0"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64NE-5-toe-z.png",
+        "bytes": 9338,
+        "sha256": "01ec8225d8423f0d8518b5fe705e62e033106420ed6e6b3290bca7a0dc7d0e0e"
+      }
+    },
+    "64SW-5-bed": {
+      "id": "64SW-5-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        1,
+        0
+      ],
+      "size": [
+        286,
+        80
+      ],
+      "pixels": 10240,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SW-5-bed.png",
+        "bytes": 23669,
+        "sha256": "b2870f378c0459b1c3b714e22cb03bea4f8c0765784d77512c9d52a47f9ce268"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SW-5-bed-z.png",
+        "bytes": 815,
+        "sha256": "b9bbdf7b7f831f5dc515d5a5e9252c1ea10a4cb119674064ae9639bbb23d82a7"
+      }
+    },
+    "64SW-5-toe": {
+      "id": "64SW-5-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -11,
+        -6
+      ],
+      "size": [
+        224,
+        92
+      ],
+      "pixels": 4108,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SW-5-toe.png",
+        "bytes": 13912,
+        "sha256": "1a9f8964eb641f800cbb9e4f157e2c4e97943372b003f7e87fb8bc6cb9f21718"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SW-5-toe-z.png",
+        "bytes": 4151,
+        "sha256": "d82a031774fa38053ca873de432a1175c49d9880bbf9963e95e29f67738ca5b3"
+      }
+    },
+    "64SE-5-bed": {
+      "id": "64SE-5-bed",
+      "role": "route",
+      "level": 7,
+      "anchor": "crest",
+      "offset": [
+        -287,
+        0
+      ],
+      "size": [
+        286,
+        80
+      ],
+      "pixels": 10240,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SE-5-bed.png",
+        "bytes": 23847,
+        "sha256": "4de3e31f92cfa45b3adebb8b8e8cdaf0c085ed838406f7c7a14b3b2705882b9f"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SE-5-bed-z.png",
+        "bytes": 783,
+        "sha256": "b0def85a1b8ab60447b3c47cb426400052098a22dcd1da19f2b52aac978c8310"
+      }
+    },
+    "64SE-5-toe": {
+      "id": "64SE-5-toe",
+      "role": "toe transition",
+      "level": 8.3,
+      "anchor": "toe",
+      "offset": [
+        -209,
+        -6
+      ],
+      "size": [
+        220,
+        92
+      ],
+      "pixels": 4097,
+      "color": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SE-5-toe.png",
+        "bytes": 13860,
+        "sha256": "a542a03465988c935aa552dfbd889512f1de399e788155933149bcf1bf86b5de"
+      },
+      "order": {
+        "path": "art/candidates/art-11-59g-sand-sea-five-lane-ramp-surfaces/kit/64SE-5-toe-z.png",
+        "bytes": 4079,
+        "sha256": "0d9bd6c0ffd9bda9213a30cbdb0a61208f34b2d14dfad25dd55ffe80ba947e16"
+      }
+    }
+  },
+  "packing": {
+    "e4716cb5e1332bb0944adb4648d352c79f4038f11732bc29ac640b5af87b834b": {
+      "offset": 0,
+      "bytes": 20843
+    },
+    "e4a6fcd192fc90b59f0e34736b2ecd093d01153a06e9c7f804907c4210d2627b": {
+      "offset": 20843,
+      "bytes": 971
+    },
+    "9996234d6c17adddd63ca9bf5c705adc0d613ff213412b1ef6ca899b86899bdb": {
+      "offset": 21814,
+      "bytes": 1114
+    },
+    "96b010d480edf431f82a2443b1466164d2cfb785be3402824a7af79e8f9e85a3": {
+      "offset": 22928,
+      "bytes": 540
+    },
+    "31c876aecc640acfe872d9e8211a76d5693ab0b969ed17b00278e3fe3c77bdb1": {
+      "offset": 23468,
+      "bytes": 3262
+    },
+    "60f71c1f26d1349d630ca2f6f9731c244d3fb6be6e072c1a55eca0b9524df825": {
+      "offset": 26730,
+      "bytes": 510
+    },
+    "987a915a0dfc9beb97335bb6260a89a69a726b7e108c6566dc3f9a0762ab802f": {
+      "offset": 27240,
+      "bytes": 5350
+    },
+    "c4cb77d676a59bd9b073421f1feb899147e629e360f513496f843e271876aa94": {
+      "offset": 32590,
+      "bytes": 1154
+    },
+    "36f692ac939b799a4fc14e16de3be46a9bf21db98675831e181829ec1d3d9fac": {
+      "offset": 33744,
+      "bytes": 1098
+    },
+    "f91cbccaafa61687ed5930f2b0b21290b36ee28d43aa393744cc54572b1e0fcc": {
+      "offset": 34842,
+      "bytes": 1083
+    },
+    "4665d45124fcfee22bd2b5bb6a36a9f68749ccc8784ca236ac8ebd48e6f41c83": {
+      "offset": 35925,
+      "bytes": 17534
+    },
+    "304ff965f8520451dead6b2e2d163372f0fc11136066833b912b4b27ee8d0e7e": {
+      "offset": 53459,
+      "bytes": 6027
+    },
+    "35b65c52231cfb676cc8a067570bd93776bae39cc3ffb15e47c74aaf52cce550": {
+      "offset": 59486,
+      "bytes": 41270
+    },
+    "3ba2a5ca675da4026716832dcdb16adc171ae2417675ca85ff3f8460f8571dd4": {
+      "offset": 100756,
+      "bytes": 1529
+    },
+    "dc6eea3f33ac4d661afbb3ad15b63795f1cbe9dca5c00fb1c74ce03a09268265": {
+      "offset": 102285,
+      "bytes": 33006
+    },
+    "379061f77fad68bce0e6ddd852c5cf75a8a06d7fb0a3e2ec0b5d7a497bd288d1": {
+      "offset": 135291,
+      "bytes": 10840
+    },
+    "0343b2f792cfa09ca7eacab03c147c57aab181429ef6cc58aa9dc9ecb5305ff3": {
+      "offset": 146131,
+      "bytes": 8120
+    },
+    "533f296f128a60681feb328df1ac0ea75a8e085f8629ef6ff28d5b53a9426e56": {
+      "offset": 154251,
+      "bytes": 382
+    },
+    "69cceabdcbb9f4cd87e2c844e3b7aeb454bba4119db17513e243109b4e69d927": {
+      "offset": 154633,
+      "bytes": 1009
+    },
+    "a0df824e4aeaadc059eeb3ca96026c34b407cae799749ff2366606da6820b85e": {
+      "offset": 155642,
+      "bytes": 511
+    },
+    "91044447364d13747f7a2bf7a4534da49e812f6e1d64f93b8d8238fe73d847a5": {
+      "offset": 156153,
+      "bytes": 3039
+    },
+    "6b2303e6f54a6b3db6cdc9606113b9306045638e108ce0ae8b18f17293215468": {
+      "offset": 159192,
+      "bytes": 298
+    },
+    "070b6a3d5589e47fa1c59e2256a13ac112a690fddc2f1a6966a90a402142c8c3": {
+      "offset": 159490,
+      "bytes": 3759
+    },
+    "4767834e2438ef83e6e3e78c4f641d82abfc28101734c72692c790a2d7dff396": {
+      "offset": 163249,
+      "bytes": 1611
+    },
+    "1a6181045baa05a64868d09ffe2c20f1ad8d451702f87befbb46805343638a7d": {
+      "offset": 164860,
+      "bytes": 1035
+    },
+    "df755ed9ab84f82c1eea6a844645fb06c83597c53fb945533acc17c9d4b1c39b": {
+      "offset": 165895,
+      "bytes": 1026
+    },
+    "27c869d8cba59117020b1b40b524716d3025d27a3bbe28a56c75005661f80ba7": {
+      "offset": 166921,
+      "bytes": 9236
+    },
+    "537244fe7b92266e886f2053fadc7f248224fb6fbdf4a3d2d26983a86814f884": {
+      "offset": 176157,
+      "bytes": 2958
+    },
+    "192f27bc739065b2118cda7b9c30fd73d41e78b969dc4ec59d7678add76d52ca": {
+      "offset": 179115,
+      "bytes": 16417
+    },
+    "d1ee80b0a7484fcd001405d1cef4b6b126a3263472e6ac2ff68fa7873304f5e3": {
+      "offset": 195532,
+      "bytes": 669
+    },
+    "99b114a3fdbeb8929f4890793383ace945ecfbc0b1304bb3c2bb1ad2a050e8e3": {
+      "offset": 196201,
+      "bytes": 16726
+    },
+    "bd6a029018b574db62dfa3b6b560556e6a8666912071cc316b8e1518faa7d41f": {
+      "offset": 212927,
+      "bytes": 4803
+    },
+    "67c83b9abef12a243399a9600b9ef045d848bd2ac935776e2fec4dba92822286": {
+      "offset": 217730,
+      "bytes": 22110
+    },
+    "7c6a8a96a4204cfbe4de4e8cbecf1096710adc1e42c1bda9ec5196d356a5d224": {
+      "offset": 239840,
+      "bytes": 809
+    },
+    "d6119404c096a1542d2b8c1cd8fb3d2f6a61598792956a1405cfc0ac1d44d9d0": {
+      "offset": 240649,
+      "bytes": 21574
+    },
+    "7a0429ba91c9942f954cdaaa5c62f994a7ce2fe5710208720080bf0d2c1169cc": {
+      "offset": 262223,
+      "bytes": 6380
+    },
+    "7147d905aaa2ea069df8892a87e117ae9d313129f568b59f7994d6779c6663ef": {
+      "offset": 268603,
+      "bytes": 27939
+    },
+    "127565dbfcb367d8879b96456edb4807b9a5709cd9dd2270d72b588145f4877a": {
+      "offset": 296542,
+      "bytes": 953
+    },
+    "264118ca6d28e6840f9b7e8e80b6b05b124d6bce2f0f7b709f484fd8bdd67d55": {
+      "offset": 297495,
+      "bytes": 26815
+    },
+    "291ed0e9ed9eeb0b53c89540a47b7fdf2b3604ba3059ae37870fa97be49f1b23": {
+      "offset": 324310,
+      "bytes": 7869
+    },
+    "f99af4d524349e244237fca7e2dfd964b79d7100678f64806855080e9ae442b0": {
+      "offset": 332179,
+      "bytes": 8171
+    },
+    "0b94d6a453f0945d3327941dceba683ee5d0e1424790297ad13f5fb40ae4026b": {
+      "offset": 340350,
+      "bytes": 385
+    },
+    "1d596daf3c85f3319bb812d1bfd7f3538c6171bd4ec5c6265cdce10defb102b9": {
+      "offset": 340735,
+      "bytes": 1019
+    },
+    "e5690e6cb791e4da7229b2d167f04f27512085ae11e50fe6e03e6459d471b65d": {
+      "offset": 341754,
+      "bytes": 510
+    },
+    "133931958552f2316c806a912a87ba2f77eee9bdb66bf0ad23114f23839d52c8": {
+      "offset": 342264,
+      "bytes": 3071
+    },
+    "32059c9fee832cf143ffe4fd0dceab80ad3dad7f54f89dad35a5216a01093404": {
+      "offset": 345335,
+      "bytes": 358
+    },
+    "a4f593cbcf53d039a8a2c1c34277f134a2d94f13e75b45853ddd458f8bda0140": {
+      "offset": 345693,
+      "bytes": 3676
+    },
+    "a732dd81f9a764602cc5391151038a145e54daf6ec707fe19a31d4f9961addc0": {
+      "offset": 349369,
+      "bytes": 1585
+    },
+    "007d039c3f15b837de6dd2764c4d572b3882d9c463e5d22cdc92950c6694d42d": {
+      "offset": 350954,
+      "bytes": 975
+    },
+    "3bec45810e566ca245a897b1c670dc9f767e0face8bd7c4197ed2e201ed4f4d4": {
+      "offset": 351929,
+      "bytes": 955
+    },
+    "a5ce308a7cb5e4779a18cca67bb9126eead702af20918cada466462a5736699f": {
+      "offset": 352884,
+      "bytes": 8933
+    },
+    "96747d031fddc712b8f3dd4f69ac23d46a6a2435b43a7b3a407568082d5da966": {
+      "offset": 361817,
+      "bytes": 2751
+    },
+    "7805b192083827eef1b8e7abf36c66bf6c6176f261f46bfda36db819a6c57201": {
+      "offset": 364568,
+      "bytes": 16118
+    },
+    "779c0e3138df924175de7f705f4acd4bcb84e8ecd5232572e89e45364fcdc77a": {
+      "offset": 380686,
+      "bytes": 556
+    },
+    "7051131191473e4be994843ef51f821a2e92d96c42956afb535f38a2f3d3640d": {
+      "offset": 381242,
+      "bytes": 16412
+    },
+    "ef4ffa370d228512ce68f4d86d6d36b1e6332136423bff8a473e27a0e225117c": {
+      "offset": 397654,
+      "bytes": 4693
+    },
+    "71eb08979730e2d8548e22794f0695582a7a9a5b6c6e2c80938ea1e1aae3aa4d": {
+      "offset": 402347,
+      "bytes": 38012
+    },
+    "6a5ca28deaeb8c82a4f6cc8fc1b6c667985c3bd0cdfd857ac0b74444652a1c60": {
+      "offset": 440359,
+      "bytes": 2006
+    },
+    "6fb942c429aa9b105e8901a501b7723dd158c0602809ecb1d6c2c30220f7215d": {
+      "offset": 442365,
+      "bytes": 2266
+    },
+    "a6a3363aebfa6be77d6bd99f95f6a0d5fec0fb9c40ffc5628b76ea89b96fd990": {
+      "offset": 444631,
+      "bytes": 1376
+    },
+    "55e8b40dc95b6475337e88e5846a7f129bd08254e4546c48f9c399cf0170bc5d": {
+      "offset": 446007,
+      "bytes": 11563
+    },
+    "cd38abf55b36d95a7b7297df19c7e696d861000e8c273971c70c0517466a507d": {
+      "offset": 457570,
+      "bytes": 949
+    },
+    "86c45914b500f635a9488824de04deb55c6209730c3d952616b1ea06ebb89921": {
+      "offset": 458519,
+      "bytes": 11306
+    },
+    "daff14af3b5092201a8862bcb5652c69f05890a41ee06d1fc983a78650b7224e": {
+      "offset": 469825,
+      "bytes": 3387
+    },
+    "c784b3cb2a16f0d11d8ec5586a7dafb611bd070d738b009ddb9d5940d98e129a": {
+      "offset": 473212,
+      "bytes": 1214
+    },
+    "302b65c20013bdf2c7f4c8d1974d1a8b2e99693f7e9ee0e86ee323f6b3dd64a8": {
+      "offset": 474426,
+      "bytes": 1215
+    },
+    "1665a14e8f369ea20041bb7aaf1b4aeb435775d88eca1672252cd514c4a93d25": {
+      "offset": 475641,
+      "bytes": 18112
+    },
+    "18d34de28773ac301de593bcf9ef4b248520f704ca855a71a8e72d99dc6649ed": {
+      "offset": 493753,
+      "bytes": 6210
+    },
+    "77a94a15231c19d3f29996409a1ea01c76ee2e02c4828311675d66431ea5848f": {
+      "offset": 499963,
+      "bytes": 73479
+    },
+    "f12b3d06ac124496a135840503c4ff63247d7debd309ea171f0f0aba3dba9b2b": {
+      "offset": 573442,
+      "bytes": 2861
+    },
+    "54db45af0a032e8b15851f4391d7b41e717b5bc5f7bfbf9dc5a464a1240e7d1b": {
+      "offset": 576303,
+      "bytes": 32221
+    },
+    "6a2e467f462943ac9fdc3b135f28cbb2a1e41bb378e686589df818969d98885b": {
+      "offset": 608524,
+      "bytes": 10682
+    },
+    "7a5d3b13f210de14142469091937838ccd3a044a6e499099521ccd1e4b64359a": {
+      "offset": 619206,
+      "bytes": 14391
+    },
+    "02011184e10f1e222950bfe7d09edb16916bed5d13bede803a6fe8c081e91002": {
+      "offset": 633597,
+      "bytes": 628
+    },
+    "48fa381b018edc847c719c04676d8b8889d60b7ffaad523f7fca9c5b97a3f088": {
+      "offset": 634225,
+      "bytes": 1773
+    },
+    "a86139a89d5fd7fa6220fc23e7f39e31586e26be202d682ab982744bf59e025e": {
+      "offset": 635998,
+      "bytes": 924
+    },
+    "08e4c8e1684137e726371aa2b854281aa733e8d5d8d186b6895491307cc10578": {
+      "offset": 636922,
+      "bytes": 10465
+    },
+    "b6e64211aa7e8f9c7061bd509e6e3b8663e452b084fd5bd25cdec95d1b4db729": {
+      "offset": 647387,
+      "bytes": 656
+    },
+    "4a0d355a022647c54a909d11db484a3bb421e69ff218b95436b0bdf2c53b3ea0": {
+      "offset": 648043,
+      "bytes": 10536
+    },
+    "707f1d9671f2b4bbd0e7eda51edd220beeeff21a480e650f67c6a8afb9516e5f": {
+      "offset": 658579,
+      "bytes": 3293
+    },
+    "e8eae62db8c8bf8c9d589a09ca260f7df94680e20be014f674eaa94948945b66": {
+      "offset": 661872,
+      "bytes": 1224
+    },
+    "eb3090ff9f7f2df7980ce77f7d39e428e544db1f0ab6e8170c9c1d772a8c2100": {
+      "offset": 663096,
+      "bytes": 1232
+    },
+    "0e20e09e7ee2bebfde25347f7581868e69c404cee06fe4a0d47afa8312e00d3d": {
+      "offset": 664328,
+      "bytes": 9060
+    },
+    "e4d26d02f403168f8f7fed9bcd0b1e5481d9a5afd6a91175a394c207f9efebb7": {
+      "offset": 673388,
+      "bytes": 2960
+    },
+    "35344cb0438d5f59d1163ef077722b112e9cc0ede655f5dc0b20e262479bdf17": {
+      "offset": 676348,
+      "bytes": 28884
+    },
+    "caa38368ab8e3bd1f9a6809319559581dff112738b42bdb923131eb0e9240ddd": {
+      "offset": 705232,
+      "bytes": 952
+    },
+    "1ae7a115ee9167c515fb5d08e4c33c9bf90656e966fd74e61cc4646128f5ebca": {
+      "offset": 706184,
+      "bytes": 16516
+    },
+    "b0be1a2ffd60012203b87e0c47392b7e4ca98d3ace16a6f413bdcde97fb7e6a2": {
+      "offset": 722700,
+      "bytes": 4850
+    },
+    "c7d1d6781a1329faae58b42684090d4629f15028de299e45e06ba5235d4d5675": {
+      "offset": 727550,
+      "bytes": 14148
+    },
+    "2cee3e837e099ef2bfb04b58f222bdf8e959e1d6755889874c88a924f04d7f64": {
+      "offset": 741698,
+      "bytes": 598
+    },
+    "f0ca45bde6fb7774ff26767fbd511c821062f382cd5382d3e041e6a0a6f7469e": {
+      "offset": 742296,
+      "bytes": 1759
+    },
+    "83c7539e14b37c74ac83bc3a0e08851d36b45d8a6182b1cfbbf5119fbbde43ef": {
+      "offset": 744055,
+      "bytes": 923
+    },
+    "4fdf0ec45aab98cd9f33e91a868de32b22ae400a5e4f94cd6ec6c47c1eafb93e": {
+      "offset": 744978,
+      "bytes": 10366
+    },
+    "2a2fe47bf74b452c2528d766c283d2f65c2cbc39389e60cf5ffb7f6424060ca6": {
+      "offset": 755344,
+      "bytes": 790
+    },
+    "6d58738c2cc94555125e1f380b77bca2c9f14ca5fea125a21039eb7d30efef82": {
+      "offset": 756134,
+      "bytes": 10453
+    },
+    "b5146572e389f475a9bfe602af787a6f5c72e0eafe7cfb74415a242b259c25df": {
+      "offset": 766587,
+      "bytes": 3297
+    },
+    "6acd18f0bf394e3b320b4aa9bcc40b40023ce682c9b84b049e43f103f3762bcb": {
+      "offset": 769884,
+      "bytes": 1130
+    },
+    "0b1334880e96d23d7f52daaf42b02e872990430407e202efe277453e423dc6f7": {
+      "offset": 771014,
+      "bytes": 1091
+    },
+    "6b7c33925d3fd11b57d069ed7e117c31b6153119c8b25b45d354424406dff228": {
+      "offset": 772105,
+      "bytes": 8864
+    },
+    "269fe39419c56e268f9edbb3ba9190d43258b4ffa721b9dcfe27371203e96ae4": {
+      "offset": 780969,
+      "bytes": 2679
+    },
+    "dc249ba9bbd52928f6e6172d46f2ad6d777986dfccf104e8219926742da8d2a9": {
+      "offset": 783648,
+      "bytes": 28490
+    },
+    "a8fb4c1b6f07507a3ed4f351f38c0d848b94e8f33beb0881867ffdf81beef0d7": {
+      "offset": 812138,
+      "bytes": 871
+    },
+    "52843b6506a08f6e724c4389e7f0d90f4337fe2842f64bb739d5bc16c09be6b3": {
+      "offset": 813009,
+      "bytes": 16627
+    },
+    "77557c20358f3d2f542ad38fa5050c8919f41fbf2bed55ab8b52b737030bb7dd": {
+      "offset": 829636,
+      "bytes": 4952
+    },
+    "4f7d54c7b4d0bc8b69b90cf9580113c8ea15540f28647396b086b0423a71dfba": {
+      "offset": 834588,
+      "bytes": 38884
+    },
+    "d711de316dc38855522338bc97e92644da5242183faa2c7a8f08e1a4d724c1e0": {
+      "offset": 873472,
+      "bytes": 1055
+    },
+    "ba110ee895f30536a47f65dba8132f31e772cc3628634d9a479c8073c60ccf0f": {
+      "offset": 874527,
+      "bytes": 21751
+    },
+    "106cb0100b6d205f2a66a80f9440706851661943d5e512126d71845d90fdb12d": {
+      "offset": 896278,
+      "bytes": 6111
+    },
+    "23ac7ab7a7ff537119ccd501332c2ccf53fd45b53e67bfd04f252d4563d29e85": {
+      "offset": 902389,
+      "bytes": 48787
+    },
+    "382f67dd2de44a46e2b0c0ea39fc51e94e87fbcd2e57e342d576a1fda3616abc": {
+      "offset": 951176,
+      "bytes": 1252
+    },
+    "94988cc6c12ab80e7aa74244d5472d5ba5c8c5a04599928d813ae0c0233be485": {
+      "offset": 952428,
+      "bytes": 26359
+    },
+    "af3953d8f64dfe17b633d67e7137da18cfd5b171f4f9e95b7993ed5027bbc511": {
+      "offset": 978787,
+      "bytes": 7870
+    },
+    "7751aba2081960cee75ac5921121204af15654363f1365b64860d06ecc1389c0": {
+      "offset": 986657,
+      "bytes": 55076
+    },
+    "a04b83eceba5b1c12adfd13c669c8af7e020d2f9c30b9e7f86b76f4729c80fa1": {
+      "offset": 1041733,
+      "bytes": 1813
+    },
+    "86d94475d447654433eb7f97eb98e104a41953bd43ef0fcffc04990a9512b167": {
+      "offset": 1043546,
+      "bytes": 43391
+    },
+    "83aeafc153b01359eb590667a29310f615146c072be13ab9e7e6e4290d55a9d3": {
+      "offset": 1086937,
+      "bytes": 14126
+    },
+    "ef311604f290430093ee57e536da0bba296e8418fb90c2eaf4a38f8af896239a": {
+      "offset": 1101063,
+      "bytes": 70230
+    },
+    "f232e5aa240c0f6facb7cf129ffb11a0e354badac3d44997cf55de57f0d1fc14": {
+      "offset": 1171293,
+      "bytes": 2072
+    },
+    "e8fcd95548b78fddbfb407ad29e9cfdfc629355c6cd0a72daa3f7d8c668eeede": {
+      "offset": 1173365,
+      "bytes": 52495
+    },
+    "68d7c755dfa606f091a0350110279b3655e2c82dddbe8f80bb887378c02c238a": {
+      "offset": 1225860,
+      "bytes": 17418
+    },
+    "455262f02aeb1132880761a9e4529b5421518f7b2fa975ffce823891a01a465e": {
+      "offset": 1243278,
+      "bytes": 21932
+    },
+    "59cdc9a312493c5cf2441389bd340babf06262e4a762a17fe501cb0bdb31a108": {
+      "offset": 1265210,
+      "bytes": 699
+    },
+    "e5bb59c146b4eb8c0db769d37c6d8a00b71641e9d89126abdfd1a7cb5bf954c4": {
+      "offset": 1265909,
+      "bytes": 21706
+    },
+    "3888475ef892435431cf966aa00236761772fac183a64159ba425072142ba74b": {
+      "offset": 1287615,
+      "bytes": 6138
+    },
+    "ba472f75b241bc134b6daf07013165fd78eec58d67cd6778888098d68bec07f0": {
+      "offset": 1293753,
+      "bytes": 27750
+    },
+    "7a3b84544df46cde570a526cb492ed2ce3d30a305d8f5ae49987a20d2ad3ef6d": {
+      "offset": 1321503,
+      "bytes": 845
+    },
+    "edcbdc013955a8640eeb53459245c7b130a0dade0c10630c49e7a97b2e86a7ce": {
+      "offset": 1322348,
+      "bytes": 26620
+    },
+    "8b0329852fa8f6bf0a5d858fc23db5f6ba21bd596763febdef0535fc9d421f26": {
+      "offset": 1348968,
+      "bytes": 8028
+    },
+    "afcdc1a27b5850c9cf374ed3fc01fde980356c2dcadb9440e519f32d6b3bcd5f": {
+      "offset": 1356996,
+      "bytes": 99736
+    },
+    "6b8d6023ce2a02f1e1c89b5b43872cb01798c110df279f23ab9d106250c7d44c": {
+      "offset": 1456732,
+      "bytes": 4562
+    },
+    "c91b374a89be61bfb8718a8ffce286834dc38a9ca1d2135b13cc9d02bc3006e0": {
+      "offset": 1461294,
+      "bytes": 43097
+    },
+    "8e2791ad9ec82ab964eb02bbc7bb892d4d858e490dd3394b6d3a06f6f10b6475": {
+      "offset": 1504391,
+      "bytes": 14472
+    },
+    "6e0be70781d407beb1ed98af3b0307e56f4f59f41593f04adbc928462f2ebf93": {
+      "offset": 1518863,
+      "bytes": 124257
+    },
+    "12397bd86b8cd1ed5841f82fc7afc93003e498a8f9d031a668722edf9360f6f9": {
+      "offset": 1643120,
+      "bytes": 5115
+    },
+    "baab7c1328f7eb05ac623d25ddfcbc4b7f38ff1e6f0698f2cb0f1fef1e17503c": {
+      "offset": 1648235,
+      "bytes": 53939
+    },
+    "ee00c0868d3904294fccb019269e0b786330b213ddb13357e58734f1a51c892a": {
+      "offset": 1702174,
+      "bytes": 17893
+    },
+    "b6e5c428e7b99f49b788ed129df399656c6ceb844c5690a26b945f4189731ed9": {
+      "offset": 1720067,
+      "bytes": 39128
+    },
+    "8efab59c61c1a225541ae5f376e4641bd0149e02a5900602eb1dc45b3f7c77b8": {
+      "offset": 1759195,
+      "bytes": 1145
+    },
+    "2fa6165e3f6e34b1630f84b2de4cf9640f9db493757e00ba3bc6a0d055a53a62": {
+      "offset": 1760340,
+      "bytes": 21575
+    },
+    "1466f8a905b0c96ca9c0864507d40b584cebdd2a2d7578dd452b7630ff5cc17d": {
+      "offset": 1781915,
+      "bytes": 6192
+    },
+    "e0c0470553ac14bca1804a3a0dc6674a94ca4ef27a19190138bd46053a601083": {
+      "offset": 1788107,
+      "bytes": 49093
+    },
+    "a2752ad4306d6c7eba7c4dbbcc666ad2d168459a7a5a841daa3df50c4d02ddd3": {
+      "offset": 1837200,
+      "bytes": 1352
+    },
+    "caebc0f3e509bc00a4c9e53ec6f35f70d792303967e3a8412c26753e6945e81e": {
+      "offset": 1838552,
+      "bytes": 26904
+    },
+    "21c84f6fbd8d96477cb98d5735240778d153ee8687f5c4c876dea5acbcd32b64": {
+      "offset": 1865456,
+      "bytes": 7826
+    },
+    "a518e5931a5183312c0f7fbc40dd3b1ac2c596ccd461dcca3ad9941a17a7b1aa": {
+      "offset": 1873282,
+      "bytes": 33997
+    },
+    "40f6a23e11152f60fe2e51cf8cbbaac688bd1807db2ce330fdaed4e149e4c15e": {
+      "offset": 1907279,
+      "bytes": 1382
+    },
+    "e497438bfb786430ccafb3c2653bee3700bcdcb3305a991a991c1546609b7671": {
+      "offset": 1908661,
+      "bytes": 28268
+    },
+    "da780a625a1a3911ef0e10263511101a14853a83b5396353f968ca3f3be23a06": {
+      "offset": 1936929,
+      "bytes": 9101
+    },
+    "392345a24329ff7eaf8921a5410c8080ce1a93865763d7ab8fb4106931a9f9c1": {
+      "offset": 1946030,
+      "bytes": 13497
+    },
+    "865ab339969e29bff0202e88884d8b607d8abbcb1c837a90f3540d61a9ba7bfa": {
+      "offset": 1959527,
+      "bytes": 613
+    },
+    "a949a4b903c52195a2cd7ef82f1e21b02e47df3605dbee0c76759736f15cfce2": {
+      "offset": 1960140,
+      "bytes": 13975
+    },
+    "fe71d56b0a30f3a48e6741bb7218ce5819a18272100f67698b6031eb2bbb532e": {
+      "offset": 1974115,
+      "bytes": 4051
+    },
+    "82b32bd2af275b6d099a88daea6e3735dcf52c932138cc9423d6a140e1a56297": {
+      "offset": 1978166,
+      "bytes": 13560
+    },
+    "093f9e03e3396e2297c3279bb00ff2e729d39367fa121e072296f839a65f9677": {
+      "offset": 1991726,
+      "bytes": 503
+    },
+    "3211e30831751820dbf86c04e0b5fa25fef2df5a21e733afcf4f12667677e8ed": {
+      "offset": 1992229,
+      "bytes": 14004
+    },
+    "c7fda773c73f86bd32f94b4fce88bf3eeb436a9e5741b7b24e8046a1953567be": {
+      "offset": 2006233,
+      "bytes": 4114
+    },
+    "768805d26195000510ead6b8e508609907078914b6e1129a0fa6d950a37da303": {
+      "offset": 2010347,
+      "bytes": 61484
+    },
+    "aaf95a89fa31de59359882ba836b3df4305aeef9570986e7f89050912c62c96e": {
+      "offset": 2071831,
+      "bytes": 2523
+    },
+    "c5d5d77661313e2020d1069e6a4446fb01d11f08d86cab6aab01a2bc01f00fa0": {
+      "offset": 2074354,
+      "bytes": 27649
+    },
+    "01ec8225d8423f0d8518b5fe705e62e033106420ed6e6b3290bca7a0dc7d0e0e": {
+      "offset": 2102003,
+      "bytes": 9338
+    },
+    "b2870f378c0459b1c3b714e22cb03bea4f8c0765784d77512c9d52a47f9ce268": {
+      "offset": 2111341,
+      "bytes": 23669
+    },
+    "b9bbdf7b7f831f5dc515d5a5e9252c1ea10a4cb119674064ae9639bbb23d82a7": {
+      "offset": 2135010,
+      "bytes": 815
+    },
+    "1a9f8964eb641f800cbb9e4f157e2c4e97943372b003f7e87fb8bc6cb9f21718": {
+      "offset": 2135825,
+      "bytes": 13912
+    },
+    "d82a031774fa38053ca873de432a1175c49d9880bbf9963e95e29f67738ca5b3": {
+      "offset": 2149737,
+      "bytes": 4151
+    },
+    "4de3e31f92cfa45b3adebb8b8e8cdaf0c085ed838406f7c7a14b3b2705882b9f": {
+      "offset": 2153888,
+      "bytes": 23847
+    },
+    "b0def85a1b8ab60447b3c47cb426400052098a22dcd1da19f2b52aac978c8310": {
+      "offset": 2177735,
+      "bytes": 783
+    },
+    "a542a03465988c935aa552dfbd889512f1de399e788155933149bcf1bf86b5de": {
+      "offset": 2178518,
+      "bytes": 13860
+    },
+    "0d9bd6c0ffd9bda9213a30cbdb0a61208f34b2d14dfad25dd55ffe80ba947e16": {
+      "offset": 2192378,
+      "bytes": 4079
+    }
+  },
+  "sets": {
+    "32NW-3": {
+      "h": 32,
+      "f": "NW",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        1,
+        0
+      ],
+      "alongX": 1,
+      "alongY": 1,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 3,
+      "jobs": [
+        "32NW-3-bed",
+        "32NW-j0",
+        "32NW-jW",
+        "32NW-bank",
+        "32NW-cast",
+        "32NW-3-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32NW-6": {
+      "h": 32,
+      "f": "NW",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        1,
+        0
+      ],
+      "alongX": 1,
+      "alongY": 1,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 6,
+      "jobs": [
+        "32NW-6-bed",
+        "32NW-j0",
+        "32NW-jW",
+        "32NW-bank",
+        "32NW-cast",
+        "32NW-6-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SW-3": {
+      "h": 32,
+      "f": "SW",
+      "rows": 2,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 3,
+      "jobs": [
+        "32SW-3-bed",
+        "32SW-j0",
+        "32SW-jW",
+        "32SW-bank",
+        "32SW-cast",
+        "32SW-3-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SW-6": {
+      "h": 32,
+      "f": "SW",
+      "rows": 2,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 6,
+      "jobs": [
+        "32SW-6-bed",
+        "32SW-j0",
+        "32SW-jW",
+        "32SW-bank",
+        "32SW-cast",
+        "32SW-6-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SW-8": {
+      "h": 32,
+      "f": "SW",
+      "rows": 2,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 8,
+      "jobs": [
+        "32SW-8-bed",
+        "32SW-j0",
+        "32SW-jW",
+        "32SW-bank",
+        "32SW-cast",
+        "32SW-8-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SW-10": {
+      "h": 32,
+      "f": "SW",
+      "rows": 2,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 10,
+      "jobs": [
+        "32SW-10-bed",
+        "32SW-j0",
+        "32SW-jW",
+        "32SW-bank",
+        "32SW-cast",
+        "32SW-10-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SE-3": {
+      "h": 32,
+      "f": "SE",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 3,
+      "jobs": [
+        "32SE-3-bed",
+        "32SE-j0",
+        "32SE-jW",
+        "32SE-bank",
+        "32SE-cast",
+        "32SE-3-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SE-6": {
+      "h": 32,
+      "f": "SE",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 6,
+      "jobs": [
+        "32SE-6-bed",
+        "32SE-j0",
+        "32SE-jW",
+        "32SE-bank",
+        "32SE-cast",
+        "32SE-6-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "64NE-3": {
+      "h": 64,
+      "f": "NE",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        1
+      ],
+      "alongX": -1,
+      "alongY": 1,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 3,
+      "jobs": [
+        "64NE-3-bed",
+        "64NE-j0",
+        "64NE-jW",
+        "64NE-bank",
+        "64NE-cast",
+        "64NE-3-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64NE-6": {
+      "h": 64,
+      "f": "NE",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        1
+      ],
+      "alongX": -1,
+      "alongY": 1,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 6,
+      "jobs": [
+        "64NE-6-bed",
+        "64NE-j0",
+        "64NE-jW",
+        "64NE-bank",
+        "64NE-cast",
+        "64NE-6-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SW-3": {
+      "h": 64,
+      "f": "SW",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 3,
+      "jobs": [
+        "64SW-3-bed",
+        "64SW-j0",
+        "64SW-jW",
+        "64SW-bank",
+        "64SW-cast",
+        "64SW-3-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SW-6": {
+      "h": 64,
+      "f": "SW",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 6,
+      "jobs": [
+        "64SW-6-bed",
+        "64SW-j0",
+        "64SW-jW",
+        "64SW-bank",
+        "64SW-cast",
+        "64SW-6-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SE-3": {
+      "h": 64,
+      "f": "SE",
+      "rows": 4,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 3,
+      "jobs": [
+        "64SE-3-bed",
+        "64SE-j0",
+        "64SE-jW",
+        "64SE-bank",
+        "64SE-cast",
+        "64SE-3-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SE-6": {
+      "h": 64,
+      "f": "SE",
+      "rows": 4,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 6,
+      "jobs": [
+        "64SE-6-bed",
+        "64SE-j0",
+        "64SE-jW",
+        "64SE-bank",
+        "64SE-cast",
+        "64SE-6-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SE-8": {
+      "h": 64,
+      "f": "SE",
+      "rows": 4,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 8,
+      "jobs": [
+        "64SE-8-bed",
+        "64SE-j0",
+        "64SE-jW",
+        "64SE-bank",
+        "64SE-cast",
+        "64SE-8-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SE-10": {
+      "h": 64,
+      "f": "SE",
+      "rows": 4,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 10,
+      "jobs": [
+        "64SE-10-bed",
+        "64SE-j0",
+        "64SE-jW",
+        "64SE-bank",
+        "64SE-cast",
+        "64SE-10-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32NW-8": {
+      "h": 32,
+      "f": "NW",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        1,
+        0
+      ],
+      "alongX": 1,
+      "alongY": 1,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 8,
+      "jobs": [
+        "32NW-8-bed",
+        "32NW-j0",
+        "32NW-jW",
+        "32NW-bank",
+        "32NW-cast",
+        "32NW-8-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32NW-10": {
+      "h": 32,
+      "f": "NW",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        1,
+        0
+      ],
+      "alongX": 1,
+      "alongY": 1,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 10,
+      "jobs": [
+        "32NW-10-bed",
+        "32NW-j0",
+        "32NW-jW",
+        "32NW-bank",
+        "32NW-cast",
+        "32NW-10-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SE-8": {
+      "h": 32,
+      "f": "SE",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 8,
+      "jobs": [
+        "32SE-8-bed",
+        "32SE-j0",
+        "32SE-jW",
+        "32SE-bank",
+        "32SE-cast",
+        "32SE-8-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SE-10": {
+      "h": 32,
+      "f": "SE",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 10,
+      "jobs": [
+        "32SE-10-bed",
+        "32SE-j0",
+        "32SE-jW",
+        "32SE-bank",
+        "32SE-cast",
+        "32SE-10-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "64NE-8": {
+      "h": 64,
+      "f": "NE",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        1
+      ],
+      "alongX": -1,
+      "alongY": 1,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 8,
+      "jobs": [
+        "64NE-8-bed",
+        "64NE-j0",
+        "64NE-jW",
+        "64NE-bank",
+        "64NE-cast",
+        "64NE-8-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64NE-10": {
+      "h": 64,
+      "f": "NE",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        1
+      ],
+      "alongX": -1,
+      "alongY": 1,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 10,
+      "jobs": [
+        "64NE-10-bed",
+        "64NE-j0",
+        "64NE-jW",
+        "64NE-bank",
+        "64NE-cast",
+        "64NE-10-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SW-8": {
+      "h": 64,
+      "f": "SW",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 8,
+      "jobs": [
+        "64SW-8-bed",
+        "64SW-j0",
+        "64SW-jW",
+        "64SW-bank",
+        "64SW-cast",
+        "64SW-8-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SW-10": {
+      "h": 64,
+      "f": "SW",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 10,
+      "jobs": [
+        "64SW-10-bed",
+        "64SW-j0",
+        "64SW-jW",
+        "64SW-bank",
+        "64SW-cast",
+        "64SW-10-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "32NW-5": {
+      "h": 32,
+      "f": "NW",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        1,
+        0
+      ],
+      "alongX": 1,
+      "alongY": 1,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 5,
+      "jobs": [
+        "32NW-5-bed",
+        "32NW-j0",
+        "32NW-jW",
+        "32NW-bank",
+        "32NW-cast",
+        "32NW-5-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SW-5": {
+      "h": 32,
+      "f": "SW",
+      "rows": 2,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 5,
+      "jobs": [
+        "32SW-5-bed",
+        "32SW-j0",
+        "32SW-jW",
+        "32SW-bank",
+        "32SW-cast",
+        "32SW-5-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "32SE-5": {
+      "h": 32,
+      "f": "SE",
+      "rows": 2,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 5,
+      "jobs": [
+        "32SE-5-bed",
+        "32SE-j0",
+        "32SE-jW",
+        "32SE-bank",
+        "32SE-cast",
+        "32SE-5-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    },
+    "64NE-5": {
+      "h": 64,
+      "f": "NE",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        1
+      ],
+      "alongX": -1,
+      "alongY": 1,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 5,
+      "jobs": [
+        "64NE-5-bed",
+        "64NE-j0",
+        "64NE-jW",
+        "64NE-bank",
+        "64NE-cast",
+        "64NE-5-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SW-5": {
+      "h": 64,
+      "f": "SW",
+      "rows": 4,
+      "across": [
+        1,
+        0
+      ],
+      "down": [
+        0,
+        -1
+      ],
+      "alongX": 1,
+      "alongY": 0,
+      "acrossX": 1,
+      "acrossY": 0.5,
+      "width": 5,
+      "jobs": [
+        "64SW-5-bed",
+        "64SW-j0",
+        "64SW-jW",
+        "64SW-bank",
+        "64SW-cast",
+        "64SW-5-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "j0",
+      "screenRight": "jW",
+      "toe": "crest + down * rows, z0"
+    },
+    "64SE-5": {
+      "h": 64,
+      "f": "SE",
+      "rows": 4,
+      "across": [
+        0,
+        1
+      ],
+      "down": [
+        -1,
+        0
+      ],
+      "alongX": -1,
+      "alongY": 0,
+      "acrossX": -1,
+      "acrossY": 0.5,
+      "width": 5,
+      "jobs": [
+        "64SE-5-bed",
+        "64SE-j0",
+        "64SE-jW",
+        "64SE-bank",
+        "64SE-cast",
+        "64SE-5-toe"
+      ],
+      "shoulderEnds": {
+        "j0": "crest",
+        "jW": "outerCrest"
+      },
+      "screenLeft": "jW",
+      "screenRight": "j0",
+      "toe": "crest + down * rows, z0"
+    }
+  }
+}

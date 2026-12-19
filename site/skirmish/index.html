@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Starwartest • Skirmish</title><style>body{margin:0;background:#07151e;color:#e5f3fb;font:16px/1.6 system-ui}iframe{display:block;width:100%;height:100dvh;border:0}#note{position:fixed;inset:0;display:grid;place-content:center;text-align:center;max-width:600px;margin:auto;padding:20px;background:#07151e}#note[hidden]{display:none}button{background:#a7eaca;color:#102a27;padding:10px;margin:12px;font:inherit;border:0;cursor:pointer}</style>
+<a href="/codex-rts-play/play/" style="position:fixed;left:8px;top:6px;z-index:5;font-size:12px;color:#a4c2cd;background:#08202cdd;padding:2px 8px;text-decoration:none;border-radius:3px" id="home">‹ Menu</a><iframe id="game" allow="autoplay; fullscreen" title="Skirmish"></iframe><div id="note"><span id="message">Preparing battlefield…</span><button hidden id="back">Back to map selection</button></div>
+<script type=module>
+import {parseMap} from '/codex-rts-play/fronts/r10/shared/format.mjs'
+let frame=document.querySelector('#game');const hosts=Array(4).fill(location.origin),note=document.querySelector('#note'),message=document.querySelector('#message'),back=document.querySelector('#back')
+let chosen,seq=0,timer
+function fail(text){clearTimeout(timer);note.hidden=false;message.textContent=text;back.hidden=false}
+function openMap(engine,raw=null){
+ const nonce=++seq
+ chosen={engine,raw,nonce}
+ note.hidden=false;back.hidden=true;message.textContent='Preparing battlefield…'
+ clearTimeout(timer);timer=setTimeout(()=>fail('Unable to prepare battlefield. Return to the main menu or retry.'),45000)
+ const next=frame.cloneNode(false);next.src="/codex-rts-play/fronts/r10/"+engine+'/battle/#'+nonce;frame.replaceWith(next);frame=next
+}
+back.onclick=()=>openMap(0)
+addEventListener('message',event=>{
+ const data=event.data
+ if(event.source!==frame.contentWindow||event.origin!==hosts[chosen.engine]||data?.nonce!==chosen.nonce)return
+ if(data.kind==='hello')frame.contentWindow.postMessage(chosen,event.origin)
+ if(data.kind==='inGame')document.querySelector('#home').hidden=data.value; if(data.kind==='loaded'){clearTimeout(timer);note.hidden=true;frame.focus()}
+ if(data.kind==='error')fail(String(data.reason).slice(0,250))
+ if(data.kind==='switch'&&Number.isInteger(data.index)&&hosts[data.index])openMap(data.index)
+ if(data.kind==='import')try{const {engine}=parseMap(data.raw);openMap(engine,data.raw)}catch(e){frame.contentWindow.postMessage({reason:e.message,nonce:chosen.nonce},event.origin)}
+})
+openMap(0)
+</script></html>

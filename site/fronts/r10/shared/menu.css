@@ -1,0 +1,34 @@
+.game-menu-layer .game-menu {max-height:calc(100dvh - 32px);max-width:calc(100vw - 24px);overflow:auto;box-sizing:border-box}
+.ridge-home.game-menu{width:536px;gap:14px;padding:clamp(16px,3.5vw,32px);border-top:3px solid #7bc7d9;background:linear-gradient(156deg,#142d38,#09151d 54%);box-shadow:0 20px 64px #02070a99}
+.ridge-home .game-menu__title{font-size:clamp(28px,5vw,39px);line-height:1.08}
+.ridge-home .game-menu__eyebrow{color:#98d6e6;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.ridge-goal,.ridge-hint,.ridge-brief{font-size:14px;line-height:1.5;color:#cfdee3;margin:0}
+.ridge-hint{min-height:3em;color:#abc6d1}
+.ridge-loadout,.ridge-actions,.ridge-score{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:12px}
+.ridge-loadout{border-top:1px solid #355560;padding-top:16px}
+.ridge-loadout label{display:grid;gap:7px;color:#a6cad6;font-weight:650;font-size:13px}
+.ridge-loadout select{font:inherit;font-size:15px;color:#f5fbff;border:1px solid #547a88;border-radius:5px;min-width:0;width:100%;padding:10px 6px;background:#0b1e27;cursor:pointer}
+.ridge-actions{grid-template-columns:1fr 1fr}
+.ridge-home summary{padding:5px 0;font-size:14px;color:#b3d5df;cursor:pointer}
+.ridge-home :is(button,select,summary):focus-visible{outline:2px solid #b5f0ff;outline-offset:3px}
+.ridge-brief{display:grid;gap:8px;padding:12px;background:#112631;border-left:3px solid #80c6d9}
+.ridge-brief strong{color:#d8f4ff}
+.ridge-score{grid-template-columns:repeat(3,1fr);font-size:12px}
+.ridge-score b{display:block;color:#fff;font-size:17px}
+@media(max-width:520px){.ridge-loadout,.ridge-actions{grid-template-columns:1fr}.ridge-home.game-menu{gap:10px}.ridge-home .game-menu-button{min-height:40px}}
+.game-menu-layer{box-sizing:border-box}
+.game-menu-layer .game-menu{max-width:min(calc(100vw - 32px),100%);overscroll-behavior:contain}
+.game-menu .ridge-brief + *{margin-top:0}
+.game-menu .ridge-brief{margin-bottom:6px}
+@media(max-width:520px){.game-menu-layer{padding:12px}.game-menu-layer .game-menu{padding:16px;gap:12px;max-height:calc(100dvh - 24px)}.game-menu-layer .game-menu .game-menu-button{min-height:38px;padding:9px}.game-menu-layer .game-menu .game-menu__title{font-size:26px}.game-menu .ridge-brief{font-size:13px;padding:9px}.game-menu-layer .game-menu .game-menu__actions{gap:8px}}
+.game-menu-layer{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.game-menu-layer .game-menu.ridge-home{width:min(536px,calc(100vw - 48px));min-width:0}
+@media(max-width:520px){.game-menu-layer .game-menu.ridge-home{width:calc(100vw - 24px);max-width:100%}}
+.map-picker{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px;text-align:left}
+.map-picker label{display:grid;gap:6px;color:#b4cdd9;font-weight:650;font-size:13px}
+.map-picker select,.map-picker .upload{font:inherit;font-size:15px;color:#f5fbff;border:1px solid #547a88;border-radius:5px;min-width:0;padding:10px;background:#0b1e27;cursor:pointer}
+.map-picker .upload{background:#203d49;position:relative;overflow:hidden}
+.upload:focus-within{outline:2px solid white}.upload input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.map-picker p,.map-picker small{grid-column:1/-1;color:#f8d897;margin:0;overflow-wrap:anywhere}
+.ridge-home.game-menu{gap:11px}.ridge-home .game-menu__title{font-size:clamp(22px,4vw,32px);overflow-wrap:anywhere}.ridge-home select{height:42px}
+@media(max-width:480px){.map-picker{grid-template-columns:minmax(0,1fr)}.map-picker .upload{text-align:center}.ridge-home.game-menu{gap:8px}.ridge-loadout{padding-top:8px}}

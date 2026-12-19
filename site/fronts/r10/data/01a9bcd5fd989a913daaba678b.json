@@ -1,0 +1,11531 @@
+{
+ "sprites": {
+  "32": [
+   {
+    "key": "h32-deck-0-0",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     0,
+     0
+    ],
+    "rect": [
+     0,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-0-2",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     0,
+     2
+    ],
+    "rect": [
+     65,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-0-4",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     0,
+     4
+    ],
+    "rect": [
+     130,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-1-1",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     1,
+     1
+    ],
+    "rect": [
+     195,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-1-3",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     1,
+     3
+    ],
+    "rect": [
+     260,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-1-5",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     1,
+     5
+    ],
+    "rect": [
+     325,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-2-0",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     2,
+     0
+    ],
+    "rect": [
+     390,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-2-2",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     2,
+     2
+    ],
+    "rect": [
+     455,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-2-4",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     2,
+     4
+    ],
+    "rect": [
+     520,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-3-1",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     3,
+     1
+    ],
+    "rect": [
+     585,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-3-3",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     3,
+     3
+    ],
+    "rect": [
+     650,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-3-5",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     3,
+     5
+    ],
+    "rect": [
+     715,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-4-0",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     4,
+     0
+    ],
+    "rect": [
+     780,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-4-2",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     4,
+     2
+    ],
+    "rect": [
+     845,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-4-4",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     4,
+     4
+    ],
+    "rect": [
+     910,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-5-1",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     5,
+     1
+    ],
+    "rect": [
+     0,
+     33,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-5-3",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     5,
+     3
+    ],
+    "rect": [
+     65,
+     33,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-deck-5-5",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     5,
+     5
+    ],
+    "rect": [
+     130,
+     33,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v0-p00",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     87
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     195,
+     33,
+     32,
+     87
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v0-p01",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     86
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     228,
+     33,
+     32,
+     86
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v0-p10",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     90
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     261,
+     33,
+     32,
+     90
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v0-p11",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     294,
+     33,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v1-p00",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     87
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     327,
+     33,
+     32,
+     87
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v1-p01",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     82
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     360,
+     33,
+     32,
+     82
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v1-p10",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     90
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     393,
+     33,
+     32,
+     90
+    ]
+   },
+   {
+    "key": "h32-q1-n1-v1-p11",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     426,
+     33,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v0-p00",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     81
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     459,
+     33,
+     51,
+     81
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v0-p01",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     92
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     511,
+     33,
+     51,
+     92
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v0-p10",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     81
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     563,
+     33,
+     51,
+     81
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v0-p11",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     92
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     615,
+     33,
+     51,
+     92
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v1-p00",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     86
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     667,
+     33,
+     51,
+     86
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v1-p01",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     92
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     719,
+     33,
+     51,
+     92
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v1-p10",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     86
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     771,
+     33,
+     51,
+     86
+    ]
+   },
+   {
+    "key": "h32-q2-n1-v1-p11",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -35,
+     -14
+    ],
+    "size": [
+     51,
+     92
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     823,
+     33,
+     51,
+     92
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v0-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     875,
+     33,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v0-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     98
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     908,
+     33,
+     32,
+     98
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v0-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     941,
+     33,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v0-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     98
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     974,
+     33,
+     32,
+     98
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v1-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     95
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     0,
+     132,
+     32,
+     95
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v1-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     99
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     33,
+     132,
+     32,
+     99
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v1-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     94
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     66,
+     132,
+     32,
+     94
+    ]
+   },
+   {
+    "key": "h32-q3-n1-v1-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     98
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     99,
+     132,
+     32,
+     98
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v0-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     104
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     132,
+     132,
+     64,
+     104
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v0-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     114
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     197,
+     132,
+     64,
+     114
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v0-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     104
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     262,
+     132,
+     64,
+     104
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v0-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     114
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     327,
+     132,
+     64,
+     114
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v1-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     120
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     392,
+     132,
+     64,
+     120
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v1-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     119
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     457,
+     132,
+     64,
+     119
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v1-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     120
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     522,
+     132,
+     64,
+     120
+    ]
+   },
+   {
+    "key": "h32-q3-n2-v1-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     119
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     587,
+     132,
+     64,
+     119
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v0-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     119
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     652,
+     132,
+     96,
+     119
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v0-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     130
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     749,
+     132,
+     96,
+     130
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v0-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     119
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     846,
+     132,
+     96,
+     119
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v0-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     130
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     0,
+     263,
+     96,
+     130
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v1-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     119
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     97,
+     263,
+     96,
+     119
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v1-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     130
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     194,
+     263,
+     96,
+     130
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v1-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     119
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     291,
+     263,
+     96,
+     119
+    ]
+   },
+   {
+    "key": "h32-q3-n3-v1-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     96,
+     130
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     388,
+     263,
+     96,
+     130
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v0-p00",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -8
+    ],
+    "size": [
+     32,
+     32
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     485,
+     263,
+     32,
+     32
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v0-p01",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -8
+    ],
+    "size": [
+     32,
+     32
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     518,
+     263,
+     32,
+     32
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v0-p10",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -8
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     551,
+     263,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v0-p11",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -8
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     584,
+     263,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v1-p00",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     617,
+     263,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v1-p01",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     650,
+     263,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v1-p10",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     683,
+     263,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q4-n1-v1-p11",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     716,
+     263,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v0-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     37
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     749,
+     263,
+     32,
+     37
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v0-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     782,
+     263,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v0-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     38
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     815,
+     263,
+     32,
+     38
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v0-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     35
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     848,
+     263,
+     32,
+     35
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v1-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     37
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     881,
+     263,
+     32,
+     37
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v1-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     914,
+     263,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v1-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     38
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     947,
+     263,
+     32,
+     38
+    ]
+   },
+   {
+    "key": "h32-q6-n1-v1-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     35
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     980,
+     263,
+     32,
+     35
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v0-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -29
+    ],
+    "size": [
+     64,
+     53
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     0,
+     394,
+     64,
+     53
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v0-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -26
+    ],
+    "size": [
+     64,
+     50
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     65,
+     394,
+     64,
+     50
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v0-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -29
+    ],
+    "size": [
+     64,
+     54
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     130,
+     394,
+     64,
+     54
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v0-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -26
+    ],
+    "size": [
+     64,
+     51
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     195,
+     394,
+     64,
+     51
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v1-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -29
+    ],
+    "size": [
+     64,
+     53
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     260,
+     394,
+     64,
+     53
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v1-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -26
+    ],
+    "size": [
+     64,
+     50
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     325,
+     394,
+     64,
+     50
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v1-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -29
+    ],
+    "size": [
+     64,
+     54
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     390,
+     394,
+     64,
+     54
+    ]
+   },
+   {
+    "key": "h32-q6-n2-v1-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -26
+    ],
+    "size": [
+     64,
+     51
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     455,
+     394,
+     64,
+     51
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v0-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -45
+    ],
+    "size": [
+     96,
+     69
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     520,
+     394,
+     96,
+     69
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v0-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -42
+    ],
+    "size": [
+     96,
+     66
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     617,
+     394,
+     96,
+     66
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v0-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -45
+    ],
+    "size": [
+     96,
+     70
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     714,
+     394,
+     96,
+     70
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v0-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -42
+    ],
+    "size": [
+     96,
+     67
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     811,
+     394,
+     96,
+     67
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v1-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -45
+    ],
+    "size": [
+     96,
+     69
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     908,
+     394,
+     96,
+     69
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v1-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -42
+    ],
+    "size": [
+     96,
+     66
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     0,
+     465,
+     96,
+     66
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v1-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -45
+    ],
+    "size": [
+     96,
+     70
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     97,
+     465,
+     96,
+     70
+    ]
+   },
+   {
+    "key": "h32-q6-n3-v1-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -42
+    ],
+    "size": [
+     96,
+     67
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     194,
+     465,
+     96,
+     67
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v0-p00",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     291,
+     465,
+     16,
+     87
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v0-p01",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     308,
+     465,
+     16,
+     87
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v0-p10",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     89
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     325,
+     465,
+     16,
+     89
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v0-p11",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     89
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     342,
+     465,
+     16,
+     89
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v1-p00",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     16,
+     91
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     359,
+     465,
+     16,
+     91
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v1-p01",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     16,
+     91
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     376,
+     465,
+     16,
+     91
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v1-p10",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     90
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     393,
+     465,
+     16,
+     90
+    ]
+   },
+   {
+    "key": "h32-q7-n1-v1-p11",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     90
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     410,
+     465,
+     16,
+     90
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v0-p00",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     427,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v0-p01",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     476,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v0-p10",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     525,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v0-p11",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     574,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v1-p00",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     623,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v1-p01",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     672,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v1-p10",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     721,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q8-n1-v1-p11",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     48,
+     87
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     770,
+     465,
+     48,
+     87
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v0-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     96
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     819,
+     465,
+     32,
+     96
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v0-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     97
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     852,
+     465,
+     32,
+     97
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v0-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     95
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     885,
+     465,
+     32,
+     95
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v0-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     96
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     918,
+     465,
+     32,
+     96
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v1-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     96
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     951,
+     465,
+     32,
+     96
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v1-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     97
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     984,
+     465,
+     32,
+     97
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v1-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     0,
+     563,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q9-n1-v1-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     92
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     33,
+     563,
+     32,
+     92
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v0-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -37
+    ],
+    "size": [
+     64,
+     112
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     66,
+     563,
+     64,
+     112
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v0-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -38
+    ],
+    "size": [
+     64,
+     113
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     131,
+     563,
+     64,
+     113
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v0-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -37
+    ],
+    "size": [
+     64,
+     107
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     196,
+     563,
+     64,
+     107
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v0-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -38
+    ],
+    "size": [
+     64,
+     108
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     261,
+     563,
+     64,
+     108
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v1-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -37
+    ],
+    "size": [
+     64,
+     112
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     326,
+     563,
+     64,
+     112
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v1-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -38
+    ],
+    "size": [
+     64,
+     113
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     391,
+     563,
+     64,
+     113
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v1-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -37
+    ],
+    "size": [
+     64,
+     107
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     456,
+     563,
+     64,
+     107
+    ]
+   },
+   {
+    "key": "h32-q9-n2-v1-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -38
+    ],
+    "size": [
+     64,
+     108
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     521,
+     563,
+     64,
+     108
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v0-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -53
+    ],
+    "size": [
+     96,
+     128
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     586,
+     563,
+     96,
+     128
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v0-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -54
+    ],
+    "size": [
+     96,
+     129
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     683,
+     563,
+     96,
+     129
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v0-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -53
+    ],
+    "size": [
+     96,
+     123
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     780,
+     563,
+     96,
+     123
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v0-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -54
+    ],
+    "size": [
+     96,
+     124
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     877,
+     563,
+     96,
+     124
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v1-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -53
+    ],
+    "size": [
+     96,
+     128
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     0,
+     693,
+     96,
+     128
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v1-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -54
+    ],
+    "size": [
+     96,
+     129
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     97,
+     693,
+     96,
+     129
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v1-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -53
+    ],
+    "size": [
+     96,
+     123
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     194,
+     693,
+     96,
+     123
+    ]
+   },
+   {
+    "key": "h32-q9-n3-v1-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -54
+    ],
+    "size": [
+     96,
+     124
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     291,
+     693,
+     96,
+     124
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v0-p00",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     88
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     388,
+     693,
+     32,
+     88
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v0-p01",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     421,
+     693,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v0-p10",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     86
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     454,
+     693,
+     32,
+     86
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v0-p11",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     91
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     487,
+     693,
+     32,
+     91
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v1-p00",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -14
+    ],
+    "size": [
+     32,
+     89
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     520,
+     693,
+     32,
+     89
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v1-p01",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -14
+    ],
+    "size": [
+     32,
+     92
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     553,
+     693,
+     32,
+     92
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v1-p10",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -14
+    ],
+    "size": [
+     32,
+     84
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     586,
+     693,
+     32,
+     84
+    ]
+   },
+   {
+    "key": "h32-q11-n1-v1-p11",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -14
+    ],
+    "size": [
+     32,
+     92
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     619,
+     693,
+     32,
+     92
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v0-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     652,
+     693,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v0-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     32
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     685,
+     693,
+     32,
+     32
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v0-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     718,
+     693,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v0-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     32
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     751,
+     693,
+     32,
+     32
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v1-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     784,
+     693,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v1-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     817,
+     693,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v1-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     850,
+     693,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h32-q12-n1-v1-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     32
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     883,
+     693,
+     32,
+     32
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v0-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     64,
+     51
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     916,
+     693,
+     64,
+     51
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v0-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     64,
+     49
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     0,
+     823,
+     64,
+     49
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v0-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     64,
+     51
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     65,
+     823,
+     64,
+     51
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v0-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     64,
+     49
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     130,
+     823,
+     64,
+     49
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v1-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     64,
+     49
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     195,
+     823,
+     64,
+     49
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v1-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     64,
+     47
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     260,
+     823,
+     64,
+     47
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v1-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     64,
+     50
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     325,
+     823,
+     64,
+     50
+    ]
+   },
+   {
+    "key": "h32-q12-n2-v1-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     64,
+     48
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     390,
+     823,
+     64,
+     48
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v0-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     96,
+     65
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     455,
+     823,
+     96,
+     65
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v0-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     96,
+     63
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     552,
+     823,
+     96,
+     63
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v0-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     96,
+     66
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     649,
+     823,
+     96,
+     66
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v0-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     96,
+     64
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     746,
+     823,
+     96,
+     64
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v1-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -14
+    ],
+    "size": [
+     96,
+     68
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     843,
+     823,
+     96,
+     68
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v1-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -14
+    ],
+    "size": [
+     96,
+     66
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     0,
+     892,
+     96,
+     66
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v1-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     96,
+     67
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     97,
+     892,
+     96,
+     67
+    ]
+   },
+   {
+    "key": "h32-q12-n3-v1-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     96,
+     65
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     194,
+     892,
+     96,
+     65
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v0-p00",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     -21
+    ],
+    "size": [
+     16,
+     92
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     291,
+     892,
+     16,
+     92
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v0-p01",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     0,
+     -21
+    ],
+    "size": [
+     16,
+     92
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     308,
+     892,
+     16,
+     92
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v0-p10",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     0,
+     -22
+    ],
+    "size": [
+     16,
+     93
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     325,
+     892,
+     16,
+     93
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v0-p11",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     0,
+     -22
+    ],
+    "size": [
+     16,
+     93
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     342,
+     892,
+     16,
+     93
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v1-p00",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     -21
+    ],
+    "size": [
+     16,
+     87
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     359,
+     892,
+     16,
+     87
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v1-p01",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     0,
+     -21
+    ],
+    "size": [
+     16,
+     87
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     376,
+     892,
+     16,
+     87
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v1-p10",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     0,
+     -22
+    ],
+    "size": [
+     16,
+     87
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     393,
+     892,
+     16,
+     87
+    ]
+   },
+   {
+    "key": "h32-q13-n1-v1-p11",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     0,
+     -22
+    ],
+    "size": [
+     16,
+     87
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     410,
+     892,
+     16,
+     87
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v0-p00",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     27
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     427,
+     892,
+     32,
+     27
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v0-p01",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     25
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     460,
+     892,
+     32,
+     25
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v0-p10",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     27
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     493,
+     892,
+     32,
+     27
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v0-p11",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     26
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     526,
+     892,
+     32,
+     26
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v1-p00",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     28
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     559,
+     892,
+     32,
+     28
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v1-p01",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     26
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     592,
+     892,
+     32,
+     26
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v1-p10",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -13
+    ],
+    "size": [
+     32,
+     28
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     625,
+     892,
+     32,
+     28
+    ]
+   },
+   {
+    "key": "h32-q14-n1-v1-p11",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     27
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     658,
+     892,
+     32,
+     27
+    ]
+   }
+  ],
+  "64": [
+   {
+    "key": "h64-deck-0-0",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     0,
+     0
+    ],
+    "rect": [
+     0,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-0-2",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     0,
+     2
+    ],
+    "rect": [
+     65,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-0-4",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     0,
+     4
+    ],
+    "rect": [
+     130,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-1-1",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     1,
+     1
+    ],
+    "rect": [
+     195,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-1-3",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     1,
+     3
+    ],
+    "rect": [
+     260,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-1-5",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     1,
+     5
+    ],
+    "rect": [
+     325,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-2-0",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     2,
+     0
+    ],
+    "rect": [
+     390,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-2-2",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     2,
+     2
+    ],
+    "rect": [
+     455,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-2-4",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     2,
+     4
+    ],
+    "rect": [
+     520,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-3-1",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     3,
+     1
+    ],
+    "rect": [
+     585,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-3-3",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     3,
+     3
+    ],
+    "rect": [
+     650,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-3-5",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     3,
+     5
+    ],
+    "rect": [
+     715,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-4-0",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     4,
+     0
+    ],
+    "rect": [
+     780,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-4-2",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     4,
+     2
+    ],
+    "rect": [
+     845,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-4-4",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     4,
+     4
+    ],
+    "rect": [
+     910,
+     0,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-5-1",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     5,
+     1
+    ],
+    "rect": [
+     0,
+     33,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-5-3",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     5,
+     3
+    ],
+    "rect": [
+     65,
+     33,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-deck-5-5",
+    "kind": "walkable-top",
+    "offset": [
+     -32,
+     -16
+    ],
+    "size": [
+     64,
+     32
+    ],
+    "phase": [
+     5,
+     5
+    ],
+    "rect": [
+     130,
+     33,
+     64,
+     32
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v0-p00",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     126
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     195,
+     33,
+     32,
+     126
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v0-p01",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     127
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     228,
+     33,
+     32,
+     127
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v0-p10",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     127
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     261,
+     33,
+     32,
+     127
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v0-p11",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     127
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     294,
+     33,
+     32,
+     127
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v1-p00",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     126
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     327,
+     33,
+     32,
+     126
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v1-p01",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     127
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     360,
+     33,
+     32,
+     127
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v1-p10",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     127
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     393,
+     33,
+     32,
+     127
+    ]
+   },
+   {
+    "key": "h64-q1-n1-v1-p11",
+    "mask": 1,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     127
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "SW",
+     "SE"
+    ],
+    "rect": [
+     426,
+     33,
+     32,
+     127
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v0-p00",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -43,
+     -11
+    ],
+    "size": [
+     59,
+     119
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     459,
+     33,
+     59,
+     119
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v0-p01",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -43,
+     -11
+    ],
+    "size": [
+     59,
+     116
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     519,
+     33,
+     59,
+     116
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v0-p10",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -43,
+     -11
+    ],
+    "size": [
+     59,
+     119
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     579,
+     33,
+     59,
+     119
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v0-p11",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -43,
+     -11
+    ],
+    "size": [
+     59,
+     116
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     639,
+     33,
+     59,
+     116
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v1-p00",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -43,
+     -20
+    ],
+    "size": [
+     59,
+     141
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     699,
+     33,
+     59,
+     141
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v1-p01",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -43,
+     -20
+    ],
+    "size": [
+     59,
+     141
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     759,
+     33,
+     59,
+     141
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v1-p10",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -43,
+     -10
+    ],
+    "size": [
+     59,
+     131
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     819,
+     33,
+     59,
+     131
+    ]
+   },
+   {
+    "key": "h64-q2-n1-v1-p11",
+    "mask": 2,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -43,
+     -10
+    ],
+    "size": [
+     59,
+     131
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "SW"
+    ],
+    "rect": [
+     879,
+     33,
+     59,
+     131
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v0-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     131
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     939,
+     33,
+     32,
+     131
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v0-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     131
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     972,
+     33,
+     32,
+     131
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v0-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     133
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     0,
+     175,
+     32,
+     133
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v0-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     133
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     33,
+     175,
+     32,
+     133
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v1-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     142
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     66,
+     175,
+     32,
+     142
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v1-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     32,
+     142
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     99,
+     175,
+     32,
+     142
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v1-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     143
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     132,
+     175,
+     32,
+     143
+    ]
+   },
+   {
+    "key": "h64-q3-n1-v1-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     32,
+     143
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     165,
+     175,
+     32,
+     143
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v0-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     144
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     198,
+     175,
+     64,
+     144
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v0-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     142
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     263,
+     175,
+     64,
+     142
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v0-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     64,
+     146
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     328,
+     175,
+     64,
+     146
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v0-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     64,
+     144
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     393,
+     175,
+     64,
+     144
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v1-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     168
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     458,
+     175,
+     64,
+     168
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v1-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     64,
+     164
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     523,
+     175,
+     64,
+     164
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v1-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     64,
+     170
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     588,
+     175,
+     64,
+     170
+    ]
+   },
+   {
+    "key": "h64-q3-n2-v1-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     64,
+     166
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     653,
+     175,
+     64,
+     166
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v0-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -19
+    ],
+    "size": [
+     96,
+     159
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     718,
+     175,
+     96,
+     159
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v0-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -19
+    ],
+    "size": [
+     96,
+     156
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     815,
+     175,
+     96,
+     156
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v0-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     96,
+     162
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     912,
+     175,
+     96,
+     162
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v0-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     96,
+     159
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     0,
+     346,
+     96,
+     159
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v1-p00",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     96,
+     162
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     97,
+     346,
+     96,
+     162
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v1-p01",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     96,
+     159
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     194,
+     346,
+     96,
+     159
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v1-p10",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     96,
+     162
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     291,
+     346,
+     96,
+     162
+    ]
+   },
+   {
+    "key": "h64-q3-n3-v1-p11",
+    "mask": 3,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     96,
+     159
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "SW",
+     "SW"
+    ],
+    "rect": [
+     388,
+     346,
+     96,
+     159
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v0-p00",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -7
+    ],
+    "size": [
+     32,
+     29
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     485,
+     346,
+     32,
+     29
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v0-p01",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -7
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     518,
+     346,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v0-p10",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -7
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     551,
+     346,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v0-p11",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -7
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     584,
+     346,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v1-p00",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     32
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     617,
+     346,
+     32,
+     32
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v1-p01",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     650,
+     346,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v1-p10",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     683,
+     346,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h64-q4-n1-v1-p11",
+    "mask": 4,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "NW",
+     "NE"
+    ],
+    "rect": [
+     716,
+     346,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v0-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     749,
+     346,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v0-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     782,
+     346,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v0-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     35
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     815,
+     346,
+     32,
+     35
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v0-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     848,
+     346,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v1-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     42
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     881,
+     346,
+     32,
+     42
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v1-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     914,
+     346,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v1-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     32,
+     44
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     947,
+     346,
+     32,
+     44
+    ]
+   },
+   {
+    "key": "h64-q6-n1-v1-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -9
+    ],
+    "size": [
+     32,
+     33
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     980,
+     346,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v0-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -27
+    ],
+    "size": [
+     64,
+     49
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     0,
+     509,
+     64,
+     49
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v0-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -25
+    ],
+    "size": [
+     64,
+     47
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     65,
+     509,
+     64,
+     47
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v0-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -27
+    ],
+    "size": [
+     64,
+     51
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     130,
+     509,
+     64,
+     51
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v0-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -25
+    ],
+    "size": [
+     64,
+     49
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     195,
+     509,
+     64,
+     49
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v1-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -38
+    ],
+    "size": [
+     64,
+     60
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     260,
+     509,
+     64,
+     60
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v1-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -37
+    ],
+    "size": [
+     64,
+     59
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     325,
+     509,
+     64,
+     59
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v1-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -38
+    ],
+    "size": [
+     64,
+     62
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     390,
+     509,
+     64,
+     62
+    ]
+   },
+   {
+    "key": "h64-q6-n2-v1-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -37
+    ],
+    "size": [
+     64,
+     61
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     455,
+     509,
+     64,
+     61
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v0-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -43
+    ],
+    "size": [
+     96,
+     65
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     520,
+     509,
+     96,
+     65
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v0-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -41
+    ],
+    "size": [
+     96,
+     63
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     617,
+     509,
+     96,
+     63
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v0-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -43
+    ],
+    "size": [
+     96,
+     67
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     714,
+     509,
+     96,
+     67
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v0-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -41
+    ],
+    "size": [
+     96,
+     65
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     811,
+     509,
+     96,
+     65
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v1-p00",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -50
+    ],
+    "size": [
+     96,
+     72
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     908,
+     509,
+     96,
+     72
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v1-p01",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -47
+    ],
+    "size": [
+     96,
+     69
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     0,
+     582,
+     96,
+     69
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v1-p10",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -50
+    ],
+    "size": [
+     96,
+     74
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     97,
+     582,
+     96,
+     74
+    ]
+   },
+   {
+    "key": "h64-q6-n3-v1-p11",
+    "mask": 6,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -47
+    ],
+    "size": [
+     96,
+     71
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "NW",
+     "NW"
+    ],
+    "rect": [
+     194,
+     582,
+     96,
+     71
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v0-p00",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     131
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     291,
+     582,
+     16,
+     131
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v0-p01",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -20
+    ],
+    "size": [
+     16,
+     131
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     308,
+     582,
+     16,
+     131
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v0-p10",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     16,
+     133
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     325,
+     582,
+     16,
+     133
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v0-p11",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     16,
+     133
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     342,
+     582,
+     16,
+     133
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v1-p00",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     16,
+     128
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     359,
+     582,
+     16,
+     128
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v1-p01",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -21
+    ],
+    "size": [
+     16,
+     128
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     376,
+     582,
+     16,
+     128
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v1-p10",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     16,
+     129
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     393,
+     582,
+     16,
+     129
+    ]
+   },
+   {
+    "key": "h64-q7-n1-v1-p11",
+    "mask": 7,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -22
+    ],
+    "size": [
+     16,
+     129
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "SW",
+     "NW"
+    ],
+    "rect": [
+     410,
+     582,
+     16,
+     129
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v0-p00",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     56,
+     134
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     427,
+     582,
+     56,
+     134
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v0-p01",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     56,
+     136
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     484,
+     582,
+     56,
+     136
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v0-p10",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     56,
+     128
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     541,
+     582,
+     56,
+     128
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v0-p11",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     56,
+     130
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     598,
+     582,
+     56,
+     130
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v1-p00",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     56,
+     133
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     655,
+     582,
+     56,
+     133
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v1-p01",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     56,
+     136
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     712,
+     582,
+     56,
+     136
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v1-p10",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     56,
+     127
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     769,
+     582,
+     56,
+     127
+    ]
+   },
+   {
+    "key": "h64-q8-n1-v1-p11",
+    "mask": 8,
+    "kind": "convex",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     56,
+     130
+    ],
+    "rays": [
+     "UL",
+     "DL"
+    ],
+    "faces": [
+     "NE",
+     "SE"
+    ],
+    "rect": [
+     826,
+     582,
+     56,
+     130
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v0-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -18
+    ],
+    "size": [
+     32,
+     136
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     883,
+     582,
+     32,
+     136
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v0-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     142
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     916,
+     582,
+     32,
+     142
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v0-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -18
+    ],
+    "size": [
+     32,
+     138
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     949,
+     582,
+     32,
+     138
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v0-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     144
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     982,
+     582,
+     32,
+     144
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v1-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -18
+    ],
+    "size": [
+     32,
+     134
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     0,
+     727,
+     32,
+     134
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v1-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     140
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     33,
+     727,
+     32,
+     140
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v1-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -18
+    ],
+    "size": [
+     32,
+     138
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     66,
+     727,
+     32,
+     138
+    ]
+   },
+   {
+    "key": "h64-q9-n1-v1-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -24
+    ],
+    "size": [
+     32,
+     144
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     99,
+     727,
+     32,
+     144
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v0-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -34
+    ],
+    "size": [
+     64,
+     152
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     132,
+     727,
+     64,
+     152
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v0-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -40
+    ],
+    "size": [
+     64,
+     158
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     197,
+     727,
+     64,
+     158
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v0-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -34
+    ],
+    "size": [
+     64,
+     154
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     262,
+     727,
+     64,
+     154
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v0-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -40
+    ],
+    "size": [
+     64,
+     160
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     327,
+     727,
+     64,
+     160
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v1-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -34
+    ],
+    "size": [
+     64,
+     150
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     392,
+     727,
+     64,
+     150
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v1-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -40
+    ],
+    "size": [
+     64,
+     156
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     457,
+     727,
+     64,
+     156
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v1-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -34
+    ],
+    "size": [
+     64,
+     154
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     522,
+     727,
+     64,
+     154
+    ]
+   },
+   {
+    "key": "h64-q9-n2-v1-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -40
+    ],
+    "size": [
+     64,
+     160
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     587,
+     727,
+     64,
+     160
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v0-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -51
+    ],
+    "size": [
+     96,
+     171
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     652,
+     727,
+     96,
+     171
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v0-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -56
+    ],
+    "size": [
+     96,
+     176
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     749,
+     727,
+     96,
+     176
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v0-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -51
+    ],
+    "size": [
+     96,
+     171
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     846,
+     727,
+     96,
+     171
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v0-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -56
+    ],
+    "size": [
+     96,
+     176
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     0,
+     904,
+     96,
+     176
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v1-p00",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -50
+    ],
+    "size": [
+     96,
+     166
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     97,
+     904,
+     96,
+     166
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v1-p01",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -56
+    ],
+    "size": [
+     96,
+     172
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     194,
+     904,
+     96,
+     172
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v1-p10",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -50
+    ],
+    "size": [
+     96,
+     170
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     291,
+     904,
+     96,
+     170
+    ]
+   },
+   {
+    "key": "h64-q9-n3-v1-p11",
+    "mask": 9,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -56
+    ],
+    "size": [
+     96,
+     176
+    ],
+    "rays": [
+     "DL",
+     "UR"
+    ],
+    "faces": [
+     "SE",
+     "SE"
+    ],
+    "rect": [
+     388,
+     904,
+     96,
+     176
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v0-p00",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     128
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     485,
+     904,
+     32,
+     128
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v0-p01",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     128
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     518,
+     904,
+     32,
+     128
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v0-p10",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     132
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     551,
+     904,
+     32,
+     132
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v0-p11",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     132
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     584,
+     904,
+     32,
+     132
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v1-p00",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     128
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     617,
+     904,
+     32,
+     128
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v1-p01",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     128
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     650,
+     904,
+     32,
+     128
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v1-p10",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     132
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     683,
+     904,
+     32,
+     132
+    ]
+   },
+   {
+    "key": "h64-q11-n1-v1-p11",
+    "mask": 11,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     32,
+     132
+    ],
+    "rays": [
+     "DL",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "SW"
+    ],
+    "rect": [
+     716,
+     904,
+     32,
+     132
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v0-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     37
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     749,
+     904,
+     32,
+     37
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v0-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     40
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     782,
+     904,
+     32,
+     40
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v0-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     815,
+     904,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v0-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     848,
+     904,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v1-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     37
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     881,
+     904,
+     32,
+     37
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v1-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     40
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     914,
+     904,
+     32,
+     40
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v1-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     947,
+     904,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q12-n1-v1-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     34
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     980,
+     904,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v0-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     64,
+     53
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     0,
+     1081,
+     64,
+     53
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v0-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     64,
+     56
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     65,
+     1081,
+     64,
+     56
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v0-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     64,
+     47
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     130,
+     1081,
+     64,
+     47
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v0-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     64,
+     50
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     195,
+     1081,
+     64,
+     50
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v1-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     64,
+     53
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     260,
+     1081,
+     64,
+     53
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v1-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     64,
+     56
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     325,
+     1081,
+     64,
+     56
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v1-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     64,
+     49
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     390,
+     1081,
+     64,
+     49
+    ]
+   },
+   {
+    "key": "h64-q12-n2-v1-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 2,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -12
+    ],
+    "size": [
+     64,
+     52
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     455,
+     1081,
+     64,
+     52
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v0-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     96,
+     69
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     520,
+     1081,
+     96,
+     69
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v0-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     96,
+     72
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     617,
+     1081,
+     96,
+     72
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v0-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     96,
+     63
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     714,
+     1081,
+     96,
+     63
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v0-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     96,
+     66
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     811,
+     1081,
+     96,
+     66
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v1-p00",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     96,
+     69
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     908,
+     1081,
+     96,
+     69
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v1-p01",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     96,
+     72
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     0,
+     1154,
+     96,
+     72
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v1-p10",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     96,
+     69
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     97,
+     1154,
+     96,
+     69
+    ]
+   },
+   {
+    "key": "h64-q12-n3-v1-p11",
+    "mask": 12,
+    "kind": "straight",
+    "span": 3,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     96,
+     72
+    ],
+    "rays": [
+     "UL",
+     "DR"
+    ],
+    "faces": [
+     "NE",
+     "NE"
+    ],
+    "rect": [
+     194,
+     1154,
+     96,
+     72
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v0-p00",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     -18
+    ],
+    "size": [
+     16,
+     130
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     291,
+     1154,
+     16,
+     130
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v0-p01",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     0,
+     -18
+    ],
+    "size": [
+     16,
+     130
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     308,
+     1154,
+     16,
+     130
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v0-p10",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     0,
+     -24
+    ],
+    "size": [
+     16,
+     136
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     325,
+     1154,
+     16,
+     136
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v0-p11",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     0,
+     -24
+    ],
+    "size": [
+     16,
+     136
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     342,
+     1154,
+     16,
+     136
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v1-p00",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     -18
+    ],
+    "size": [
+     16,
+     124
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     359,
+     1154,
+     16,
+     124
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v1-p01",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     0,
+     -18
+    ],
+    "size": [
+     16,
+     124
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     376,
+     1154,
+     16,
+     124
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v1-p10",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     0,
+     -24
+    ],
+    "size": [
+     16,
+     130
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     393,
+     1154,
+     16,
+     130
+    ]
+   },
+   {
+    "key": "h64-q13-n1-v1-p11",
+    "mask": 13,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     0,
+     -24
+    ],
+    "size": [
+     16,
+     130
+    ],
+    "rays": [
+     "UR",
+     "DR"
+    ],
+    "faces": [
+     "SE",
+     "NE"
+    ],
+    "rect": [
+     410,
+     1154,
+     16,
+     130
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v0-p00",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     427,
+     1154,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v0-p01",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     460,
+     1154,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v0-p10",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     26
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     493,
+     1154,
+     32,
+     26
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v0-p11",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 0,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     25
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     526,
+     1154,
+     32,
+     25
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v1-p00",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     0
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     559,
+     1154,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v1-p01",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     0,
+     1
+    ],
+    "offset": [
+     -16,
+     -16
+    ],
+    "size": [
+     32,
+     31
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     592,
+     1154,
+     32,
+     31
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v1-p10",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     0
+    ],
+    "offset": [
+     -16,
+     -11
+    ],
+    "size": [
+     32,
+     26
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     625,
+     1154,
+     32,
+     26
+    ]
+   },
+   {
+    "key": "h64-q14-n1-v1-p11",
+    "mask": 14,
+    "kind": "concave",
+    "span": 1,
+    "variant": 1,
+    "portStyles": [
+     1,
+     1
+    ],
+    "offset": [
+     -16,
+     -10
+    ],
+    "size": [
+     32,
+     25
+    ],
+    "rays": [
+     "UL",
+     "UR"
+    ],
+    "faces": [
+     "NE",
+     "NW"
+    ],
+    "rect": [
+     658,
+     1154,
+     32,
+     25
+    ]
+   }
+  ]
+ },
+ "quadCells": [
+  [
+   -1,
+   -1
+  ],
+  [
+   0,
+   -1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   -1,
+   0
+  ]
+ ],
+ "rays": {
+  "UL": [
+   -1,
+   0
+  ],
+  "UR": [
+   0,
+   -1
+  ],
+  "DR": [
+   1,
+   0
+  ],
+  "DL": [
+   0,
+   1
+  ]
+ },
+ "raySides": {
+  "UL": [
+   0,
+   3,
+   "SW",
+   "NE"
+  ],
+  "UR": [
+   0,
+   1,
+   "SE",
+   "NW"
+  ],
+  "DR": [
+   1,
+   2,
+   "SW",
+   "NE"
+  ],
+  "DL": [
+   3,
+   2,
+   "SE",
+   "NW"
+  ]
+ },
+ "anchor": "Grid centres AB integer. Vertex i,j = (i-.5,j-.5). Anchor P=[32+32(A-B),16+16(A+B)-H]; offsets and native atlas rectangles in pixels.",
+ "span": "For grouped straight vertices the anchor is the leftmost member in screen space. One unit covers the two exposed half-edges. Endpoints are shared edge midpoints.",
+ "partEncoding": {
+  "R": "2*visual Z. Optical approximation; never writes physics.",
+  "G": "1 rear snowline, 2 snow top, 3 optical lip, 4 outward rock, 5 talus and foot",
+  "B": "255 only for the physically supported base diamond",
+  "A": "straight colour coverage"
+ },
+ "port": "Each shared midpoint picks a common orientation, height and one of two actual donor profiles. Both adjacent jobs sample consecutive native donor texels there. Direction names give the outside low neighbour.",
+ "sourceCourses": {
+  "SW": [
+   111,
+   374,
+   146
+  ],
+  "SE": [
+   875,
+   800,
+   905
+  ],
+  "NW": [
+   285,
+   170,
+   321
+  ],
+  "NE": [
+   707,
+   850,
+   799
+  ]
+ },
+ "sourcePorts": {
+  "SW": [
+   136,
+   361
+  ],
+  "SE": [
+   883,
+   783
+  ],
+  "NW": [
+   255,
+   330
+  ],
+  "NE": [
+   837,
+   690
+  ]
+ },
+ "turnDonors": {
+  "32": {
+   "1": [
+    234,
+    644
+   ],
+   "11": [
+    316,
+    555
+   ],
+   "4": [
+    572,
+    383
+   ],
+   "14": [
+    450,
+    446
+   ]
+  },
+  "64": {
+   "1": [
+    429,
+    640
+   ],
+   "11": [
+    317,
+    551
+   ],
+   "4": [
+    583,
+    380
+   ],
+   "14": [
+    450,
+    446
+   ]
+  }
+ },
+ "lateralCaps": {
+  "32": {
+   "2": [
+    51,
+    259
+   ],
+   "8": [
+    960,
+    247
+   ]
+  },
+  "64": {
+   "2": [
+    55,
+    248
+   ],
+   "8": [
+    958,
+    239
+   ]
+  }
+ }
+}

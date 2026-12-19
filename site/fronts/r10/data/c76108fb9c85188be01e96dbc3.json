@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "h64-q3-n3-p10-split-cornice-v1",
+  "count": 1,
+  "privateOnly": true,
+  "defaultOff": true,
+  "sourceScale": 1,
+  "size": [
+    96,
+    186
+  ],
+  "color": "color.png",
+  "part": "part.png",
+  "encoding": "straight RGBA8, 1:1 integer XYWH half-open, no filtering",
+  "projection": "[32+32*(A-B),16+16*(A+B)-Z]",
+  "anchor": "[i-0.5,j-0.5,64] for leftmost integer vertex [i,j]",
+  "offset": [
+    -16,
+    -22
+  ],
+  "role": "straight",
+  "face": "SW",
+  "mask": 3,
+  "span": 3,
+  "stepAB": [
+    1,
+    0
+  ],
+  "z": [
+    64,
+    0
+  ],
+  "vertexDeltas": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "highABFromFirstVertex": [
+    [
+      -1,
+      -1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      2,
+      -1
+    ]
+  ],
+  "lowABFromFirstVertex": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "ports": [
+    {
+      "ray": "UL",
+      "face": "SW",
+      "style": 1,
+      "z": [
+        64,
+        0
+      ],
+      "deltaAB2FromAnchor": [
+        -1,
+        0
+      ]
+    },
+    {
+      "ray": "DR",
+      "face": "SW",
+      "style": 0,
+      "z": [
+        64,
+        0
+      ],
+      "deltaAB2FromAnchor": [
+        5,
+        0
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "originalKey": "h64-q3-n1-v1-p11",
+      "vertexStart": 0,
+      "span": 1,
+      "anchorDeltaABZ": [
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        32,
+        143
+      ],
+      "groupOffsetPx": [
+        -16,
+        -22
+      ],
+      "ownerABFromFirstVertex": [
+        -1,
+        -1
+      ],
+      "portStyles": [
+        1,
+        1
+      ]
+    },
+    {
+      "originalKey": "h64-q3-n2-v1-p10",
+      "vertexStart": 1,
+      "span": 2,
+      "anchorDeltaABZ": [
+        1,
+        0,
+        0
+      ],
+      "rect": [
+        32,
+        16,
+        64,
+        170
+      ],
+      "groupOffsetPx": [
+        16,
+        -6
+      ],
+      "ownerABFromFirstVertex": [
+        0,
+        -1
+      ],
+      "portStyles": [
+        1,
+        0
+      ]
+    }
+  ],
+  "roleLegend": {
+    "1": "rear",
+    "2": "local snow",
+    "3": "lip",
+    "4": "wall",
+    "5": "foot"
+  },
+  "partChannels": "R = 2Z, G = role, B = supported high diamond only at 255, A = native coverage. No changes.",
+  "chunkPx": [
+    640,
+    480
+  ],
+  "selection": {
+    "native": "selectCliffs(occupied64, 64, map.terrainTheme.seed) before sorting or clipping",
+    "match": "Ordered windows[].originalKey in ONE +A straight run with contiguous vertices and joined ports. Require matching straight neighbours on both sides. Keep seeded span, style, variant, owner, sort order, and per-window bounds. Atomic pair, no coordinate override.",
+    "exclude": "No mixed path, ramps or mouth cuts, grades, shore, abyss, transitions, corner or cap replacement. Other legal jobs are unchanged. Missing eligible data or drift blocks candidate.",
+    "scope": "Use only on the pinned native single-height bank. Require ordinary untouched high and low cells along the full span. Do not choose by viewport, frame, chunk or fixture."
+  },
+  "compose": "Substitute paired UV windows on their original jobs. Do not also draw parent RGB. Preserve all B=255 support and native rank, owner and depth rules. No level-top deck binding. Invalidate the paired bounds and include sample ID in cache keys.",
+  "provenance": {
+    "reviewId": "7eae50dcc86f2b79d467accc07dac0fda28f6d1ccc04a53dcf057cb7507dc0d9",
+    "parentSourceId": "31c893df5b0d4731bce3dc94f92d9683a3351cb9f605c238d104c54c2e2038dc",
+    "parentSelector": "code-12-51i-icefield-plateau-snow-seams-2026-12-14-v2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.11.25-code-12-51g-orbital-freight-platform",
+  "sourceId": "c615e9981a2fde3bb5c9db6d1945da527573ffa8c91ee13915ec4f956d8bbef1",
+  "resourceSHA256": "bf918d3868a288dc0c06fc99d664104939054efe484bf00906b5a47fb173d55b",
+  "entry": "/codex-rts-play/code-12-51g-orbital-freight-platform/play/",
+  "entryMode": "formal",
+  "runtimeSelector": "/codex-rts-play/code-12-51g-orbital-freight-platform/play/",
+  "covertOpsArtSourceId": "e7de170cb54a1613564852f5bd9f0a290ab0fbff334681301917713b63f93ba9",
+  "formalDefault": true,
+  "defaultOff": false,
+  "inheritedEngineSourceId": "777e1f8b1e158467f17c3a4fc20141e11b63fcb630eab7f3a1055f92d1ea9dce",
+  "publicationMode": "approved-r5-gray-roof-flight",
+  "parentSourceId": "777e1f8b1e158467f17c3a4fc20141e11b63fcb630eab7f3a1055f92d1ea9dce",
+  "selector": "code-12-51g-orbital-freight-platform",
+  "formalSourceId": "777e1f8b1e158467f17c3a4fc20141e11b63fcb630eab7f3a1055f92d1ea9dce",
+  "combinedFrom": "e5c45bb075603408fee65992d25b2c0014eca99e0c366943757359928fca3b18"
+}

@@ -1,0 +1,2660 @@
+{
+ "id": "art-1159h-cc-contact-v1",
+ "privateOnly": true,
+ "texture": {
+  "path": "asset____________________________________________________________________________________________________/foreground.png",
+  "bytes": 27080,
+  "sha256": "5abd66ce9db9c7c5eab0e7dac965d5d8c9d8e97896a237bc044a4e33f3e9ce4e",
+  "route": "/building-contact-1159h/foreground.png",
+  "size": [
+   240,
+   216
+  ],
+  "color": "1x PNG straight RGBA8 sRGB, intrinsic microrelief and pigment only. No body, owner tint, cast or contact illumination baked."
+ },
+ "pieces": [
+  {
+   "id": "wind-SW-0",
+   "material": "wind",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 99,
+   "rawSHA256": "bcebcaa8a0c615bfe6985ad2d755e93d8adef7d9fa80413bd163036252b97cc3",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SW-1",
+   "material": "wind",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 70,
+   "rawSHA256": "5e40aa2b6c94a8e94616afcf3e2c0532c7c548b00e4054872e3f2c36e92b6496",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SW-2",
+   "material": "wind",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 96,
+   "rawSHA256": "b6a91c50d8db9451bd888657f1daa4e6fcbb7708163b37434d8c011aefbc36b7",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SW-3",
+   "material": "wind",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 79,
+   "rawSHA256": "2e691507405e170a8586538d5ae1ff6a24df9b992fd55d39690d6d0cba59c5eb",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SE-0",
+   "material": "wind",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 100,
+   "rawSHA256": "0f9c990f5d7a75bca8f63accc052844d78e02487c8f214db2ca4d3f527eb4324",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SE-1",
+   "material": "wind",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 71,
+   "rawSHA256": "abe94c4f16e4b83900695c76ede04579cc8d18a29500a1042aa0253009812944",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SE-2",
+   "material": "wind",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 97,
+   "rawSHA256": "9050b8fb02240be0cbe56b61ad0b8ac43e125e493f225104185723848456f5c1",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-SE-3",
+   "material": "wind",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 81,
+   "rawSHA256": "6fc587d5aee1b27926b2e8bd99bcd36a0a967a358ba00881ca5070cf3379d04d",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-corner-0",
+   "material": "wind",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 101,
+   "rawSHA256": "57643730927f7e20c107c256dec0672b2d95078b9f2f0542373b4b8a9ef51260",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "wind-corner-1",
+   "material": "wind",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    0,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 71,
+   "rawSHA256": "9413e8074e2edcd8b2c986b3f83cf3f1843f981a7dfa7e1207b769964552dfb8",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SW-0",
+   "material": "compact",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 89,
+   "rawSHA256": "083b3bca32c347e9a0b007c00bd54094b3d1e74bc3eb738fe40c21e6dc22ace4",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SW-1",
+   "material": "compact",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 61,
+   "rawSHA256": "9b3b537c2fe25be011250f1d6b1bf629f8780930231209ff13c85f6490388c71",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SW-2",
+   "material": "compact",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 89,
+   "rawSHA256": "164e03a278197051a217555c55fed17bbc6dfe25c88ae15b429644ad3e1cd44c",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SW-3",
+   "material": "compact",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 68,
+   "rawSHA256": "d2b0b22b2a8297978255196805a4fb881661a0c16924b2e04e27f736d75dcc72",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SE-0",
+   "material": "compact",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 86,
+   "rawSHA256": "4a701c05b1d11b66aab09afba23e2a5ce44bb9689700a031c16db70f05aae6e2",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SE-1",
+   "material": "compact",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 64,
+   "rawSHA256": "802c7456232368cf9cb9cf7828471ab0472d04e92be9485cafd21744fb095e1b",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SE-2",
+   "material": "compact",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 89,
+   "rawSHA256": "f0e6af70d3634c11e353c22b21f4be5f3be46938eaa8d214c09ae089043f87aa",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-SE-3",
+   "material": "compact",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 74,
+   "rawSHA256": "2d2f792c326ed871963221ea4cb0255f3ebf8cf205b14d99b82c5ec7ab31746b",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-corner-0",
+   "material": "compact",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 87,
+   "rawSHA256": "2634b10304159a79ef7335a67a1735aa272876aa6ea7ae399f90c764cdcc6426",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "compact-corner-1",
+   "material": "compact",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    24,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 60,
+   "rawSHA256": "788e752018acce46d7d6422df186cfc0d0cea8b1d538e62bd9dce4ab61056d69",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SW-0",
+   "material": "gravel",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 91,
+   "rawSHA256": "5559c7991ed1989889aba03f754969f529e3e1478d3cb3496a3ef75d39e2f164",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SW-1",
+   "material": "gravel",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 66,
+   "rawSHA256": "ae4274782baffaebb1283cd847a930f9984794eefd83cd808f4407035fc3fe90",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SW-2",
+   "material": "gravel",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 89,
+   "rawSHA256": "8be3f96cfcc813331d7f165bd16942216b3e2ee35eec2a3f0ea10b13537010cc",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SW-3",
+   "material": "gravel",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 76,
+   "rawSHA256": "abe4024cff65621e3b1e5a7782e5602d8223c91eed540451e5c64447ac661d4a",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SE-0",
+   "material": "gravel",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 96,
+   "rawSHA256": "c562a638f081e046a96fd48a5ac2b7df193514c2a46d88382e355327d54bfbc0",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SE-1",
+   "material": "gravel",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 63,
+   "rawSHA256": "a6f3132fc8f32de74192a5eeb218638ff11ecfb1be7e99e9c61b933a5a2e529d",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SE-2",
+   "material": "gravel",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 87,
+   "rawSHA256": "8b0e4a71087aaaff2efd4e1da15da2104aa491836a196f97196657eda73c7771",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-SE-3",
+   "material": "gravel",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 74,
+   "rawSHA256": "42ba23b276109d4907a64001dcf401ada43a873cd3b0b69cae596f4d17cfc4d3",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-corner-0",
+   "material": "gravel",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 94,
+   "rawSHA256": "2ec14ecb3bd85a37334cfe6e266c1363985facf02d59a20efa40518831e5fa9e",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "gravel-corner-1",
+   "material": "gravel",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    48,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 63,
+   "rawSHA256": "03e7e6458c991a7dd2676f53b439bbc1893f2f9f797b87427789940b756afa7d",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SW-0",
+   "material": "steel",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 76,
+   "rawSHA256": "a326e8a4ef8a25451f7e2f8dc48015731c1449926704680933daa19467cbca92",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SW-1",
+   "material": "steel",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 49,
+   "rawSHA256": "a1e35dba264497599a48a1dc6fce8881c5691176edfafe55ae58c329968ab6d5",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SW-2",
+   "material": "steel",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 79,
+   "rawSHA256": "6cb825c3030ea70ed6984a882c529e8064e3a2cb2e9fa432682c0b8d915521e5",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SW-3",
+   "material": "steel",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 59,
+   "rawSHA256": "c0b046a6a63a7695f688f1972dcb56b3f77574be492cd62e55afe0c05116a3fb",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SE-0",
+   "material": "steel",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 78,
+   "rawSHA256": "78bae8ba74d26932f9f6196fadc7a505fe491d0f8e665385cf5906d0f4328974",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SE-1",
+   "material": "steel",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 50,
+   "rawSHA256": "b7597211d246bcae7c63204eb0bf9a32109c8e57f18fcb87bf19915671d5a995",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SE-2",
+   "material": "steel",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 79,
+   "rawSHA256": "b9bca09bcc55a9cd3972bf70cc47e249040fa9665cb571ccd84693664c27cc33",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-SE-3",
+   "material": "steel",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 59,
+   "rawSHA256": "05d3b7b0f4386676c0f5bd220779862605d870c2b4ad268ea30a71d840edfdd6",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-corner-0",
+   "material": "steel",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 74,
+   "rawSHA256": "643a72a0afd9bfd9eae274016afd322a4f693f447bdcf927787c329ba6cdb6b3",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "steel-corner-1",
+   "material": "steel",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    72,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 52,
+   "rawSHA256": "f88a71a4fb2c9b2a52f4c5701c06b355b388172214134dc1f7720d20d003e1db",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SW-0",
+   "material": "ochre",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 100,
+   "rawSHA256": "23d7dcf2c70e1648fe2642f189adf3f4b224d41b317a18340dd91e4041fef5ce",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SW-1",
+   "material": "ochre",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 70,
+   "rawSHA256": "ede1e38ca9cf76f4bbb54d75241b64bd953f3e236d98e0668dcf782fb5f67d25",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SW-2",
+   "material": "ochre",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 92,
+   "rawSHA256": "84ec4d0e7a3587fcb18e87459032551e861b944bc331e1a4b1c43741ba5dde95",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SW-3",
+   "material": "ochre",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 81,
+   "rawSHA256": "c6ab8fc275bcc6ad73e2c5331486ce0d0c369e2b15a6c72fb2f046f5032dbe23",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SE-0",
+   "material": "ochre",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 102,
+   "rawSHA256": "62b10fadb32829522d1474163357b54ab71acd5093d56ce68e51e4a258b79fb0",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SE-1",
+   "material": "ochre",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 75,
+   "rawSHA256": "c44bb1b48797cf74aa4fa3377212469eb10d279475b8abe8ce2d47b85604b718",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SE-2",
+   "material": "ochre",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 98,
+   "rawSHA256": "7e9c6b13bdb364a12876aa5835e4f72b238fc26607fe2a1bb40a975124defe1b",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-SE-3",
+   "material": "ochre",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 84,
+   "rawSHA256": "a4ceb952283b6d0605462abeb3f04600a6d28333071476504deb1db8cea6ee43",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-corner-0",
+   "material": "ochre",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 101,
+   "rawSHA256": "367bdc4c63a69d4e9a5bacd82c008490430c34e8ddb3bb81ec8bc61e0ccfd858",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "ochre-corner-1",
+   "material": "ochre",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    96,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 73,
+   "rawSHA256": "ad2779176e0c166b3f312553c8a5a8c46a0867009b1a2d4fa4f203245d41f862",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SW-0",
+   "material": "brown",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 100,
+   "rawSHA256": "4de78fa1dda5b3b2ffbed5c0d265a4ff11620bf30335e4af89b11398991a7b9f",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SW-1",
+   "material": "brown",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 70,
+   "rawSHA256": "f70222cd2e72eaa9d41393db80bcde4446fbe3348ad362dd841d981d3d83ec6e",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SW-2",
+   "material": "brown",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 104,
+   "rawSHA256": "eaed472dcf6765e1b7739baeaedc6af9003f1d145a65b98cc3553dadc5a951da",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SW-3",
+   "material": "brown",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 78,
+   "rawSHA256": "ac2d506fe4a40dca03c48651e191668819d30e3f17eea0408311f2077839b00f",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SE-0",
+   "material": "brown",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 98,
+   "rawSHA256": "0e7bfdebe54daef76ab226f58f75a44e0ca0dbeaa0aea8d970e36e084368a48c",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SE-1",
+   "material": "brown",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 73,
+   "rawSHA256": "4e85884bc7e10a07a82210c30fe906bfb7cede49b4c45b4530c6d1834efb49d0",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SE-2",
+   "material": "brown",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 103,
+   "rawSHA256": "6dca549b01665bc2d32f4828ed6f59c85c0f52af5b943fa628d282384b9d8d49",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-SE-3",
+   "material": "brown",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 86,
+   "rawSHA256": "223087347991fe50e477e2ecd2fdaf9d1219ec7bb33c4444a9e2c60880a6ae94",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-corner-0",
+   "material": "brown",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 97,
+   "rawSHA256": "d880bfb27c5a9cf8727f06014f364d090bf72e21b25512c29e94ec737cc3381e",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "brown-corner-1",
+   "material": "brown",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    120,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 75,
+   "rawSHA256": "e4980e3452e26ab9a07c501cc0f5d3665c0942f2f88f080a7836f41f9be73d4a",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SW-0",
+   "material": "dry",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 93,
+   "rawSHA256": "07ed296167efdfc5b25c2a4d61d68e5df0626c2fb85d7d393e6c03a5b4e3835d",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SW-1",
+   "material": "dry",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 65,
+   "rawSHA256": "c496d8606cbdc1f07feb1afeda4ca0fca930a56dd5389b628c06cb7266e31b73",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SW-2",
+   "material": "dry",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 92,
+   "rawSHA256": "ec86f0378672fd2eceded8b21f899e1b64a14f815d19ddcdd8b5e72afb462e68",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SW-3",
+   "material": "dry",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 76,
+   "rawSHA256": "7ca94db1cc0a0da32ccc46da9ddedbd949d1a50e80f9f5f25b88c5e0fca8546d",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SE-0",
+   "material": "dry",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 89,
+   "rawSHA256": "82eca0f19a5c9ef0fc51eadfb169992af7e63d1e8f3fb71541e9f3bd8e411ba1",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SE-1",
+   "material": "dry",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 64,
+   "rawSHA256": "cc7971e046bd35499626ccf65f5945ac5b44b0c5fe75073ac30ddfdd315e063b",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SE-2",
+   "material": "dry",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 92,
+   "rawSHA256": "926fb9317e114b0e5bb0def2cf50395c3c33dc402ad4ac24c40f10a84201cbc3",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-SE-3",
+   "material": "dry",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 73,
+   "rawSHA256": "753da4af9987329f7586c6ceaa1a2602ed5e27a401a05f59460a289d6d54e3ca",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-corner-0",
+   "material": "dry",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 96,
+   "rawSHA256": "d3565cbe2736ccd5314255daef3bf89640fb970549900336158fa79aabb38072",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "dry-corner-1",
+   "material": "dry",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    144,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 67,
+   "rawSHA256": "16dfa20646f901a2baaf6be9924ed98abfba4f77ea9d94734056e7ea5914d665",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SW-0",
+   "material": "grass",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 76,
+   "rawSHA256": "c7bcb7ffbdc96dc3252c7c3200091b874664ad068c6b3a09b634823192c7252d",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SW-1",
+   "material": "grass",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 60,
+   "rawSHA256": "4c67a8602206da0c82fa7379d47dc51c8a4281d2ed943a5b7bdc9df3482b6c84",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SW-2",
+   "material": "grass",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 81,
+   "rawSHA256": "e6b1a6b873cc203d3a340109bdc6503f43c7bb0ea338b91e24c846f0b8de9a41",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SW-3",
+   "material": "grass",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 71,
+   "rawSHA256": "7e0ab5bb47e77fc9520fa02dd1c3b5f18ae70c7fbedd32d351ce1e5cee2647c9",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SE-0",
+   "material": "grass",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 83,
+   "rawSHA256": "b04bd1a2c0bc75d5516e63eeca19ca13b2c21b2108dbcc3c03d0bffbad25d696",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SE-1",
+   "material": "grass",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 67,
+   "rawSHA256": "f8bb9bcc615ce636bd2ed03d48ed8a2dd122202d50041983823fb63f38e0f901",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SE-2",
+   "material": "grass",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 79,
+   "rawSHA256": "fc6b5e906bb5f474091b4372b06f8b044d4ad97653401a9a82ac5052326540b8",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-SE-3",
+   "material": "grass",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 68,
+   "rawSHA256": "96351221ff65bc245e93ce76fffec009203259e45340b7c5a374647eb1ae2fe9",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-corner-0",
+   "material": "grass",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 82,
+   "rawSHA256": "88e9fe32d6338c4a1e2c1fa822a8c834a82fae3ee522ba56c65b091b53f7b0eb",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "grass-corner-1",
+   "material": "grass",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    168,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 66,
+   "rawSHA256": "bfdc9f87f1ea91641652d87821c484771a4283f4ac93918740b0fcb3a335fccf",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SW-0",
+   "material": "rock",
+   "slope": 0.5,
+   "variant": 0,
+   "rect": [
+    0,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 93,
+   "rawSHA256": "da249b75a2fe05c6e6299742c1032e90e9dce510b87668b1692567d619fa06a0",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SW-1",
+   "material": "rock",
+   "slope": 0.5,
+   "variant": 1,
+   "rect": [
+    24,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 63,
+   "rawSHA256": "8280131e8a30323118d4b9b324d2041829db1cf679b075755153aac814a49760",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SW-2",
+   "material": "rock",
+   "slope": 0.5,
+   "variant": 2,
+   "rect": [
+    48,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 90,
+   "rawSHA256": "a2adf73870488e9adc2db60680416a3daa2c9dcf93ded252d1a61488c30cb932",
+   "edge": "SW",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SW-3",
+   "material": "rock",
+   "slope": 0.5,
+   "variant": 3,
+   "rect": [
+    72,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 77,
+   "rawSHA256": "fdd9811b7d7675b0cb4404b089cee41873d4e9920219305bfeda7223fc4773c9",
+   "edge": "SW",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SE-0",
+   "material": "rock",
+   "slope": -0.5,
+   "variant": 0,
+   "rect": [
+    96,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 86,
+   "rawSHA256": "eda6a534b77c032b30ac2c2bdabab65471514f0ef6461be5d5392740d2bf49c5",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SE-1",
+   "material": "rock",
+   "slope": -0.5,
+   "variant": 1,
+   "rect": [
+    120,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 66,
+   "rawSHA256": "cf974c5885166020312233e7e5879b87c2607a0708a8d5c3ac2c06ffd7e72b8b",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SE-2",
+   "material": "rock",
+   "slope": -0.5,
+   "variant": 2,
+   "rect": [
+    144,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 98,
+   "rawSHA256": "534392ec7aca15ed4e1c16f994972ce973d139dfdd1611caf09aa88b551e6b80",
+   "edge": "SE",
+   "role": "short",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-SE-3",
+   "material": "rock",
+   "slope": -0.5,
+   "variant": 3,
+   "rect": [
+    168,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 77,
+   "rawSHA256": "86ca268a44bc6c98ae0432628d4bea545de5d7297b23d071aa62d16f8d32eba1",
+   "edge": "SE",
+   "role": "taper-end",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-corner-0",
+   "material": "rock",
+   "slope": 0,
+   "variant": 0,
+   "rect": [
+    192,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 96,
+   "rawSHA256": "e3e56d8ac9f07b2d2b062be207ec9f914f3bc7dfed8ecf6d91bebd87b556580c",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  },
+  {
+   "id": "rock-corner-1",
+   "material": "rock",
+   "slope": 0,
+   "variant": 1,
+   "rect": [
+    216,
+    192,
+    24,
+    24
+   ],
+   "anchor": [
+    12,
+    12
+   ],
+   "pixels": 64,
+   "rawSHA256": "fc1895f49d1cdffac6c524f095b5cedfb8a8f7b14ead34a847df10b0ecf16d67",
+   "edge": "corner",
+   "role": "front-turn",
+   "offset": [
+    -12,
+    -12
+   ]
+  }
+ ],
+ "units": {
+  "base": {
+   "maxUp": 4,
+   "stages": {
+    "healthy-idle": {
+     "body": {
+      "path": "asset_________________________________________________________________________________________________________________________________________________________________________________________________________________________________/base-healthy-idle-body.webp",
+      "bytes": 24938,
+      "sha256": "fb566e6c4eb97bbf5ba4b8c2efc251fc432c431af219bca76ae27be983d8c4dc",
+      "authoritySourceId": "949f329d82b31f75f3a93880fa3516c8cced614c7b2f2435355b3aa103a72e10",
+      "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/1x/base-healthy-idle-body.webp"
+     },
+     "ownerMask": {
+      "path": "asset_________________________________________________________________________________________________________________________________________________________________________________________________________________________________/base-healthy-idle-owner-mask.webp",
+      "bytes": 3212,
+      "sha256": "50d0b5799cff6ec555f539fe99e59e1fd67f003b97d8ae2c602a47a4ee56f0ca",
+      "authoritySourceId": "949f329d82b31f75f3a93880fa3516c8cced614c7b2f2435355b3aa103a72e10",
+      "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/1x/base-healthy-idle-owner-mask.webp"
+     },
+     "frame": {
+      "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/1x/base-healthy-idle-body.webp",
+      "mask": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/1x/base-healthy-idle-owner-mask.webp",
+      "size": [
+       190,
+       150
+      ],
+      "anchor": [
+       95,
+       104
+      ]
+     },
+     "rect": [
+      0,
+      0,
+      192,
+      160
+     ],
+     "slots": [
+      {
+       "slot": 0,
+       "edge": "SW",
+       "xy": [
+        10,
+        105
+       ],
+       "offsetFromGround": [
+        -85,
+        1
+       ],
+       "required": true,
+       "layer": 0
+      },
+      {
+       "slot": 1,
+       "edge": "SW",
+       "xy": [
+        29,
+        115
+       ],
+       "offsetFromGround": [
+        -66,
+        11
+       ],
+       "required": false,
+       "layer": 0
+      },
+      {
+       "slot": 2,
+       "edge": "SW",
+       "xy": [
+        95,
+        148
+       ],
+       "offsetFromGround": [
+        0,
+        44
+       ],
+       "required": true,
+       "layer": 0
+      },
+      {
+       "slot": 3,
+       "edge": "SW",
+       "xy": [
+        113,
+        150
+       ],
+       "offsetFromGround": [
+        18,
+        46
+       ],
+       "required": true,
+       "layer": 0
+      },
+      {
+       "slot": 4,
+       "edge": "corner",
+       "xy": [
+        121,
+        150
+       ],
+       "offsetFromGround": [
+        26,
+        46
+       ],
+       "required": true,
+       "layer": 1
+      },
+      {
+       "slot": 5,
+       "edge": "SE",
+       "xy": [
+        128,
+        147
+       ],
+       "offsetFromGround": [
+        33,
+        43
+       ],
+       "required": true,
+       "layer": 0
+      },
+      {
+       "slot": 6,
+       "edge": "SE",
+       "xy": [
+        140,
+        141
+       ],
+       "offsetFromGround": [
+        45,
+        37
+       ],
+       "required": true,
+       "layer": 0
+      },
+      {
+       "slot": 7,
+       "edge": "SE",
+       "xy": [
+        156,
+        133
+       ],
+       "offsetFromGround": [
+        61,
+        29
+       ],
+       "required": false,
+       "layer": 0
+      }
+     ],
+     "spansXHalfOpen": [
+      [
+       3,
+       40,
+       1
+      ],
+      [
+       88,
+       102,
+       1
+      ],
+      [
+       102,
+       123,
+       0
+      ],
+      [
+       123,
+       164,
+       -1
+      ]
+     ],
+     "footYByX": [
+      99,
+      101,
+      101,
+      102,
+      103,
+      103,
+      103,
+      104,
+      104,
+      105,
+      105,
+      106,
+      106,
+      107,
+      107,
+      108,
+      108,
+      109,
+      109,
+      110,
+      110,
+      111,
+      111,
+      112,
+      112,
+      113,
+      113,
+      114,
+      114,
+      115,
+      115,
+      116,
+      116,
+      117,
+      117,
+      118,
+      118,
+      119,
+      120,
+      120,
+      121,
+      122,
+      123,
+      123,
+      132,
+      132,
+      133,
+      133,
+      134,
+      134,
+      135,
+      135,
+      136,
+      136,
+      137,
+      137,
+      138,
+      138,
+      139,
+      139,
+      140,
+      140,
+      141,
+      141,
+      142,
+      142,
+      143,
+      143,
+      144,
+      144,
+      145,
+      145,
+      146,
+      146,
+      146,
+      145,
+      145,
+      144,
+      144,
+      143,
+      143,
+      143,
+      143,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      145,
+      145,
+      146,
+      146,
+      147,
+      147,
+      148,
+      148,
+      149,
+      149,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      149,
+      149,
+      148,
+      148,
+      147,
+      147,
+      146,
+      146,
+      145,
+      145,
+      144,
+      144,
+      143,
+      143,
+      142,
+      142,
+      141,
+      141,
+      140,
+      140,
+      139,
+      139,
+      138,
+      138,
+      137,
+      137,
+      136,
+      136,
+      135,
+      135,
+      134,
+      134,
+      133,
+      133,
+      132,
+      132,
+      131,
+      131,
+      130,
+      130,
+      129,
+      129,
+      128,
+      128,
+      127,
+      127,
+      126,
+      126,
+      125,
+      125,
+      124,
+      124,
+      123,
+      123,
+      122,
+      122,
+      121,
+      121,
+      120,
+      120,
+      119,
+      119,
+      118,
+      118,
+      117,
+      116,
+      0
+     ],
+     "guardXYWH": [
+      40,
+      94,
+      48,
+      66
+     ],
+     "attachmentGuardXYWH": [
+      164,
+      0,
+      28,
+      160
+     ],
+     "cornerXHalfOpen": [
+      111,
+      132
+     ],
+     "dInclusive": [
+      -4,
+      6
+     ],
+     "two": {
+      "body": {
+       "path": "asset_________________________________________________________________________________________________________________________________________________________________________________________________________________________________/base-healthy-idle-body.webp",
+       "bytes": 76282,
+       "sha256": "572d87f17ff6342d4c7614c31bab109a37126fad4670640889e8db213410e537",
+       "authoritySourceId": "949f329d82b31f75f3a93880fa3516c8cced614c7b2f2435355b3aa103a72e10",
+       "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/2x/base-healthy-idle-body.webp"
+      },
+      "ownerMask": {
+       "path": "asset_________________________________________________________________________________________________________________________________________________________________________________________________________________________________/base-healthy-idle-owner-mask.webp",
+       "bytes": 10826,
+       "sha256": "a50b6c0fa2ab7c0e10a852db38fb5e98c903376095615b8a3d0e8172855e18fd",
+       "authoritySourceId": "949f329d82b31f75f3a93880fa3516c8cced614c7b2f2435355b3aa103a72e10",
+       "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/2x/base-healthy-idle-owner-mask.webp"
+      },
+      "size": [
+       381,
+       301
+      ],
+      "anchor": [
+       190,
+       208
+      ]
+     },
+     "door": {
+      "path": "asset_________________________________________________________________________________________________________________________________________________________________________________________________________________________________/door-local.webp",
+      "bytes": 3250,
+      "sha256": "991575f2685aaee3ea61977b6acb3e2e308ee6a893c52da763718b9dca96ebe5",
+      "authoritySourceId": "949f329d82b31f75f3a93880fa3516c8cced614c7b2f2435355b3aa103a72e10",
+      "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/1x/door-local.webp"
+     },
+     "warm": {
+      "path": "asset_________________________________________________________________________________________________________________________________________________________________________________________________________________________________/warm-local.webp",
+      "bytes": 8254,
+      "sha256": "0a710ac1f01727f3f4c80cae5e5506f680a6c2e71dd6fb6a037972ee36281f32",
+      "authoritySourceId": "949f329d82b31f75f3a93880fa3516c8cced614c7b2f2435355b3aa103a72e10",
+      "route": "/codex-rts-play/assets/rts/base-comsat-lifecycle/art-11-55b-v1/1x/warm-local.webp"
+     }
+    }
+   }
+  }
+ },
+ "projection": "P=[32+32(A-B),16+16(A+B)-Z]. Anchor [95,104] on exact body. 2x frame has +1 extent on both axes, use own [190,208] not proportional registration. Guard active density body alpha on deck.",
+ "screen": "native 1x x right / y down. SW slope +0.5, SE -0.5. Corner turns +0.5 to -0.5. Position = projected physical foot + slot.offsetFromGround + piece.offset; apply Z only once. At non-1x scale use existing camera transform. No mirroring.",
+ "selectors": {
+  "sand": {
+   "soil": [
+    "wind",
+    "compact",
+    "gravel"
+   ],
+   "legalHighDeck": "steel"
+  },
+  "frontier": {
+   "dirt": [
+    "ochre",
+    "brown",
+    "dry"
+   ],
+   "grass": "grass",
+   "rock": "rock only at a legal supporting soil fringe adjoining rock, never on blocked cells or relief. No industrial floor configured."
+  },
+  "orbital": "orbital-freight-platform / space-platform-v1 deck only; reject grating, wall, vacuum, grades, nonmatching or hidden support.",
+  "missing": "none",
+  "transition": "Read actual same-height material and authored blend at each root (sample +2 y on supported ground), not screenshot RGB. Use real Sand paintSoil weights [1-w1-w2,w1,w2] or Frontier source winner, choose dominant with stable ties, break at transitions. No coverage on grade, wall, hidden, void, unregistered, blocked or mismatched support."
+ },
+ "bands": {
+  "path": "asset_______________________________________________________________________________________________/bands.png",
+  "bytes": 2171,
+  "sha256": "58d8b518bc36f70951b171cc04250865b0c7a0e25a67ff1993c0b4ead70ed47d",
+  "route": "/building-contact-1159h/cc-v1/bands.png",
+  "size": [
+   192,
+   160
+  ]
+ },
+ "wear": {
+  "path": "asset_______________________________________________________________________________________________/wear.png",
+  "bytes": 1673,
+  "sha256": "5072c15881cc89bec158b88f3025117513af73e26fa534c5c6b0ac505dac857f",
+  "route": "/building-contact-1159h/cc-v1/wear.png",
+  "size": [
+   192,
+   160
+  ]
+ },
+ "channels": "Straight 1x RGBA8, nearest. rect top left = current body top left, no rescaling. R=255 allows ordinary, G=255 allows corner. Own body lower edge allowed only for these two channels. B/255 is deck receiver soft attenuation. A=255. Wear is separate straight RGBA. All map-specific rules exclusive.",
+ "placement": {
+  "hash": "h=imul(a,0x9e3779b1)^imul(b,0x85ebca6b)^imul(seed,0xc2b2ae35); h=imul(h^(h>>>16),0x7feb352d); return (h^(h>>>15))>>>0",
+  "rule": "Stable variant hash(worldGroundX+slot,worldGroundY,seed)%(layer?2:4). Skip only optional slot equal to hash(worldGroundX,worldGroundY,seed)%8. Layer 0 max alpha, earlier tie. Layer 1 independent corner over 0. Same receiving material throughout each fragment, no crossing unsupported breaks. Use stage slots, not row sign for the flat ledge.",
+  "limits": "Body-local integer spans [start,end,sign], end exclusive. footYByX first pixel after last body alpha>=135. Keep y-footY in [-maxUp,6]. Exclude SW guard and owner paint/blue markings. Existing production, exits, units, fog and depth win."
+ },
+ "lighting": {
+  "order": "Original ground shadow once before body. Composite foreground at building front before nearer units. Only foreground RGB multiplies (1-L); preserve alpha and already shaded ground/body.",
+  "formula": "A = existing effective original contact+cast attenuation (R1603 or legacy G3 exclusive). Root C(x)=0.65A(foot)+0.25A(foot+1)+0.10A(foot+2), sample y down. Filter C along supported edge with [0.25,0.5,0.25] at each column own foot, stopping at breaks. d=y-footY. For d<=0 L=min(.36,.90*C-.012*d); else L=.93*A(x,y). Composite over existing destination with plain straight source-over exactly once. No new shadow pass.",
+  "orbital": "Deck only. B/255 is full target, d=0..7 from foot, dx=0. Take max(existing common attenuation,B/255), not sum. Keep unrelated flag. Wear RGB receives effective shadow once at last step. Exclude body alpha>0 including AA from both new channels. No second darkening of lit destination."
+ },
+ "lifecycle": "Only matched grounded live healthy base. Reject all flight, other stages, cancellation, invalid support, hidden cells or closer winners. Re-evaluate at landing. Never touch other buildings, door, worker or add-on."
+}

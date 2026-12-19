@@ -1,6 +1,6 @@
 {
   "schemaVersion": "code-12.34a-runtime-asset-build-manifest-v2",
-  "buildId": "402d1fa567903a860315d574b8234d0cb93e31f161a260e551a5fcceb60fea8e",
+  "buildId": "b653ceeb09f63f185b65d0cf8af0417d7b7be544b276bb9a09fa839b147a44fe",
   "entries": [
     {
       "path": "assets/S12-A01__ui.command.accept__stable-audio-3-small-sfx-mlx__v03-c8db4cc2.mp3",
@@ -2190,14 +2190,14 @@
       "path": "assets/building-barracks-enemy-construction-finish-runtime-2x-13403cfe.png",
       "urlPath": "/assets/building-barracks-enemy-construction-finish-runtime-2x-13403cfe.png",
       "encodedBytes": 148859,
-      "sha256": "13403cfe05c9ac6111edecd603f295975da4d913497d11840c684f6dba74bc82",
+      "sha256": "d2460d46c8d3c2700e2dac7cf8e63eee3456f05bd459aa5ea6a0f30a0e389670",
       "mimeType": "image/png"
     },
     {
       "path": "assets/building-barracks-enemy-construction-foundation-runtime-2x-27e08320.png",
       "urlPath": "/assets/building-barracks-enemy-construction-foundation-runtime-2x-27e08320.png",
       "encodedBytes": 87415,
-      "sha256": "27e08320cd0b0587ef95e4b5ad80f1b9acf52d8ce80ef787b90d48f21a05d441",
+      "sha256": "fe0ba1a8abb1f16a18450b2bbe698909bb511da4d05f0a183539c910e627db61",
       "mimeType": "image/png"
     },
     {
@@ -2218,14 +2218,14 @@
       "path": "assets/building-barracks-enemy-construction-frame-runtime-2x-1841d38c.png",
       "urlPath": "/assets/building-barracks-enemy-construction-frame-runtime-2x-1841d38c.png",
       "encodedBytes": 108789,
-      "sha256": "1841d38cb8a68a7dc6f02d9c116f25e08f9a5b260d6c7394738f4362f60b8869",
+      "sha256": "8a2e21d62e6206a839ebf1c2a1d01cea0c6c9fc423692baaec4a1619c03be417",
       "mimeType": "image/png"
     },
     {
       "path": "assets/building-barracks-enemy-construction-shell-runtime-2x-0743d202.png",
       "urlPath": "/assets/building-barracks-enemy-construction-shell-runtime-2x-0743d202.png",
       "encodedBytes": 121776,
-      "sha256": "0743d20209de4b711356f743955a7b6bafb7e9e1297392364152ab0492847f83",
+      "sha256": "51d752334bfff12b70d02fd4a506107b8af5e5bb05f8f90a724c6817d5e27ec9",
       "mimeType": "image/png"
     },
     {
@@ -2239,7 +2239,7 @@
       "path": "assets/building-barracks-enemy-damage-i-light-runtime-2x-87da6755.png",
       "urlPath": "/assets/building-barracks-enemy-damage-i-light-runtime-2x-87da6755.png",
       "encodedBytes": 147897,
-      "sha256": "87da6755da8730d7c09eab86935ebf79654fc578c61607c92df69df538ec69e1",
+      "sha256": "05f0c06119e66ecf06b1d7d258a68136d91b3419e0c35c86c139fae85738985a",
       "mimeType": "image/png"
     },
     {
@@ -2260,14 +2260,14 @@
       "path": "assets/building-barracks-enemy-damage-ii-heavy-runtime-2x-5a1ac105.png",
       "urlPath": "/assets/building-barracks-enemy-damage-ii-heavy-runtime-2x-5a1ac105.png",
       "encodedBytes": 144470,
-      "sha256": "5a1ac10567ee7d4b78268b3c07fd9321b971966b790fc641ac0c17b9403a9512",
+      "sha256": "1aecb618ee4728708a15be9bee26ff218dd8f4a80f46202710e0c3cd344aa9a5",
       "mimeType": "image/png"
     },
     {
       "path": "assets/building-barracks-enemy-damage-iii-critical-runtime-2x-24adebee.png",
       "urlPath": "/assets/building-barracks-enemy-damage-iii-critical-runtime-2x-24adebee.png",
       "encodedBytes": 130736,
-      "sha256": "24adebeedfc17a0560eb935ffebe0fe4fcaf345eaf282b5f9797d511cdeba50f",
+      "sha256": "6d092d2be07697d6846eba84110557b881d97bee8bf2169ec51aeb2cddd979ca",
       "mimeType": "image/png"
     },
     {
@@ -2302,7 +2302,7 @@
       "path": "assets/building-barracks-enemy-hp0-destroyed-wreck-runtime-2x-a01670a8.png",
       "urlPath": "/assets/building-barracks-enemy-hp0-destroyed-wreck-runtime-2x-a01670a8.png",
       "encodedBytes": 97766,
-      "sha256": "a01670a811d2141d06fe5a43b952ae677874d2851e033050c705021899273f28",
+      "sha256": "e23d5fbc3424cbd94ca6789c24a58f0459823ba77c61fb14d1ad370a04d5af25",
       "mimeType": "image/png"
     },
     {
@@ -2337,7 +2337,7 @@
       "path": "assets/building-bunker-c13-capacity-count-0-runtime-2x-v1-be3aaf91.png",
       "urlPath": "/assets/building-bunker-c13-capacity-count-0-runtime-2x-v1-be3aaf91.png",
       "encodedBytes": 6717,
-      "sha256": "be3aaf911c9180b44fd47d4834087cf67af0cdf70efce00bac06ad2bbc62265a",
+      "sha256": "7ac0fda9b77f8e72b266df002cbcf533b410e210e287aaf96fa88b7b42f6bf9c",
       "mimeType": "image/png"
     },
     {
@@ -2351,7 +2351,7 @@
       "path": "assets/building-bunker-c13-capacity-count-1-runtime-2x-v1-de4183dd.png",
       "urlPath": "/assets/building-bunker-c13-capacity-count-1-runtime-2x-v1-de4183dd.png",
       "encodedBytes": 6780,
-      "sha256": "de4183ddc91d4e09113998efe06ecf824f7b873088512ad8b4e84473406b5ea4",
+      "sha256": "2c9d1059119b790bae6c45ca463621cded370f40124ee57527fd53ae4a01cdfb",
       "mimeType": "image/png"
     },
     {
@@ -2365,7 +2365,7 @@
       "path": "assets/building-bunker-c13-capacity-count-2-runtime-2x-v1-2f8c54e4.png",
       "urlPath": "/assets/building-bunker-c13-capacity-count-2-runtime-2x-v1-2f8c54e4.png",
       "encodedBytes": 6879,
-      "sha256": "2f8c54e4abbd9dd1bac5cf3b860798bac9700f1f0d0e78269ae85874ae8b9749",
+      "sha256": "8b8e6eafd006bce064391b6014662533eca85428252d22e8defcb822ea0ea560",
       "mimeType": "image/png"
     },
     {
@@ -2379,7 +2379,7 @@
       "path": "assets/building-bunker-c13-capacity-count-3-runtime-2x-v1-6b2fd711.png",
       "urlPath": "/assets/building-bunker-c13-capacity-count-3-runtime-2x-v1-6b2fd711.png",
       "encodedBytes": 6889,
-      "sha256": "6b2fd711aefd866871bb270ce7a03282bd6f66198f27178b694700fd3dfd1bca",
+      "sha256": "e9545922867c4927adb2c3b51a27a0ed33944e22946363bf8acce4aa4c4d9e29",
       "mimeType": "image/png"
     },
     {
@@ -2393,7 +2393,7 @@
       "path": "assets/building-bunker-c13-capacity-count-4-runtime-2x-v1-1352e1ab.png",
       "urlPath": "/assets/building-bunker-c13-capacity-count-4-runtime-2x-v1-1352e1ab.png",
       "encodedBytes": 6920,
-      "sha256": "1352e1ab0d6cf34c506073879d8376c532c3fecb6c32e1da2722efba397b771b",
+      "sha256": "858b3577ae7261d2af82d2620f89276d26970328479db2ca02a49b636b3e2cec",
       "mimeType": "image/png"
     },
     {
@@ -2589,7 +2589,7 @@
       "path": "assets/building-bunker-c13-top-light-off-runtime-2x-v1-6b0febe1.png",
       "urlPath": "/assets/building-bunker-c13-top-light-off-runtime-2x-v1-6b0febe1.png",
       "encodedBytes": 3906,
-      "sha256": "6b0febe1a6aa6ad5786471d7ca44806dee037ea03a0dc0ec6161086d7c5057f5",
+      "sha256": "0530b42a4f9199102735eab9a906db7e8449120475cbe6515487fccce65776ab",
       "mimeType": "image/png"
     },
     {
@@ -2603,7 +2603,7 @@
       "path": "assets/building-bunker-c13-top-light-on-runtime-2x-v1-1efa6e6d.png",
       "urlPath": "/assets/building-bunker-c13-top-light-on-runtime-2x-v1-1efa6e6d.png",
       "encodedBytes": 6212,
-      "sha256": "1efa6e6dd2c530efb34c6f5f4a868c53143dd694c505d07834316f81e059fe53",
+      "sha256": "8508f0e7fcf0df0a4cb6031ab921360816aade4c307859451057a01cd2546cca",
       "mimeType": "image/png"
     },
     {
@@ -13642,49 +13642,49 @@
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-finish-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-finish-runtime.png",
       "encodedBytes": 45446,
-      "sha256": "4863cce9d997c9ad1104c7cfdb89cd2565fcd7e7752441fa8e2671428b2e74e4",
+      "sha256": "cb3ef2e94a6d394e8bc32f620a577fbec2831410ad64e5bbe6ec2905308b32ec",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-foundation-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-foundation-runtime.png",
       "encodedBytes": 27847,
-      "sha256": "d9e4c397e031c3ac8099ddf4c3391de0cb0dd3ba88381d6064ea7da7b5448cd2",
+      "sha256": "5252651dbe3a8a81181f5e0cf7b717b0c480433f53bc8fac4fa97a60ea6f833f",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-frame-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-frame-runtime.png",
       "encodedBytes": 35302,
-      "sha256": "4334315f2b7555c342a92a23f17fa762bb4c829d120d935b064b9120d3ade003",
+      "sha256": "2352306f2dbc01f4596f84fcc9130df91446a61862498b4bfbb30d61db55df0a",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-shell-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-construction-shell-runtime.png",
       "encodedBytes": 38621,
-      "sha256": "17846275cc331ededa7703ecdf2025b71759d2280de965ffcd30e26edff210e0",
+      "sha256": "034dfba21d836a3b0eec2610d99e753ecd2a74b9037626f75f93d7f334b60fc5",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-damage-i-light-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-damage-i-light-runtime.png",
       "encodedBytes": 45918,
-      "sha256": "76a3c06dc41d267a74fb58894c7508908562df17e5307af295d7c1095a6bf76b",
+      "sha256": "1055cd5b51b4068a55bb5c55560416aec1a58e044d211274419f339ed4a07b91",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-damage-ii-heavy-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-damage-ii-heavy-runtime.png",
       "encodedBytes": 44652,
-      "sha256": "da39b73d07f4fd7ee72d304623e7f5182bb55738e20c0aa0dba3da21ff1c97ca",
+      "sha256": "3dd088f715869e9264c7616232d69647d2eec880f40baa0620e0c4a22dd62785",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-damage-iii-critical-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-damage-iii-critical-runtime.png",
       "encodedBytes": 40712,
-      "sha256": "bb7731475ade66cb6fa7e1f4d88880288b506d4dab9e82409554fb9137f522b6",
+      "sha256": "3a555d8dfbaaa091d3060b523e98d7e3173069323f3c0c60b6fa7fa21fcbb35b",
       "mimeType": "image/png"
     },
     {
@@ -13698,7 +13698,7 @@
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-hp0-destroyed-wreck-runtime.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-1x/building-barracks-player-hp0-destroyed-wreck-runtime.png",
       "encodedBytes": 30836,
-      "sha256": "337c28295afab3d5991ce566118c24634125927fb4c868719060184ed3e756d5",
+      "sha256": "d62acb37c176fc0ecc66b64f09b3fd79a360992e6832e0883b47575539644dd8",
       "mimeType": "image/png"
     },
     {
@@ -13712,49 +13712,49 @@
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-finish-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-finish-runtime-2x.png",
       "encodedBytes": 148123,
-      "sha256": "33ed7e0fad04e0cf71f15c80f2e2d46938de79ddeeccca2f0e8807060c40d21d",
+      "sha256": "ff31cdacf25bc7a7a086777b0b071b8d5b793570f0ffe7b3f0532504b596ae29",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-foundation-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-foundation-runtime-2x.png",
       "encodedBytes": 89888,
-      "sha256": "f17a38697b81d35561b2fab50f340f0f2c76abf2126b4098f2d36a3624956793",
+      "sha256": "7026b576da25d31b1521a920f95ec4695eb23db5857676aadc93f624d72f6355",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-frame-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-frame-runtime-2x.png",
       "encodedBytes": 111986,
-      "sha256": "e75e583a9561216c1c722131ce5b1fb54edd94d2a0d619ab8e0d254ef8c8115b",
+      "sha256": "baa87c87cad8aca8063b820156c4692570617adcc56d1d040f5eeecdcc803f44",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-shell-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-construction-shell-runtime-2x.png",
       "encodedBytes": 123681,
-      "sha256": "e301e3bbe339f74746fe9269261c9f840284afc6de9d2bb010b432cdb2ff04dd",
+      "sha256": "284c9fb4232b546a9d24949dc517517dfde3a3a3929d089525237a3bf44f5f15",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-damage-i-light-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-damage-i-light-runtime-2x.png",
       "encodedBytes": 148387,
-      "sha256": "d746850110e3d24d9bc13558027f1b6bda6103a9422f9beb2acf684ff8c3029f",
+      "sha256": "56e4432c8e41b1118ac77e143412e306ad84825e02e8fcd0d6f0e9ac0136eb50",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-damage-ii-heavy-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-damage-ii-heavy-runtime-2x.png",
       "encodedBytes": 143654,
-      "sha256": "45b870847a6f09c4646985511b41f4f4c0ebca7296ebbe62a31ecbb0714d4d6b",
+      "sha256": "66f1ddcb1e317c3c7a644fa4bc151196244a90212671fde010b4822007a16918",
       "mimeType": "image/png"
     },
     {
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-damage-iii-critical-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-damage-iii-critical-runtime-2x.png",
       "encodedBytes": 131123,
-      "sha256": "b719f33160df4d2f4d20ab67b41b523bd8dc5d6a8e6ebd33f839a0dc08fb0400",
+      "sha256": "a07d18f99f96bfb79f86a41dcca8c02bf38fdce063ec11b5f6881ac87b25ae51",
       "mimeType": "image/png"
     },
     {
@@ -13768,7 +13768,7 @@
       "path": "assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-hp0-destroyed-wreck-runtime-2x.png",
       "urlPath": "/assets/rts/barracks/player/presentation/barracks-player-presentation-dual-resolution-v1/runtime-2x/building-barracks-player-hp0-destroyed-wreck-runtime-2x.png",
       "encodedBytes": 98630,
-      "sha256": "b349dfbeb5d644af369491a1dc225750c58f5a6b1504a1a6bc1e4e24b73802f6",
+      "sha256": "aba485a95e6a39aef51de9b28227f1f4100b16e54689eb09479cfe8049e34b45",
       "mimeType": "image/png"
     },
     {
